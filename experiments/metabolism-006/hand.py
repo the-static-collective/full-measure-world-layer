@@ -6,8 +6,6 @@ from contextlib import closing
 P=pathlib.Path
 HERE=P(__file__).resolve().parent
 sys.path.insert(0,str(HERE/'native/fileport'))
-from archive import Archive
-import ghot_archive as G
 def require(x,m):
     if not x: raise ValueError(m)
 def canonical(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False).encode()
@@ -17,12 +15,16 @@ def read(p):return json.loads(P(p).read_text(encoding='utf8'))
 def write(p,x):P(p).write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 def native(name,path):
     s=importlib.util.spec_from_file_location(name,HERE/path);m=importlib.util.module_from_spec(s);sys.modules[name]=m;s.loader.exec_module(m);return m
-sofa=native('sofa','native/sofa/sofacarp-002.py')
-motif=native('motif','native/motif/foundry.py')
 def source_check():
     for path,sha in read(HERE/'DONORS.json').items():
         require(filehash(HERE/path)==sha,'HOLD_CHANGED_DONOR:'+path)
     return True
+# Verify the admitted source copy before importing its modules.
+source_check()
+from archive import Archive
+import ghot_archive as G
+sofa=native('sofa','native/sofa/sofacarp-002.py')
+motif=native('motif','native/motif/foundry.py')
 def search(a,q):
     out=[];offset=0
     while True:
