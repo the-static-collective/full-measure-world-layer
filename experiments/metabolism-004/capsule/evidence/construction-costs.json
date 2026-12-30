@@ -1,0 +1,38 @@
+{
+  "gap": {
+    "wall_ms": 137.491,
+    "cpu_ms": 137.161
+  },
+  "graft": {
+    "wall_ms": 372.68,
+    "cpu_ms": 446.591
+  },
+  "cannon": {
+    "wall_ms": 407.534,
+    "cpu_ms": 450.221
+  },
+  "capillary": {
+    "wall_ms": 160.506,
+    "cpu_ms": 175.377
+  },
+  "motif-build": {
+    "wall_ms": 460.573,
+    "cpu_ms": 477.21
+  },
+  "motif-run": {
+    "wall_ms": 1368.281,
+    "cpu_ms": 1545.221
+  },
+  "graft-tests": {
+    "wall_ms": 606.293,
+    "cpu_ms": 721.527
+  },
+  "cannon-tests": {
+    "wall_ms": 794.6,
+    "cpu_ms": 1001.574
+  },
+  "memory-tests": {
+    "wall_ms": 368.338,
+    "cpu_ms": 487.089
+  }
+}

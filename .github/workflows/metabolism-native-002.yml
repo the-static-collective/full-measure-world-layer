@@ -1,0 +1,48 @@
+name: Metabolism 002 native donor crossing
+on:
+  pull_request:
+    paths:
+      - 'experiments/metabolism-001/**'
+      - '.github/workflows/metabolism-native-002.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-crossing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/full-measure-world-layer
+          ref: fa44f99ea82137808c248fe0747e599142d5429f
+          path: donors/plenty
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/Jubilee-treasury
+          ref: e3783ed8a9a0c5ac731b9b560aea662bacd75bd9
+          path: donors/treasury
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/static-os
+          ref: 0d460524d0db129a8cccb0661cb9f533f3e6793b
+          path: donors/staticOs
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: the-static-collective/GHoT
+          ref: cf2c1302a196a4b33d654971b9c45a7e80de9ed8
+          path: donors/ghot
+          persist-credentials: false
+      - name: Original local kernel
+        run: node --test experiments/metabolism-001/kernel.test.mjs
+      - name: Execute pinned native crossing and negative controls
+        run: node --experimental-strip-types experiments/metabolism-001/native-crossing.mjs donors

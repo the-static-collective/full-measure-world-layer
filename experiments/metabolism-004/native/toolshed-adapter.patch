@@ -1,0 +1,86 @@
+--- native/toolshed-original.py	2026-12-30 11:07:48.802685733 -0600
++++ native/toolshed.py	2026-12-30 11:10:29.009833110 -0600
+@@ -32,12 +32,16 @@
+  need(p.stat().st_size<=MAX,'Held oversized file')
+  return p.read_bytes()
+ class Shed:
+- def __init__(self,home,source=SOURCE,node=NODE):
++ def __init__(self,home,source=SOURCE,node=NODE,*,trusted_catalog=None,app=APP,artifact_name="index.html",build_output="WINDOWSEED.html"):
+   self.home=P(home).absolute();self.source=P(source).absolute();self.node=P(node).absolute()
+   need(not self.home.is_symlink(),'Choose an unlinked ToolShed home')
+   self.home.mkdir(mode=0o700,parents=True,exist_ok=True)
+   self.objects=self.home/'objects';self.objects.mkdir(mode=0o700,exist_ok=True);need(not self.objects.is_symlink(),'Held linked object store')
+-  self.catalog=json.loads((BASE/'catalog.json').read_text());self.releases=self.catalog['apps'][APP]['releases']
++  self.app=app
++  need((app,artifact_name,build_output) in [(APP,'index.html','WINDOWSEED.html'),('local-receipt-digest','instrument.json','INSTRUMENT.json'),('synthetic-inspection','instrument.json','INSTRUMENT.json')],'Undeclared adapter')
++  need(trusted_catalog is None if app==APP else trusted_catalog is not None,'Select locally trusted catalog')
++  self.artifact_name=artifact_name;self.build_output=build_output
++  self.catalog=json.loads((P(trusted_catalog) if trusted_catalog is not None else BASE/'catalog.json').read_text());self.releases=self.catalog['apps'][app]['releases']
+   self.lockpath=self.home/'lock';self.registry=self.home/'registry.json'
+  @contextlib.contextmanager
+  def locked(self):
+@@ -54,10 +58,10 @@
+   obj=self.objects/rid;need(obj.is_dir() and not obj.is_symlink(),'Built object missing')
+   r=json.loads(regular(obj/'receipt.json',self.objects));need(r.get('schema')=='static.toolshed.build/v1','Unknown receipt')
+   need(sha(canonical(r))==rid,'Build receipt changed')
+-  need(r.get('app')==APP and r.get('release') in self.releases,'Build not declared')
++  need(r.get('app')==self.app and r.get('release') in self.releases,'Build not declared')
+   rel=self.releases[r['release']]
+   need(r.get('output_sha256')==rel['output_sha256'] and r.get('inputs')==rel['inputs'] and r.get('source_commit')==self.catalog['source_commit'] and r.get('runtime')==self.catalog['runtime'],'Receipt does not match pinned release')
+-  b=regular(obj/'index.html',self.objects);need(sha(b)==r['output_sha256'],'Installed bytes changed: held')
++  b=regular(obj/self.artifact_name,self.objects);need(sha(b)==r['output_sha256'],'Installed bytes changed: held')
+   return r,b
+  def state(self):
+   with self.locked():
+@@ -72,14 +76,14 @@
+      try:
+       rec,_=self.check(path.name);candidates.append({'id':path.name,'release':rec['release'],'state':'checked'})
+      except (ValueError,OSError):candidates.append({'id':path.name,'state':'held'})
+-   return {'app':APP,'origin':ORIGIN,'active':active,'releases':{k:v['label'] for k,v in self.releases.items()},'builds':candidates,'history':r['history']}
++   return {'app':self.app,'origin':ORIGIN,'active':active,'releases':{k:v['label'] for k,v in self.releases.items()},'builds':candidates,'history':r['history']}
+  def prepare(self,release):
+   need(release in self.releases,'No such pinned release')
+   rel=self.releases[release]
+   with self.locked():
+    version=subprocess.check_output([str(self.node),'--version'],timeout=10,text=True).strip()
+    runtime='node '+version;need(runtime==self.catalog['runtime'],'Node runtime does not match recipe lock')
+-   receipt={'schema':'static.toolshed.build/v1','app':APP,'release':release,'source_commit':self.catalog['source_commit'],'runtime':runtime,'inputs':rel['inputs'],'output_sha256':rel['output_sha256']}
++   receipt={'schema':'static.toolshed.build/v1','app':self.app,'release':release,'source_commit':self.catalog['source_commit'],'runtime':runtime,'inputs':rel['inputs'],'output_sha256':rel['output_sha256']}
+    rid=sha(canonical(receipt));obj=self.objects/rid
+    # Reverify all exact native inputs even when an earlier build exists.
+    with tempfile.TemporaryDirectory(prefix='build-',dir=self.home) as temp:
+@@ -89,12 +93,12 @@
+      dest=t/item['path'];dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+     cp=subprocess.run([str(self.node),'build.mjs'],cwd=t,env={'PATH':'/usr/local/bin:/usr/bin:/bin','HOME':str(t),'LANG':'C'},capture_output=True,timeout=60)
+     need(cp.returncode==0,'Native build failed: '+cp.stderr.decode(errors='replace')[:500])
+-    b=regular(t/'WINDOWSEED.html',t);need(sha(b)==rel['output_sha256'],'Build differs from witnessed original')
++    b=regular(t/self.build_output,t);need(sha(b)==rel['output_sha256'],'Build differs from witnessed original')
+     if obj.exists():self.check(rid)
+     else:
+      staging=P(tempfile.mkdtemp(prefix='.object-',dir=self.objects))
+      try:
+-      atomic(staging/'index.html',b);atomic(staging/'receipt.json',canonical(receipt));os.rename(staging,obj)
++      atomic(staging/self.artifact_name,b);atomic(staging/'receipt.json',canonical(receipt));os.rename(staging,obj)
+       fd=os.open(self.objects,os.O_DIRECTORY);os.fsync(fd);os.close(fd)
+      finally:
+       if staging.exists():shutil.rmtree(staging)
+@@ -109,11 +113,19 @@
+    need(len(r['history'])<1000,'History limit; preserve history and stop')
+    r['history'].append({'op':'rollback' if rollback else 'activate','from':expected,'to':rid,'release':rec['release']});r['active']=rid
+    atomic(self.registry,canonical(r));return {'active':rid,'release':rec['release'],'previous':expected}
++ def withdraw(self,expected,confirm):
++  need(confirm is True,'Explicit withdrawal confirmation required')
++  with self.locked():
++   r=self.read();need(expected is not None and r['active']==expected,'Active version changed. Review again')
++   need(len(r['history'])<1000,'History limit; preserve history and stop')
++   rec,_=self.check(expected);r['history'].append({'op':'withdraw','from':expected,'to':None,'release':rec['release']});r['active']=None
++   atomic(self.registry,canonical(r));return {'active':None,'previous':expected}
+  def artifact(self):
+   with self.locked():
+    r=self.read();need(r['active'],'No app active. Open ToolShed first')
+    return self.check(r['active'])[1]
+ def serve(shed):
++ need(shed.app==APP,'CLI instrument has no HTML service')
+  key=secrets.token_urlsafe(32)
+  class Common(http.server.BaseHTTPRequestHandler):
+   timeout=90

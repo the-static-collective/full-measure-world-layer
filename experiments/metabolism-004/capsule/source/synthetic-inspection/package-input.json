@@ -1,0 +1,10 @@
+{
+  "app": "synthetic-inspection",
+  "files": [
+    "run.mjs",
+    "inspected.mjs",
+    "TEACHME.json",
+    "USEME.md",
+    "review.json"
+  ]
+}

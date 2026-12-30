@@ -1,0 +1,48 @@
+{
+  "schema": "metabolism.ecology-005/v0",
+  "quest": "local-inference",
+  "held": {
+    "schema": "metabolism.choice/v0",
+    "cut": "metabolism-001-2026-12-30",
+    "sessionId": "graduation-fixture",
+    "questId": "local-inference",
+    "choice": "hold",
+    "authority": "none",
+    "originalTask": "UNTOUCHED_BY_PURE_MODULE",
+    "pledge": "NOT_CREATED",
+    "deed": "NOT_AWARDED",
+    "workspace": null
+  },
+  "recruitmentDraft": {
+    "schema": "metabolism.recruitment-draft/v0",
+    "cut": "metabolism-001-2026-12-30",
+    "questId": "local-inference",
+    "title": "Reduce repeated model calls",
+    "body": "Compare a repetitive model-assisted operation with a deterministic or local alternative.",
+    "terms": "voluntary-open-source-no-compensation-promised",
+    "source": {
+      "repository": "the-static-collective/full-measure-world-layer",
+      "ref": "feat/plenty-001-scarcity-inverter",
+      "path": "src/lib/plentySpecimen/index.ts",
+      "blob": "0c4c8bd6c62d279cdc21101d067105f341dc9099"
+    },
+    "returnCondition": "Comparable fixtures, failure cases, measured time and compute costs.",
+    "channel": "manual-review-before-publication",
+    "spendCents": 0,
+    "publication": "NOT_SENT",
+    "authority": "none"
+  },
+  "assessment": {
+    "dependency": "model-inference",
+    "state": "AWAITING_REVIEW",
+    "periodDeltaCents": 0,
+    "evidenceClass": "synthetic",
+    "authority": "none",
+    "authenticatedReview": false,
+    "verifiedSavings": null,
+    "treasuryAllocation": null
+  },
+  "warning": "0 denotes no spend in this fixture, not actual provider costs. CPU milliseconds are not cents.",
+  "realSavingsEstablished": false,
+  "resourceAllocation": null
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "repo": "BananaSpork",
+    "commit": "23383c60cdb194ebb210fe538a2709e9f2a38c07",
+    "path": "src/domain/intelligence/localReceiptDigest.ts",
+    "blob": "8709332b6d8154e364f573b998f380278c8142b9",
+    "sha256": "4e417b5aa70c53a91bc54e6ba5daa2969640436f685715e1a99183b695950ff6",
+    "bytes": 1048
+  },
+  {
+    "repo": "BananaSpork",
+    "commit": "23383c60cdb194ebb210fe538a2709e9f2a38c07",
+    "path": "src/domain/intelligence/types.ts",
+    "blob": "8b007a244cbf7c5de4208feca63ec05160a08f65",
+    "sha256": "26e63b7c22db71ae5fe3851951dd47f0bc98eb9ca0855851aaef861e4625b46e",
+    "bytes": 2401
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/toolshed-003/toolshed.py",
+    "blob": "7cb239d6de0a764faed2fb419ecbf22205840f5f",
+    "sha256": "3174e550b64d524753253a84b84f5bffb5d696f2e55e58e16838c0dbea9d5fe8",
+    "bytes": 10484
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/toolshed-003/test_toolshed.py",
+    "blob": "0455c65c181c96c1bc6f486bdfa9ae91f2498a11",
+    "sha256": "3e66940c6d277cdfba402c9928f743f602babaf65fff8712435db00cc4f4b326",
+    "bytes": 2567
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/forge/toolshed-003/catalog.json",
+    "blob": "bf9244eb0de17cab5bc1aea410118aa843220cc6",
+    "sha256": "600783667f7dce635cd4290cd52bd62e2cca45d394efe8911a3aac1b66a7889e",
+    "bytes": 4125
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/static_memory.py",
+    "blob": "104771ffd31b0578bcfb8f92fe517706766bf714",
+    "sha256": "8309193ee84d7a02ee63a6c02e8ba77c3d9b33e2b0edd4a2ff9d41e1ae369674",
+    "bytes": 9911
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/ghot_archive.py",
+    "blob": "f1931fab139cad513b98c3fa7cdb5a64c1230e66",
+    "sha256": "e39364b80f5243aa0032254e70b532b15dbccff22072e050f8d24da78e5108c9",
+    "bytes": 22490
+  },
+  {
+    "repo": "static-os",
+    "commit": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+    "path": "workshop/offline/ghot_presence.py",
+    "blob": "4456da271491e770bbb838e3a915207342694a5b",
+    "sha256": "85ee5f7daf8c71e164112f3c5bb3cf0c9215fa76dc2f644e45727a34c8dc1a8e",
+    "bytes": 794
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "30564cdf60ffb34769c496c91e79aade356a41ec",
+    "path": "experiments/door-foundry-005/impossibility.py",
+    "blob": "1fdaabd8bbba15cbff32fc5e3925049796593c0a",
+    "sha256": "6cf3ae3fa020e656761090187098f6015301725d63d7cfde2cdb24809592b3f2",
+    "bytes": 5316
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "30564cdf60ffb34769c496c91e79aade356a41ec",
+    "path": "experiments/door-foundry-005/build.py",
+    "blob": "622a953bc928f493544fddf01426be5576ea422e",
+    "sha256": "6f0a43c04218a04d2ccf3786a8174ba8deb502e38076c89845b68aad52934d8b",
+    "bytes": 9434
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "30564cdf60ffb34769c496c91e79aade356a41ec",
+    "path": "experiments/door-foundry-005/run_extended.py",
+    "blob": "c234c5222e76ea43b5f162121921aac3dda6f203",
+    "sha256": "8f28a318c1e37faa9c720e02ab28bd969deb16ecbaebf69f1578d9fb7e799986",
+    "bytes": 8267
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "30564cdf60ffb34769c496c91e79aade356a41ec",
+    "path": "experiments/door-foundry-005/apply.mjs",
+    "blob": "4265ed389ad3de958dc7e0665aace2010783f86a",
+    "sha256": "54d2212a8d89cba4ccb88114114aa7f7d5f9c116a4241773e273cb62872d4133",
+    "bytes": 751
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "30564cdf60ffb34769c496c91e79aade356a41ec",
+    "path": "experiments/door-foundry-005/test_missing_operator.py",
+    "blob": "c3d87f61d99029c228693f73c459b232054d0a22",
+    "sha256": "5047e57ca8e5bd9948732bf118dfdd91e77a295f125fcb4a6827c5a623498c0c",
+    "bytes": 8322
+  },
+  {
+    "repo": "MOTIF",
+    "commit": "5ee9207f04af2826750863526af7f92b31ef8578",
+    "path": "experiments/002/motif002.py",
+    "blob": "b9f1e7b7879a94f7ef3869bc305608c4d7fa8695",
+    "sha256": "d3252c490d7a4c8f3bf617c3ca9da2fcd9ecc575dcf4baf084171b08cfcd1581",
+    "bytes": 9725
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+    "path": "src/missing-operator-forge-029.mjs",
+    "blob": "3ce0366a26b927a63cf22f0e99a70e4f3db89258",
+    "sha256": "deb21aa29d09831cf8bbea07cc232b0188f298b311c4d6a64cd2d1193733c3ad",
+    "bytes": 7907
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+    "path": "scripts/run-forge-029.mjs",
+    "blob": "2db20583f51de006b4ef121459a1a0b73c29dfc2",
+    "sha256": "9e83cdeb630c2379b29a0f4bd406cd233fcc00a67369c0cb60a531296ada85c1",
+    "bytes": 970
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+    "path": "test/missing-operator-forge-029.test.mjs",
+    "blob": "da6f79812975eef79b2aabde932051cd54f4ef45",
+    "sha256": "29689c76d0213a4e534bc28462c636755181f7175104a76a8097b22f113cddae",
+    "bytes": 5360
+  },
+  {
+    "repo": "CANNON",
+    "commit": "03f8c012b3d6eb48ed821a2be25aa5fd6a48970c",
+    "path": "experiments/cannon-094/verify.mjs",
+    "blob": "bf544f446f30a48eb485f9c30dbe999883ec1c43",
+    "sha256": "3d7826e14a27bb541b0342ef2e01e0bebc275cd6286ee285442b7c457ca979ae",
+    "bytes": 9666
+  },
+  {
+    "repo": "CANNON",
+    "commit": "03f8c012b3d6eb48ed821a2be25aa5fd6a48970c",
+    "path": "experiments/cannon-094/test-verify.mjs",
+    "blob": "c487bfaca31c1701fa42a77a7919dee86d0407b3",
+    "sha256": "7ae97fd2d927d456cad36189008c6cb14d3b828c73156b4f1a44dbc1ac551c94",
+    "bytes": 4419
+  },
+  {
+    "repo": "static-workbench",
+    "commit": "1d78628c87338a91d049d210719602583d2203e5",
+    "path": "scripts/capillary-006.mjs",
+    "blob": "840f43bd01693f60df5de7ae41533549c48040f6",
+    "sha256": "8aa6e3a885af5820de1e95a7862da4979e56ff7ffb3516ceed18e1c9340b7a2f",
+    "bytes": 2527
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "src/experience-memory-028.mjs",
+    "blob": "b1cf697e5049a931fc4133d152e372d4b1e81ec1",
+    "sha256": "3287d2492211e57187e98013b8dab5cbd59df29f1c72eac80b8747b780ae024c",
+    "bytes": 8050
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "src/capability-gardener-027.mjs",
+    "blob": "a8d74c3b236f1a53018a458b767ed0ac0120d243",
+    "sha256": "b300ef1ef9a68d9591cef5a74daa56e33e8344914320236dbf3f7fe9fecfad9e",
+    "bytes": 8200
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "src/discovered-adapter-026.mjs",
+    "blob": "3227361a543fbfaa19cc445edfa64757f2b52c71",
+    "sha256": "ef0ab38ce5d903d339851a486bf655dd5698a637736ff15a6241629ac453ff67",
+    "bytes": 4467
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "vendor/alex/api-discovery-026.mjs",
+    "blob": "67b851c9ea58d4aa92ca159000e982c312cd2335",
+    "sha256": "02b0827c5db7f13c3a740c06ff7974941f90a8bc3a43b159094e1226730d5ede",
+    "bytes": 12120
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "vendor/alex/eagle-eye-providers-025.mjs",
+    "blob": "5c095be409d2ace0d39765c4316471702d88acb5",
+    "sha256": "a5aff63a009df6002ff89be0906e44b4b3e6ef84d1da3d42ea3dec8cbcdf9feb",
+    "bytes": 11018
+  },
+  {
+    "repo": "GRAFT",
+    "commit": "54063332f0370fbd302a2354e71d08526d41afba",
+    "path": "test/experience-memory-028.test.mjs",
+    "blob": "73e9b39a8d7c3b06aa791034a4e8ce2a37d83677",
+    "sha256": "3c42de6ebe366a848986ae7885114f5d88ba95d0509a185f5d8e7f6caac6678a",
+    "bytes": 6984
+  }
+]

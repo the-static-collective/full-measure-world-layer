@@ -1,0 +1,28 @@
+name: METABOLISM Composing Hand
+on:
+  pull_request:
+    paths:
+      - 'experiments/metabolism-006/**'
+      - '.github/workflows/metabolism-composing-hand.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cold-synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Native regressions and synthetic cold crossing
+        working-directory: experiments/metabolism-006
+        run: |
+          python offline-linux.py python trial.py --out "$RUNNER_TEMP/composing-hand"
+          python offline-linux.py node --test native/orchard/tests/*.cjs
+          python offline-linux.py python -m unittest discover -s native/motif -q
+          python offline-linux.py python -m unittest discover -s native/sofa/tests -q
+          python offline-linux.py python -m unittest discover -s native/fileport -p 'test*.py' -q

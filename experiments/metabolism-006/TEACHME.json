@@ -1,0 +1,11 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/full-measure-world-layer",
+  "purpose": "Compose a bounded local sequence from admitted typed capabilities.",
+  "useme": "USEME.md",
+  "capabilities": [
+    {"id":"composing-hand.compile","summary":"Find a bounded typed sequence of fixed local operations","inputs":["selected-input-types","selected-output-types","allowed-operators","planning-budget"],"outputs":["composing-hand.plan/v1"],"effects":[],"source":"hand.py","state":"candidate"},
+    {"id":"composing-hand.return","summary":"Validate and execute a selected plan with local selected archive and evidence","inputs":["composing-hand.plan/v1","selected-local-inputs"],"outputs":["composing-hand.return/v1"],"effects":["local-read","local-output"],"source":"hand.py","state":"candidate"}
+  ],
+  "neighbors":[]
+}

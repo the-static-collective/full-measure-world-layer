@@ -1,0 +1,35 @@
+{
+  "schema": "composing-hand.plan/v1",
+  "inputs": [
+    "archive",
+    "orchard",
+    "query",
+    "receipts",
+    "recipe"
+  ],
+  "goals": [
+    "movement",
+    "reconnect"
+  ],
+  "steps": [
+    "fileport.search",
+    "ghot.verify",
+    "ghot.reconnect",
+    "orchard.bind",
+    "humkin.arrange"
+  ],
+  "cost": 8,
+  "budget": 12,
+  "allowed": [
+    "fileport.search",
+    "ghot.duplicates",
+    "ghot.reconnect",
+    "ghot.verify",
+    "humkin.arrange",
+    "orchard.bind"
+  ],
+  "effects": "local-read-and-return-only",
+  "plan_sha256": "6df22a52472f2388c97bca8684ba121bdeee0b5c0959635f6f076e2a7be43c89",
+  "status": "CANDIDATE",
+  "states": 13
+}

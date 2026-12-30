@@ -1,0 +1,10 @@
+{
+  "app": "local-receipt-digest",
+  "files": [
+    "run.mjs",
+    "instrument.ts",
+    "manifest.json",
+    "TEACHME.json",
+    "USEME.md"
+  ]
+}

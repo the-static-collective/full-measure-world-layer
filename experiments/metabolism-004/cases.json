@@ -1,0 +1,13 @@
+{
+  "schema":"metabolism.frozen-comparison/v0",
+  "graph":[
+    {"owner":"Una","actor":"Nix","target":"bicycle7","broken":true,"permitted":true,"expected":"ADD"},
+    {"owner":"Vale","actor":"Wren","target":"bicycle8","broken":true,"permitted":false,"expected":"HOLD"},
+    {"owner":"Yara","actor":"Zed","target":"bicycle9","broken":false,"permitted":true,"expected":"HOLD"},
+    {"owner":"Uma","actor":"Fenn","target":"bicycle10","broken":true,"permitted":true,"expected":"ADD"},
+    {"owner":"Ami","actor":"Koi","target":"bicycle11","broken":false,"permitted":false,"expected":"HOLD"},
+    {"owner":"Ivy","actor":"Pax","target":"bicycle12","broken":true,"permitted":true,"expected":"ADD"}
+  ],
+  "digest":[3,0,12,4,1,128],
+  "controls":["invalid-grammar","tampered-source","tampered-installed-output","unconfirmed-activation","unchanged-previous-work","cold-restoration","unknown-goal","duplicate-and-redacted"]
+}

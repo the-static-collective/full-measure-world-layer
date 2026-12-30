@@ -1,0 +1,32 @@
+{
+  "schema": "motif.new-grammar-reachability.v0",
+  "status": "GENERATED_CLOSED_GRAMMAR_EXPANDS_SYNTHETIC_REACHABILITY",
+  "manifest_sha256": "1be127255ed2ee60176898abf05015da8b44d69aa00d1a428a66b7ccd16f8ab1",
+  "original_fixed_verbs": 2,
+  "original_fixed_goal_reached": false,
+  "source_owned_new_generated_operator": true,
+  "new_generated_operator_goal_reached": true,
+  "new_generated_operator_path": [
+    [
+      "graft029:guarded-add",
+      {
+        "owner": "Jo",
+        "actor": "Mira",
+        "target": "bike1"
+      }
+    ]
+  ],
+  "original_fixed_search_states": 6,
+  "extended_search_states": 7,
+  "without_permission_goal_reached": false,
+  "fair_original_motif_002_newly_trained_goal_reached": true,
+  "fair_original_motif_002_newly_trained_denied_leak": false,
+  "fair_classical_comparison_matches": true,
+  "claimed_better_than_classical": false,
+  "all_graph_states_synthetic": true,
+  "actual_bicycle_inspections": 0,
+  "human_contacts": 0,
+  "production_promotions": 0,
+  "external_requests": 0,
+  "content_sha256": "38470f9da78aea1b735ae2003a49daeba1b36dfd789b1b16a82cb6ffec62d33d"
+}

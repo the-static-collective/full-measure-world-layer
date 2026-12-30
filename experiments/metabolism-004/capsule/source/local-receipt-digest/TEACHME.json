@@ -1,0 +1,22 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/BananaSpork",
+  "purpose": "Offline factual projection, no semantic synthesis or authorization",
+  "useme": "USEME.md",
+  "capabilities": [
+    {
+      "id": "local.receipt.digest",
+      "summary": "Return latest three eligible supplied projected receipts",
+      "inputs": [
+        "metabolism.receipt-projection/v0"
+      ],
+      "outputs": [
+        "metabolism.instrument-result/v0"
+      ],
+      "effects": [],
+      "source": "instrument.ts",
+      "state": "candidate"
+    }
+  ],
+  "neighbors": []
+}
