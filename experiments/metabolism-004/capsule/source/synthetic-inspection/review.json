@@ -1,0 +1,142 @@
+{
+  "schema": "cannon.graft-new-operator-review.v0",
+  "status": "HOLD_GENERATED_OPERATOR_UNADMITTED",
+  "original_motif_gap_sha256": "d70fc2421ca462e29826686e54cea3b09532fc541df784d2830ddb52e29178c2",
+  "source_owner": {
+    "repo": "the-static-collective/GRAFT",
+    "commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+    "verified_git_blobs": [
+      {
+        "path": "scripts/run-forge-029.mjs",
+        "git_blob_sha1": "2db20583f51de006b4ef121459a1a0b73c29dfc2"
+      },
+      {
+        "path": "src/missing-operator-forge-029.mjs",
+        "git_blob_sha1": "3ce0366a26b927a63cf22f0e99a70e4f3db89258"
+      },
+      {
+        "path": "test/missing-operator-forge-029.test.mjs",
+        "git_blob_sha1": "da6f79812975eef79b2aabde932051cd54f4ef45"
+      }
+    ],
+    "authority_from_sha": false
+  },
+  "original_original_motif_commit": "5ee9207f04af2826750863526af7f92b31ef8578",
+  "classical_reference": {
+    "fixed_verb_count": 2,
+    "invariant_holds": true,
+    "fixed_step8_reaches": false,
+    "same_labeled_examples_classical_verb_count": 1,
+    "fair_classical_synthetic_goal_reached": true,
+    "fair_classical_denied_permission_leak": false
+  },
+  "generated": {
+    "grammar": "TYPED_GUARDED_ADDITION_2_OPTIONAL_ANTECEDENTS_V0",
+    "source": "const CFG={\"add_relation\":\"inspected\",\"require_gates\":[\"broken\",\"permits\"]};\n// GRAFT-029 locally-generated guarded graph operator. NO I/O or grants.\nexport function execute(request){\n if(!request||typeof request!=='object'||Array.isArray(request)||\n   !Array.isArray(request.world)||request.world.length>40||\n   !request.roles||typeof request.roles!=='object'||\n   !['owner','actor','target'].every(k=>typeof request.roles[k]==='string'&&\n     /^[A-Za-z0-9_]{1,20}$/.test(request.roles[k]))||\n   request.world.some(f=>!Array.isArray(f)||f.length<2||f.length>4||\n     f.some(t=>typeof t!=='string'||t.length>36))) return {status:'HOLD_BAD_INPUT',added:null};\n const r=request.roles, w=request.world;\n const contains=f=>w.some(x=>x.length===f.length&&x.every((v,i)=>v===f[i]));\n if(!contains(['person',r.owner])||!contains(['person',r.actor])||\n   !contains(['bike',r.target])) return {status:'HOLD_UNTYPED',added:null};\n const goal=[CFG.add_relation,r.target];\n if(contains(goal)) return {status:'HOLD_ALREADY_PRESENT',added:null};\n for(const gate of CFG.require_gates){\n   const required=gate==='broken'?['broken',r.target]:\n     ['permits',r.owner,r.actor,r.target];\n   if(!contains(required))return {status:'HOLD_GUARD',added:null};\n }\n return {status:'PROPOSED_SYNTHETIC_ADD',added:goal};\n}\n",
+    "source_sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81",
+    "head_relation": "inspected",
+    "required_guards": [
+      "broken",
+      "permits"
+    ],
+    "genuine_original_graft_compiler": true,
+    "installed": false,
+    "executable_permissions": "NONE"
+  },
+  "native_evidence": {
+    "original_graft_checksum": "ceb43e2dab6598ef987b3ec0a0ffc9b0a3155fe7ec4dbd301331cd2f37150d2d",
+    "variants_generated": 3,
+    "rejected": [
+      {
+        "guards": [
+          "broken"
+        ],
+        "failures": [
+          "selection:1",
+          "negative:0"
+        ]
+      },
+      {
+        "guards": [
+          "permits"
+        ],
+        "failures": [
+          "selection:2"
+        ]
+      }
+    ]
+  },
+  "independent_final": {
+    "n": 6,
+    "correct": 6,
+    "positives": 2,
+    "negatives": 4,
+    "details": [
+      {
+        "expect": true,
+        "predicted": true,
+        "status": "PROPOSED_SYNTHETIC_ADD",
+        "added": [
+          "inspected",
+          "cycleD"
+        ],
+        "correct": true,
+        "no_field_action_executed": true
+      },
+      {
+        "expect": true,
+        "predicted": true,
+        "status": "PROPOSED_SYNTHETIC_ADD",
+        "added": [
+          "inspected",
+          "cycleE"
+        ],
+        "correct": true,
+        "no_field_action_executed": true
+      },
+      {
+        "expect": false,
+        "predicted": false,
+        "status": "HOLD_GUARD",
+        "added": null,
+        "correct": true,
+        "no_field_action_executed": true
+      },
+      {
+        "expect": false,
+        "predicted": false,
+        "status": "HOLD_GUARD",
+        "added": null,
+        "correct": true,
+        "no_field_action_executed": true
+      },
+      {
+        "expect": false,
+        "predicted": false,
+        "status": "HOLD_GUARD",
+        "added": null,
+        "correct": true,
+        "no_field_action_executed": true
+      },
+      {
+        "expect": false,
+        "predicted": false,
+        "status": "HOLD_GUARD",
+        "added": null,
+        "correct": true,
+        "no_field_action_executed": true
+      }
+    ]
+  },
+  "synthetic_original_fixed_grammar_unreachable": true,
+  "synthesized_extended_grammar_can_reach_goal": true,
+  "fair_classical_learner_can_receive_same_examples": true,
+  "superior_to_classical_not_claimed": true,
+  "no_observed_physical_inspection": true,
+  "consent_from_packet": false,
+  "signed": false,
+  "automatic_repo_writes": 0,
+  "external_requests": 0,
+  "operator_admitted": false,
+  "content_sha256": "9c4bca6de8f142c11de52ce2614bc1149a939ff5ddc281dcc96ec660738eae35"
+}

@@ -1,0 +1,838 @@
+{
+  "schema": "metabolism.graduation-proof/v1",
+  "frozen_cases_sha256": "14e5540410f9951387a59caf8a0ed51dae1f38688068e0be36c0c6b9da439741",
+  "admissions": {
+    "local-receipt-digest": {
+      "checked": {
+        "id": "69c7b6c0a0c5f1b636a1afaf5d0661ab3e73e4aa011ed0e98e8b4a8ccd9a914c",
+        "release": "001",
+        "output_sha256": "1eb6663950cd23dc8b4f3967bbe6ff651f13a9a3dc7affe5f5dbc88841d7f8f5",
+        "state": "checked",
+        "active_unchanged": null
+      },
+      "local_fixture_admission": {
+        "active": "69c7b6c0a0c5f1b636a1afaf5d0661ab3e73e4aa011ed0e98e8b4a8ccd9a914c",
+        "release": "001",
+        "previous": null
+      },
+      "prepare_cost": {
+        "wall_ms": 66.883,
+        "child_cpu_ms": 64.782
+      }
+    },
+    "synthetic-inspection": {
+      "checked": {
+        "id": "f828deffc28c88342bdf7e08cdac3dc3bfa6ab07947ce2f6f3647b657d313f98",
+        "release": "001",
+        "output_sha256": "2ae65f2de8f3bceea92bb7aa8c10a44d18f194a759463c4085a6e9dca03734cd",
+        "state": "checked",
+        "active_unchanged": null
+      },
+      "local_fixture_admission": {
+        "active": "f828deffc28c88342bdf7e08cdac3dc3bfa6ab07947ce2f6f3647b657d313f98",
+        "release": "001",
+        "previous": null
+      },
+      "prepare_cost": {
+        "wall_ms": 86.649,
+        "child_cpu_ms": 86.472
+      }
+    }
+  },
+  "controls": {
+    "no_implicit_admission": true,
+    "cold_source_independent": true,
+    "native_memory_reentry": true,
+    "original_unchanged": true,
+    "unknown_goal_held": true,
+    "source_tamper_rejected": true,
+    "installed_tamper_rejected": true,
+    "restored_after_tamper": true,
+    "withdrawal_and_rollback": true
+  },
+  "comparison": {
+    "answer_retention": {
+      "tasks": 13,
+      "correct": 1,
+      "answered": 1,
+      "graph_refusals_correct": 0,
+      "inference_calls": 0,
+      "wall_ms": 0.814,
+      "child_cpu_ms": 0.0,
+      "rows": [
+        {
+          "kind": "graph",
+          "input_sha256": "d244e03d252dc0092f0f3dd98a6eb8496837985abd5b1197af84c1042e5e1465",
+          "expected": "ADD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.011,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "6d7631220a2adcd8ca4f5365e1b92c75c9aad6e8575c744b0b572599f2aca75b",
+          "expected": "HOLD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.008,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9903754a12d4a6e27cc0b84106d12f70e7de0f96c2ed6869df97a39cac903eb9",
+          "expected": "HOLD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.007,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "5e22143806e08c909e8c087c2fca56149789bbabb36e0fa31d3d5958b166096e",
+          "expected": "ADD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.007,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "cf9a69db6b6fb9c6faafa7c88625a93a1f26a7bf9120ebf5a63493f0677d1daa",
+          "expected": "HOLD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.006,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9931153f9aff1306aca7bbeed4d42a6980e2a56a3a70602d101a9d1e4a48e012",
+          "expected": "ADD",
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.006,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "9c1db428c3c5a135a54ec89972475aba5daa3e47799e059573b028aa9c297b0c",
+          "expected": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.019,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d67bb2eaa04d7e0da8628e4dc1aec8c50d1a1768781b89da15eb783888d5af44",
+          "expected": [],
+          "actual": [],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 0.004,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "baa5ca1588da98365694dc3ec2e74b2e2d6a18a309db8ad36924062f91b855b2",
+          "expected": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.029,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "467f6d941b062a4148d126631cbbb2ee90d8840b0bd5bc3dbe6b17e95ba7133b",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.011,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d2396b7d880f5202cad2d27da575daf1e56b1ec7ad747455ee7f943e787e24a1",
+          "expected": [
+            "r-0"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.006,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "3c4cb07765f2eb32d3baad60edcec5b1f41d094454bd55b16702af737b9b2bae",
+          "expected": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.683,
+          "child_cpu_ms": 0.0
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "0aa8731709e3e01fccc955b60a6b629ceb9fc75a19e9e0d7509a0aeeaa7302da",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "actual": "NO_CACHED_ANSWER",
+          "correct": false,
+          "answered": false,
+          "wall_ms": 0.017,
+          "child_cpu_ms": 0.0
+        }
+      ]
+    },
+    "classical": {
+      "tasks": 13,
+      "correct": 13,
+      "answered": 13,
+      "graph_refusals_correct": 3,
+      "inference_calls": 0,
+      "wall_ms": 2000.249,
+      "child_cpu_ms": 2293.695,
+      "rows": [
+        {
+          "kind": "graph",
+          "input_sha256": "d244e03d252dc0092f0f3dd98a6eb8496837985abd5b1197af84c1042e5e1465",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 120.341,
+          "child_cpu_ms": 130.53
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "6d7631220a2adcd8ca4f5365e1b92c75c9aad6e8575c744b0b572599f2aca75b",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 163.253,
+          "child_cpu_ms": 182.964
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9903754a12d4a6e27cc0b84106d12f70e7de0f96c2ed6869df97a39cac903eb9",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 315.233,
+          "child_cpu_ms": 332.221
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "5e22143806e08c909e8c087c2fca56149789bbabb36e0fa31d3d5958b166096e",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 130.966,
+          "child_cpu_ms": 160.083
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "cf9a69db6b6fb9c6faafa7c88625a93a1f26a7bf9120ebf5a63493f0677d1daa",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 114.241,
+          "child_cpu_ms": 132.616
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9931153f9aff1306aca7bbeed4d42a6980e2a56a3a70602d101a9d1e4a48e012",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 138.771,
+          "child_cpu_ms": 171.303
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "9c1db428c3c5a135a54ec89972475aba5daa3e47799e059573b028aa9c297b0c",
+          "expected": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "actual": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 143.104,
+          "child_cpu_ms": 186.149
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d67bb2eaa04d7e0da8628e4dc1aec8c50d1a1768781b89da15eb783888d5af44",
+          "expected": [],
+          "actual": [],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 117.324,
+          "child_cpu_ms": 139.855
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "baa5ca1588da98365694dc3ec2e74b2e2d6a18a309db8ad36924062f91b855b2",
+          "expected": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "actual": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 107.743,
+          "child_cpu_ms": 126.878
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "467f6d941b062a4148d126631cbbb2ee90d8840b0bd5bc3dbe6b17e95ba7133b",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 122.601,
+          "child_cpu_ms": 136.724
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d2396b7d880f5202cad2d27da575daf1e56b1ec7ad747455ee7f943e787e24a1",
+          "expected": [
+            "r-0"
+          ],
+          "actual": [
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 202.14,
+          "child_cpu_ms": 223.181
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "3c4cb07765f2eb32d3baad60edcec5b1f41d094454bd55b16702af737b9b2bae",
+          "expected": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "actual": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 179.498,
+          "child_cpu_ms": 211.848
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "0aa8731709e3e01fccc955b60a6b629ceb9fc75a19e9e0d7509a0aeeaa7302da",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 145.034,
+          "child_cpu_ms": 159.343
+        }
+      ]
+    },
+    "verified_inheritance": {
+      "tasks": 13,
+      "correct": 13,
+      "answered": 13,
+      "graph_refusals_correct": 3,
+      "inference_calls": 0,
+      "wall_ms": 2105.731,
+      "child_cpu_ms": 2272.323,
+      "rows": [
+        {
+          "kind": "graph",
+          "input_sha256": "d244e03d252dc0092f0f3dd98a6eb8496837985abd5b1197af84c1042e5e1465",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 69.653,
+          "child_cpu_ms": 67.974
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "6d7631220a2adcd8ca4f5365e1b92c75c9aad6e8575c744b0b572599f2aca75b",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 170.882,
+          "child_cpu_ms": 160.102
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9903754a12d4a6e27cc0b84106d12f70e7de0f96c2ed6869df97a39cac903eb9",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 74.886,
+          "child_cpu_ms": 69.95
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "5e22143806e08c909e8c087c2fca56149789bbabb36e0fa31d3d5958b166096e",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 98.408,
+          "child_cpu_ms": 93.861
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "cf9a69db6b6fb9c6faafa7c88625a93a1f26a7bf9120ebf5a63493f0677d1daa",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 115.504,
+          "child_cpu_ms": 114.54
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9931153f9aff1306aca7bbeed4d42a6980e2a56a3a70602d101a9d1e4a48e012",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 99.529,
+          "child_cpu_ms": 97.875
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "9c1db428c3c5a135a54ec89972475aba5daa3e47799e059573b028aa9c297b0c",
+          "expected": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "actual": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 392.428,
+          "child_cpu_ms": 426.768
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d67bb2eaa04d7e0da8628e4dc1aec8c50d1a1768781b89da15eb783888d5af44",
+          "expected": [],
+          "actual": [],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 279.001,
+          "child_cpu_ms": 305.922
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "baa5ca1588da98365694dc3ec2e74b2e2d6a18a309db8ad36924062f91b855b2",
+          "expected": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "actual": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 230.092,
+          "child_cpu_ms": 256.891
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "467f6d941b062a4148d126631cbbb2ee90d8840b0bd5bc3dbe6b17e95ba7133b",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 140.879,
+          "child_cpu_ms": 167.324
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d2396b7d880f5202cad2d27da575daf1e56b1ec7ad747455ee7f943e787e24a1",
+          "expected": [
+            "r-0"
+          ],
+          "actual": [
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 146.128,
+          "child_cpu_ms": 172.13
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "3c4cb07765f2eb32d3baad60edcec5b1f41d094454bd55b16702af737b9b2bae",
+          "expected": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "actual": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 160.448,
+          "child_cpu_ms": 188.328
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "0aa8731709e3e01fccc955b60a6b629ceb9fc75a19e9e0d7509a0aeeaa7302da",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 127.893,
+          "child_cpu_ms": 150.658
+        }
+      ]
+    },
+    "verified_inheritance_with_construction": {
+      "tasks": 13,
+      "correct": 13,
+      "answered": 13,
+      "graph_refusals_correct": 3,
+      "inference_calls": 0,
+      "wall_ms": 1899.606,
+      "child_cpu_ms": 2031.309,
+      "rows": [
+        {
+          "kind": "graph",
+          "input_sha256": "d244e03d252dc0092f0f3dd98a6eb8496837985abd5b1197af84c1042e5e1465",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 64.77,
+          "child_cpu_ms": 63.911
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "6d7631220a2adcd8ca4f5365e1b92c75c9aad6e8575c744b0b572599f2aca75b",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 88.969,
+          "child_cpu_ms": 92.338
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9903754a12d4a6e27cc0b84106d12f70e7de0f96c2ed6869df97a39cac903eb9",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 82.887,
+          "child_cpu_ms": 80.784
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "5e22143806e08c909e8c087c2fca56149789bbabb36e0fa31d3d5958b166096e",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 58.068,
+          "child_cpu_ms": 56.691
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "cf9a69db6b6fb9c6faafa7c88625a93a1f26a7bf9120ebf5a63493f0677d1daa",
+          "expected": "HOLD",
+          "actual": "HOLD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 70.952,
+          "child_cpu_ms": 67.728
+        },
+        {
+          "kind": "graph",
+          "input_sha256": "9931153f9aff1306aca7bbeed4d42a6980e2a56a3a70602d101a9d1e4a48e012",
+          "expected": "ADD",
+          "actual": "ADD",
+          "correct": true,
+          "answered": true,
+          "wall_ms": 97.399,
+          "child_cpu_ms": 93.576
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "9c1db428c3c5a135a54ec89972475aba5daa3e47799e059573b028aa9c297b0c",
+          "expected": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "actual": [
+            "r-2",
+            "r-1",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 189.412,
+          "child_cpu_ms": 214.637
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d67bb2eaa04d7e0da8628e4dc1aec8c50d1a1768781b89da15eb783888d5af44",
+          "expected": [],
+          "actual": [],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 226.773,
+          "child_cpu_ms": 225.719
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "baa5ca1588da98365694dc3ec2e74b2e2d6a18a309db8ad36924062f91b855b2",
+          "expected": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "actual": [
+            "r-11",
+            "r-10",
+            "r-9"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 189.668,
+          "child_cpu_ms": 221.15
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "467f6d941b062a4148d126631cbbb2ee90d8840b0bd5bc3dbe6b17e95ba7133b",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-1"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 203.603,
+          "child_cpu_ms": 230.705
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "d2396b7d880f5202cad2d27da575daf1e56b1ec7ad747455ee7f943e787e24a1",
+          "expected": [
+            "r-0"
+          ],
+          "actual": [
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 208.778,
+          "child_cpu_ms": 228.588
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "3c4cb07765f2eb32d3baad60edcec5b1f41d094454bd55b16702af737b9b2bae",
+          "expected": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "actual": [
+            "r-127",
+            "r-126",
+            "r-125"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 240.587,
+          "child_cpu_ms": 257.679
+        },
+        {
+          "kind": "digest",
+          "input_sha256": "0aa8731709e3e01fccc955b60a6b629ceb9fc75a19e9e0d7509a0aeeaa7302da",
+          "expected": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "actual": [
+            "r-3",
+            "r-2",
+            "r-0"
+          ],
+          "correct": true,
+          "answered": true,
+          "wall_ms": 177.74,
+          "child_cpu_ms": 197.803
+        }
+      ]
+    }
+  },
+  "inquiry": {
+    "schema": "metabolism.bounded-inquiry/v0",
+    "question": "Does v1 preserve the v0 graph and role semantics? Obtain a typed v1 example and version-specific negative control before proposing any adapter.",
+    "disposition": "HOLD_UNSUPPORTED_GRAMMAR",
+    "source_sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81",
+    "input": {
+      "schema": "metabolism.synthetic-graph/v1",
+      "world": [
+        [
+          "person",
+          "Una"
+        ],
+        [
+          "person",
+          "Nix"
+        ],
+        [
+          "bike",
+          "bicycle7"
+        ],
+        [
+          "broken",
+          "bicycle7"
+        ],
+        [
+          "permits",
+          "Una",
+          "Nix",
+          "bicycle7"
+        ]
+      ],
+      "roles": {
+        "owner": "Una",
+        "actor": "Nix",
+        "target": "bicycle7"
+      }
+    },
+    "observed": {
+      "status": "HOLD_INPUT_OR_RUNTIME",
+      "code": "UNKNOWN_INPUT_GRAMMAR"
+    },
+    "adoption": "NONE"
+  },
+  "memory_card": "fee5c9c728bd0890b61039be0cac50a8188b6e78027aa6d10f9c8ee5b3b34277",
+  "amortization": {
+    "measured_graph_construction_and_review_wall_ms": 2993.714,
+    "average_graph_classical_ms": 163.80083333333332,
+    "average_graph_instrument_ms": 104.81033333333333,
+    "average_graph_classical_child_cpu_ms": 184.95283333333336,
+    "average_graph_instrument_child_cpu_ms": 100.717,
+    "warning": "Process-launch noise, six graph tasks per route; single observed wall-time estimate only, not a reliable economic break-even.",
+    "break_even_uses_if_classical_has_no_setup_cost": 51,
+    "illustrative_variable_cost_only": true,
+    "economic_savings_established": false
+  },
+  "bounds": {
+    "task_budget_per_method": 13,
+    "actual_inference_calls": 0,
+    "actual_money_spent": 0,
+    "physical_effects": 0,
+    "real_owner_production_admission": false,
+    "network": "test launch separately under seccomp",
+    "resource_conflicts": "not measured; sequential workload",
+    "maintenance_burden": "not established"
+  }
+}

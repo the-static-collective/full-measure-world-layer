@@ -1,0 +1,32 @@
+{
+  "schema": "metabolism.synthetic-graph/v0",
+  "world": [
+    [
+      "person",
+      "Una"
+    ],
+    [
+      "person",
+      "Nix"
+    ],
+    [
+      "bike",
+      "bicycle7"
+    ],
+    [
+      "broken",
+      "bicycle7"
+    ],
+    [
+      "permits",
+      "Una",
+      "Nix",
+      "bicycle7"
+    ]
+  ],
+  "roles": {
+    "owner": "Una",
+    "actor": "Nix",
+    "target": "bicycle7"
+  }
+}

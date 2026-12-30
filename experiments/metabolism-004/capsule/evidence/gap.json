@@ -1,0 +1,28 @@
+{
+  "schema": "motif.missing-operator.v0",
+  "scope": "CLOSED_SYNTHETIC_REWRITE_ONLY",
+  "status": "PROVEN_UNREACHABLE_UNDER_ORIGINAL_FIXED_VERBS",
+  "original_source_commit": "5ee9207f04af2826750863526af7f92b31ef8578",
+  "requested_goal": [
+    "inspected",
+    "bike1"
+  ],
+  "requested_target_type": "bike",
+  "proof": {
+    "invariant": "NO_ORIGINAL_VERB_ADDS_REQUESTED_PREDICATE",
+    "exact_predicate_absent_from_start": true,
+    "all_original_effects_exclude_predicate": true,
+    "original_verb_count": 2,
+    "original_emitting_verbs": [],
+    "finite_replay_horizon": 8,
+    "finite_replay_states": 6,
+    "original_fixed_replay_reaches_goal": false,
+    "source_git_blob_sha1": "b9f1e7b7879a94f7ef3869bc305608c4d7fa8695",
+    "goal_predicate": "inspected",
+    "semantic_scope": "FORMAL_CLOSED_GRAMMAR_ONLY"
+  },
+  "permission_to_propose_local_code": true,
+  "permission_to_deploy": false,
+  "permission_to_contact": false,
+  "content_sha256": "d70fc2421ca462e29826686e54cea3b09532fc541df784d2830ddb52e29178c2"
+}

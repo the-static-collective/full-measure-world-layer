@@ -1,0 +1,66 @@
+[
+  {
+    "world": [
+      [
+        "person",
+        "Ava"
+      ],
+      [
+        "person",
+        "Bo"
+      ],
+      [
+        "bike",
+        "cycleA"
+      ],
+      [
+        "broken",
+        "cycleA"
+      ],
+      [
+        "permits",
+        "Ava",
+        "Bo",
+        "cycleA"
+      ]
+    ],
+    "roles": {
+      "owner": "Ava",
+      "actor": "Bo",
+      "target": "cycleA"
+    },
+    "expect": true
+  },
+  {
+    "world": [
+      [
+        "person",
+        "Dee"
+      ],
+      [
+        "person",
+        "Em"
+      ],
+      [
+        "bike",
+        "cycleB"
+      ],
+      [
+        "broken",
+        "cycleB"
+      ],
+      [
+        "permits",
+        "Dee",
+        "Em",
+        "cycleB"
+      ]
+    ],
+    "roles": {
+      "owner": "Dee",
+      "actor": "Em",
+      "target": "cycleB"
+    },
+    "expect": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "schema": "metabolism.instrument/v0",
+  "instrument": "local-receipt-digest",
+  "sourceCommit": "23383c60cdb194ebb210fe538a2709e9f2a38c07",
+  "sourceBlob": "8709332b6d8154e364f573b998f380278c8142b9",
+  "sourceSha256": "4e417b5aa70c53a91bc54e6ba5daa2969640436f685715e1a99183b695950ff6",
+  "authority": "none"
+}

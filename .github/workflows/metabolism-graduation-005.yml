@@ -1,0 +1,41 @@
+name: Metabolism 004–005 graduation and organogenesis
+on:
+  pull_request:
+    paths:
+      - experiments/metabolism-004/**
+      - .github/workflows/metabolism-graduation-005.yml
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.24.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch exact original source owners
+        working-directory: experiments/metabolism-004
+        run: python fetch-donors.py "${RUNNER_TEMP}/metabolism-donors"
+      - name: Native ToolShed regression
+        working-directory: experiments/metabolism-004
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: TEST_WINDOWSEED_SOURCE="${RUNNER_TEMP}/metabolism-donors/os/workshop/windowseed" TEST_NODE="$(which node)" python native/test_toolshed.py
+      - name: Rebuild and replay without socket or connect
+        working-directory: experiments/metabolism-004
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python offline-linux.py python assemble.py "${RUNNER_TEMP}/metabolism-donors" "${RUNNER_TEMP}/metabolism-capsule"
+          python offline-linux.py python trial.py "${RUNNER_TEMP}/metabolism-capsule" "${RUNNER_TEMP}/GRADUATION-PROOF.json" --admit-fictional-test
+          node ecology.mjs "${RUNNER_TEMP}/GRADUATION-PROOF.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: graduation-witness
+          path: ${{ runner.temp }}/GRADUATION-PROOF.json

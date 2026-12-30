@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {encounter,dispose,scatter,assessReturn} from '../metabolism-001/kernel.mjs';
+import catalog from '../metabolism-001/catalog.mjs';
+const proofBytes=readFileSync(process.argv[2]),proof=JSON.parse(proofBytes);
+const sha=x=>createHash('sha256').update(x).digest('hex');
+const session={enabled:true,adult:true,boundary:'natural-break',tags:['inference','tooling'],minutes:45,seen:[],sessionId:'graduation-fixture'};
+const entry=encounter(catalog,session);
+const held=dispose(catalog,session,entry,'hold').receipt;
+const draft=scatter(catalog,entry.questId);
+const measured={classical:proof.comparison.classical,local:proof.comparison.verified_inheritance};
+const assessment=assessReturn({dependency:'model-inference',baselineCents:0,afterCents:0,transitionCents:0,baselineDays:1,afterDays:1,serviceUnit:'synthetic-comparison',baselineUnits:measured.classical.tasks,afterUnits:measured.local.tasks,baselineQualityPass:measured.classical.correct===measured.classical.tasks,afterQualityPass:measured.local.correct===measured.local.tasks,evidenceRefs:['sha256:'+sha(proofBytes),'sha256:'+sha(JSON.stringify(measured))],reporter:'fixture',reviewer:'pending-reviewer',reviewDisposition:'pending',evidenceClass:'synthetic'});
+console.log(JSON.stringify({schema:'metabolism.ecology-005/v0',quest:entry.questId,held,recruitmentDraft:draft,assessment,warning:'0 denotes no spend in this fixture, not actual provider costs. CPU milliseconds are not cents.',realSavingsEstablished:false,resourceAllocation:null},null,2));

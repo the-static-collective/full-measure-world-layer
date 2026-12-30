@@ -1,0 +1,52 @@
+{
+  "schema": "static.toolshed.catalog/v1",
+  "source_commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+  "runtime": "node v24.24.0",
+  "apps": {
+    "synthetic-inspection": {
+      "releases": {
+        "001": {
+          "label": "001 verified local specimen",
+          "inputs": [
+            {
+              "source": "TEACHME.json",
+              "path": "TEACHME.json",
+              "sha256": "93d87d53f6d34a22669b807c79ad6d18c8f8384c1973d0eb48c095c5d703db3c"
+            },
+            {
+              "source": "USEME.md",
+              "path": "USEME.md",
+              "sha256": "a458ab2ab322ab112d7549696147a9ff853a923ebdd8dc16217f67aae961d736"
+            },
+            {
+              "source": "build.mjs",
+              "path": "build.mjs",
+              "sha256": "a4f0d13cebbecbc0fa8730b63376bbd9fa11bffb8420f5e868b9064b7a27bcca"
+            },
+            {
+              "source": "inspected.mjs",
+              "path": "inspected.mjs",
+              "sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81"
+            },
+            {
+              "source": "package-input.json",
+              "path": "package-input.json",
+              "sha256": "ca82009aea1188f24f6815f0900bcb2bd8cf1b4e80cd206e51d5e9b7d243f56c"
+            },
+            {
+              "source": "review.json",
+              "path": "review.json",
+              "sha256": "3bc14bfc3791dfebd7d38c4c10fbddac6f35a1e7de06f45a209a747a59a38d3e"
+            },
+            {
+              "source": "run.mjs",
+              "path": "run.mjs",
+              "sha256": "81e3572c9df974305a726dc79bf6d6db62b05499e2a85de7752901a2cac1d29d"
+            }
+          ],
+          "output_sha256": "2ae65f2de8f3bceea92bb7aa8c10a44d18f194a759463c4085a6e9dca03734cd"
+        }
+      }
+    }
+  }
+}

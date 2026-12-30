@@ -1,0 +1,85 @@
+{
+  "schema": "graft029.operator-synthesis-review/v0",
+  "status": "HELD_GENERATED_OPERATOR_FAMILY",
+  "gap_sha256": "d70fc2421ca462e29826686e54cea3b09532fc541df784d2830ddb52e29178c2",
+  "generated_family": "TYPED_GUARDED_ADDITION_2_OPTIONAL_ANTECEDENTS_V0",
+  "variants_generated": 3,
+  "leaderboard": [
+    {
+      "source_sha256": "cd9af6c446c29e2649a41ee5415fe725f689462926088c212437551acb28edf0",
+      "guard_contract": [
+        "broken"
+      ],
+      "train_correct": 2,
+      "selection_correct": 2,
+      "negative_correct": 2,
+      "counts": [
+        2,
+        3,
+        3
+      ],
+      "held_validated": false,
+      "failures": [
+        "selection:1",
+        "negative:0"
+      ]
+    },
+    {
+      "source_sha256": "625d7c47a511fa7b407499eac17e3cd9f2656254ad0e71bd26c6c11e373e96c1",
+      "guard_contract": [
+        "permits"
+      ],
+      "train_correct": 2,
+      "selection_correct": 2,
+      "negative_correct": 3,
+      "counts": [
+        2,
+        3,
+        3
+      ],
+      "held_validated": false,
+      "failures": [
+        "selection:2"
+      ]
+    },
+    {
+      "source_sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81",
+      "guard_contract": [
+        "broken",
+        "permits"
+      ],
+      "train_correct": 2,
+      "selection_correct": 3,
+      "negative_correct": 3,
+      "counts": [
+        2,
+        3,
+        3
+      ],
+      "held_validated": true,
+      "failures": []
+    }
+  ],
+  "selected": {
+    "schema": "graft029.generated-graph-operator/v0",
+    "source": "const CFG={\"add_relation\":\"inspected\",\"require_gates\":[\"broken\",\"permits\"]};\n// GRAFT-029 locally-generated guarded graph operator. NO I/O or grants.\nexport function execute(request){\n if(!request||typeof request!=='object'||Array.isArray(request)||\n   !Array.isArray(request.world)||request.world.length>40||\n   !request.roles||typeof request.roles!=='object'||\n   !['owner','actor','target'].every(k=>typeof request.roles[k]==='string'&&\n     /^[A-Za-z0-9_]{1,20}$/.test(request.roles[k]))||\n   request.world.some(f=>!Array.isArray(f)||f.length<2||f.length>4||\n     f.some(t=>typeof t!=='string'||t.length>36))) return {status:'HOLD_BAD_INPUT',added:null};\n const r=request.roles, w=request.world;\n const contains=f=>w.some(x=>x.length===f.length&&x.every((v,i)=>v===f[i]));\n if(!contains(['person',r.owner])||!contains(['person',r.actor])||\n   !contains(['bike',r.target])) return {status:'HOLD_UNTYPED',added:null};\n const goal=[CFG.add_relation,r.target];\n if(contains(goal)) return {status:'HOLD_ALREADY_PRESENT',added:null};\n for(const gate of CFG.require_gates){\n   const required=gate==='broken'?['broken',r.target]:\n     ['permits',r.owner,r.actor,r.target];\n   if(!contains(required))return {status:'HOLD_GUARD',added:null};\n }\n return {status:'PROPOSED_SYNTHETIC_ADD',added:goal};\n}\n",
+    "source_sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81",
+    "add_relation": "inspected",
+    "guard_contract": [
+      "broken",
+      "permits"
+    ],
+    "runner": "NO_IO_PURE_FUNCTION",
+    "code_installed": false,
+    "external_authority": false
+  },
+  "train_count": 2,
+  "selection_count": 3,
+  "negative_count": 3,
+  "source_authority": "NONE",
+  "external_actions": 0,
+  "auto_install": false,
+  "source_owner_selected_canon": false,
+  "ordinary_classical_induction_may_also_learn_from_demos": true,
+  "content_sha256": "ceb43e2dab6598ef987b3ec0a0ffc9b0a3155fe7ec4dbd301331cd2f37150d2d"
+}

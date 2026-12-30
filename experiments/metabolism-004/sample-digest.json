@@ -1,0 +1,53 @@
+{
+  "schema": "metabolism.receipt-projection/v0",
+  "changes": [
+    {
+      "id": "r-0",
+      "sequence": 0,
+      "title": "Fictional event 0",
+      "actorName": "Fictional person",
+      "details": "synthetic only",
+      "sourceRef": {
+        "eventId": "r-0",
+        "openable": true,
+        "display": "available"
+      }
+    },
+    {
+      "id": "r-1",
+      "sequence": 1,
+      "title": "Fictional event 1",
+      "actorName": "Fictional person",
+      "details": "synthetic only",
+      "sourceRef": {
+        "eventId": "r-1",
+        "openable": true,
+        "display": "available"
+      }
+    },
+    {
+      "id": "r-2",
+      "sequence": 2,
+      "title": "Fictional event 2",
+      "actorName": "Fictional person",
+      "details": "synthetic only",
+      "sourceRef": {
+        "eventId": "r-2",
+        "openable": true,
+        "display": "available"
+      }
+    },
+    {
+      "id": "r-3",
+      "sequence": 3,
+      "title": "Fictional event 3",
+      "actorName": "Fictional person",
+      "details": "synthetic only",
+      "sourceRef": {
+        "eventId": "r-3",
+        "openable": true,
+        "display": "available"
+      }
+    }
+  ]
+}

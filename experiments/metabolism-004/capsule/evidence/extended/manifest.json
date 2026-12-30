@@ -1,0 +1,25 @@
+{
+  "schema": "motif.new-operator-built.v0",
+  "source_motif_original_commit": "5ee9207f04af2826750863526af7f92b31ef8578",
+  "source_graft_original_commit": "5023b594b0daa4f0328d01643a7f258b71f60bb9",
+  "source_cannon_review_commit": "03f8c012b3d6eb48ed821a2be25aa5fd6a48970c",
+  "impossibility_certificate_sha256": "d70fc2421ca462e29826686e54cea3b09532fc541df784d2830ddb52e29178c2",
+  "cannon_review_receipt_sha256": "9c4bca6de8f142c11de52ce2614bc1149a939ff5ddc281dcc96ec660738eae35",
+  "generated_source_sha256": "247243373a558a73b41379ec3505dc5d8e5c1be1aacf89efc926aa9b87895d81",
+  "generated_grammar": "TYPED_GUARDED_ADDITION_2_OPTIONAL_ANTECEDENTS_V0",
+  "operator_guard_contract": [
+    "broken",
+    "permits"
+  ],
+  "original_motif_git_blob": "b9f1e7b7879a94f7ef3869bc305608c4d7fa8695",
+  "runner_sha256": "8f28a318c1e37faa9c720e02ab28bd969deb16ecbaebf69f1578d9fb7e799986",
+  "bridge_sha256": "54d2212a8d89cba4ccb88114114aa7f7d5f9c116a4241773e273cb62872d4133",
+  "train_sha256": "67511afa469e857fa6bd21f0672ba9eea07cccd3fbe0be18e188fe41d1e23de0",
+  "synthetic_only": true,
+  "permission_to_real_act": false,
+  "permission_to_write_repos": false,
+  "field_result_observed": false,
+  "automatic_admission": false,
+  "candidate_status": "HELD_GENERATED_OPERATOR_BUILD",
+  "content_sha256": "1be127255ed2ee60176898abf05015da8b44d69aa00d1a428a66b7ccd16f8ab1"
+}

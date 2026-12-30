@@ -1,0 +1,23 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/static-workbench",
+  "purpose": "Held synthetic capability candidate; discovery only, not adoption.",
+  "useme": "USEME.md",
+  "capabilities": [
+    {
+      "id": "inspected",
+      "summary": "Propose a synthetic inspected predicate under both graph guards; no physical action.",
+      "inputs": [
+        "synthetic-world",
+        "roles"
+      ],
+      "outputs": [
+        "proposed-synthetic-add-or-refusal"
+      ],
+      "effects": [],
+      "source": "generated/inspected.mjs",
+      "state": "candidate"
+    }
+  ],
+  "neighbors": []
+}
