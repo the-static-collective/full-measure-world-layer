@@ -1,0 +1,90 @@
+{
+  "schema": "reclamation.guild-world/v1",
+  "title": "The Library of Little Signals",
+  "mission": "Synthetic offline collaboration rehearsal; no actual people, places, assets, or work commitments.",
+  "districts": [
+    {
+      "id": "archive",
+      "title": "The Paper Archive",
+      "place": "Fictional library",
+      "description": "An imaginary shelf and catalog to investigate."
+    },
+    {
+      "id": "signal",
+      "title": "The Lantern Room",
+      "place": "Fictional workshop",
+      "description": "Local deterministic text fixtures, never radio transmission."
+    }
+  ],
+  "context": [
+    {
+      "kind": "PROPOSAL",
+      "claim": "All scenario details and participants are fictional.",
+      "source": "synthetic fixture"
+    }
+  ],
+  "quests": [
+    {
+      "id": "catalog-identity",
+      "district": "archive",
+      "title": "The catalog key",
+      "kind": "research",
+      "skill": "librarian",
+      "requires": [],
+      "goal": "Inspect the fictional library inventory schema.",
+      "acceptance": "A source-grounded schema note, unknowns and next step.",
+      "effort": 1
+    },
+    {
+      "id": "shelf-check",
+      "district": "archive",
+      "title": "A shelf witness",
+      "kind": "human",
+      "skill": "steward",
+      "requires": [
+        "catalog-identity"
+      ],
+      "goal": "A hypothetical steward may inspect a fictional shelf; report only actual observations.",
+      "acceptance": "An owner observation and independent confirmation. Do not claim a real shelf exists.",
+      "effort": 1
+    },
+    {
+      "id": "catalog-options",
+      "district": "archive",
+      "title": "The next catalog",
+      "kind": "research",
+      "skill": "librarian",
+      "requires": [
+        "shelf-check"
+      ],
+      "goal": "Compare candidate catalog formats.",
+      "acceptance": "One comparison with evidence and unresolved choices.",
+      "effort": 2
+    },
+    {
+      "id": "fixture-check",
+      "district": "signal",
+      "title": "The Lantern fixture",
+      "kind": "compute",
+      "skill": "tester",
+      "requires": [],
+      "goal": "Validate a local synthetic text fixture.",
+      "acceptance": "Executed test evidence, no actual transmission claim.",
+      "effort": 1
+    },
+    {
+      "id": "cache-compare",
+      "district": "signal",
+      "title": "A better cache",
+      "kind": "compute",
+      "skill": "tester",
+      "requires": [
+        "catalog-identity",
+        "fixture-check"
+      ],
+      "goal": "Compare deterministic text retrieval using both accepted findings.",
+      "acceptance": "Executed local synthetic test; no production changes.",
+      "effort": 2
+    }
+  ]
+}

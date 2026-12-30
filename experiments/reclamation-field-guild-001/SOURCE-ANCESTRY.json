@@ -1,0 +1,158 @@
+{
+  "schema": "reclamation.public-source-ancestry/v1",
+  "baseline": "93cabb25759093aef4461d2b97ce232da284399c",
+  "archives": [
+    {
+      "name": "Reclamation-Graphic-Novel-Source.zip",
+      "sha256": "7ce8783bb8e9dd4e0bdb250881ef7e09c4fd73f73a9c42abc14e876486ea6377"
+    },
+    {
+      "name": "Field-Guild-001.zip",
+      "sha256": "04ee3d20f0df0d8247b5b86ea1873068c7cf1538a14c47cd502213200cc0b139"
+    }
+  ],
+  "files": [
+    {
+      "path": "reclamation/browser_test.py",
+      "source": "browser_test.py",
+      "original_sha256": "570b8499d0ee607d01d91b664d68ae2cbcec68725436f9ec017951d43bbcb1f2",
+      "current_sha256": "00b06ecd6c4cc1b6d9d478df4eef9e26ae3f661c51cf3b64588b1134fb204c4c",
+      "status": "adapted"
+    },
+    {
+      "path": "reclamation/build.py",
+      "source": "build.py",
+      "original_sha256": "9e98f7bd8dc7739074f1756e6ec71be13a24a4669f823a224197d7cb54f4cd7a",
+      "current_sha256": "0454c0b56ed46e6a6620e6090cbfc886b254e48ff5f593d178beb4057cb04d85",
+      "status": "adapted"
+    },
+    {
+      "path": "reclamation/engine.js",
+      "source": "engine.js",
+      "original_sha256": "9b150ea34d7ada4dd18961564f9111da26e4ee199f88ebae1973a1ab4fb6fcb4",
+      "current_sha256": "f8fb374f5589b1f6c3cb33278f003562b72e6b9b1f9cacb48bf94451fcfc4b1d",
+      "status": "adapted"
+    },
+    {
+      "path": "reclamation/engine.test.cjs",
+      "source": "engine.test.cjs",
+      "original_sha256": "b01bc247ba469d598722e9ecf2df2c85dd9c017ef7e8597f1e3e024b478d4ce3",
+      "current_sha256": "fdac418281957bf9632c2273350343c9be804afd348aecf750783f3cd1579346",
+      "status": "adapted"
+    },
+    {
+      "path": "reclamation/package.json",
+      "status": "new",
+      "current_sha256": "a51bff776fdd53226e2e67d8f654d17dadfe3decc8bf8bf869cba3aff9813826"
+    },
+    {
+      "path": "reclamation/quiet.html",
+      "source": "quiet.html",
+      "original_sha256": "9e2b9f6ab664e0922f71a127b80d99016bdf5aa9190d62181fd907e7b702b0dd",
+      "current_sha256": "87c7239ce05b1c8dc6259d455b0236ea304da84f5cf401ddf86925665151892d",
+      "status": "adapted"
+    },
+    {
+      "path": "reclamation/shell.html",
+      "source": "shell.html",
+      "original_sha256": "0ad12ae7c3c37904beddee6be871e90e09617cd3a837382816606ff7d096e87e",
+      "current_sha256": "0ad12ae7c3c37904beddee6be871e90e09617cd3a837382816606ff7d096e87e",
+      "status": "exact"
+    },
+    {
+      "path": "reclamation/story.js",
+      "source": "story.js",
+      "original_sha256": "c9b3e91d77be5031f9084cfd4cf01b119578180837a5fbac5a73c13955e45f24",
+      "current_sha256": "c9b3e91d77be5031f9084cfd4cf01b119578180837a5fbac5a73c13955e45f24",
+      "status": "exact"
+    },
+    {
+      "path": "reclamation/story.test.cjs",
+      "source": "story.test.cjs",
+      "original_sha256": "df359c1fcede729e2b5c11572a583ed547da782004a990864708c8898d58f4f7",
+      "current_sha256": "df359c1fcede729e2b5c11572a583ed547da782004a990864708c8898d58f4f7",
+      "status": "exact"
+    },
+    {
+      "path": "reclamation/tomorrow-core.js",
+      "source": "tomorrow-core.js",
+      "original_sha256": "6e6689d7eec40a47b1915f12cf2fb96cdb45c2e673ea3fcdd4f252962721e4d8",
+      "current_sha256": "6e6689d7eec40a47b1915f12cf2fb96cdb45c2e673ea3fcdd4f252962721e4d8",
+      "status": "exact"
+    },
+    {
+      "path": "reclamation/tomorrow.test.cjs",
+      "source": "tomorrow.test.cjs",
+      "original_sha256": "0dca6d2cc362e3b7d572c94fd8e80ed7d7737d828e5376cf154e4f334bc8fbb4",
+      "current_sha256": "0dca6d2cc362e3b7d572c94fd8e80ed7d7737d828e5376cf154e4f334bc8fbb4",
+      "status": "exact"
+    },
+    {
+      "path": "reclamation/ui.js",
+      "source": "ui.js",
+      "original_sha256": "c5d283ecf8721873c07d1d48c2b11110a6e1170b2866549b5d74703352548bdb",
+      "current_sha256": "d851ed1b69697116efc1a836c0fd947f605f01a3968010a86f25cc7cf81338e4",
+      "status": "adapted"
+    },
+    {
+      "path": "field-guild/board-shell.html",
+      "source": "kit/board-shell.html",
+      "original_sha256": "7b4836198cac61b92ee8b6b5392d7f0e6b5e7e6becd56f9601bf0134a166d2a4",
+      "current_sha256": "e670c5398f7bff7c6264d50b836596c75322da3cb2a8d00b836079067c912039",
+      "status": "adapted"
+    },
+    {
+      "path": "field-guild/browser_test.py",
+      "source": "kit/browser_test.py",
+      "original_sha256": "9560eb5f1e0239a500fee9eecfbfac696d182a9de3ecee33ec5b077e8556d8c2",
+      "current_sha256": "51c77562773f2e043227dc93ce8778c34a5e53bc5a96e726c0b15f94dae3656d",
+      "status": "adapted"
+    },
+    {
+      "path": "field-guild/build_board.py",
+      "source": "kit/build_board.py",
+      "original_sha256": "e69a5fc23ad45cff10ea51e73dbb5d91ef2f8f2c2807a2987889d3e5ea21b493",
+      "current_sha256": "5bcd1a36996bc9d16e104377bc122ae2c973edc9a893a0bad457359831a4e919",
+      "status": "adapted"
+    },
+    {
+      "path": "field-guild/guild.py",
+      "source": "kit/guild.py",
+      "original_sha256": "2e6e98f9fce6c1db64db024a7a56c6142fbe413262df57b1260b8b06cf443a1d",
+      "current_sha256": "2e6e98f9fce6c1db64db024a7a56c6142fbe413262df57b1260b8b06cf443a1d",
+      "status": "exact"
+    },
+    {
+      "path": "field-guild/test_guild.py",
+      "source": "kit/test_guild.py",
+      "original_sha256": "40d76760a3dfa6731ca76fdd806a50b332e9ebaac25c106f0a13dfa0e9f3e97c",
+      "current_sha256": "a5fb2a6486bd5478c3fb10c53db53d74acd08c7ba911834d331b6104769b9548",
+      "status": "adapted"
+    },
+    {
+      "path": "field-guild/world.json",
+      "source": "kit/world.json",
+      "original_sha256": "aaaa595890ae1a293f91b0611a22b9fc7ea7480408024ee60a8a43f45107c432",
+      "current_sha256": "68c088c9c54b6477e0dea0d87823023388dd9a22e4a8b2bfc9c233fdb947cd56",
+      "status": "adapted"
+    },
+    {
+      "path": "cover.svg",
+      "status": "new",
+      "current_sha256": "7f1c0c0d6b46171fcde2bb80b576541a226c5d26b403fef138717cf3918758a6"
+    },
+    {
+      "path": "test_portable.py",
+      "status": "new",
+      "current_sha256": "54023c2cd165427b55fd8902f36f683d1f09cf2389245260d77069449e5e0a15"
+    }
+  ],
+  "excluded": [
+    "personal-world seed and first-session script",
+    "private SQLite and campaign records",
+    "compiled HTML carrying private state",
+    "actual site, receipts, LAN media/art, original cover binary",
+    "any user record or external effect"
+  ],
+  "scope": "Public-safe source derived from authorized Library archives; no external music/media; artwork replaced by fictional SVG."
+}

@@ -1,0 +1,23 @@
+/* Additive everyday entrance to the unmodified Reclamation 001 event engine. */
+(function(root){'use strict';const E=typeof module==='object'&&module.exports?require('./engine.js'):root.Reclamation;
+const EXTRA=[
+{id:'custom-meal',title:'Eat something',field:'Provision',repeat:'daily',minutes:10,action:'Eat a real meal or snack using what is available. If supplies are short, identify the smallest replenishment step.',ready:'Leave something ready for the next meal.'},
+{id:'custom-learn-connect',title:'Tend one living thread',field:'Institutions',repeat:'daily',minutes:10,action:'Learn one useful thing about someone’s existing work, save an idea that could help, or respond to a willing person. No reply is required for this to count.',ready:'Leave a name, source or next action that will be easy to find.'},
+{id:'custom-joy',title:'Make a little music',field:'Culture',repeat:'daily',minutes:5,action:'Play guitar, listen to a favorite song, write a riff, make something, or choose another delight just for its own sake.',ready:'Leave the instrument or listening queue ready if you want.'},
+{id:'custom-tomorrow-gift',title:'Give tomorrow a small gift',field:'Formation',repeat:'daily',minutes:3,action:'Set out one safe useful thing for the morning: a clean bowl, water container, coat, instrument, or a note about where to begin.',ready:'Leave it where it will be useful tomorrow.'}
+];
+const LANES=[{title:'Keep life going',icon:'💧',ids:['water','warm','dogs','litter','custom-meal','dogs-later']},{title:'Make home nicer',icon:'🧹',ids:['floor','window','pantry']},{title:'Tend the world',icon:'🌱',ids:['custom-learn-connect','mail','land','coop','archive']},{title:'Make room for joy',icon:'🎸',ids:['rest','custom-joy','radio','video']},{title:'Leave something ready',icon:'🌙',ids:['custom-tomorrow-gift']}];
+const ESSENTIAL=['water','warm','dogs','litter','custom-meal'];
+function hydrate(n=E.newState(),today=E.day()){let s=E.validate(n);for(const q of EXTRA)if(!E.project(s,today).quests[q.id])s=E.append(s,'add',q,today);return s}
+function next(s,today=E.day(),pin=null){const p=E.project(s,today),capacity=p.orientation?.day===today?p.orientation.capacity:'unknown';const available=new Set(p.available.map(q=>q.id));const pass=new Set(s.events.filter(e=>e.day===today&&e.type==='release').map(e=>e.data.id));const eligible=id=>available.has(id)&&!pass.has(id)&&p.held[id]===undefined;
+ if(p.focus&&available.has(p.focus))return {id:p.focus,why:'Pick up where you left off.'};
+ const essential=ESSENTIAL.find(eligible);if(essential)return {id:essential,why:'Keep life going first. Choose a different action any time.'};
+ const choices=capacity==='low'?['rest','custom-joy','custom-tomorrow-gift']:['floor',...(pin?.day===today?[pin.id]:[]),'custom-learn-connect','custom-joy','rest','custom-tomorrow-gift'];const id=choices.find(eligible);return id?{id,why:capacity==='low'?'An easy day is a real day.':'One small thing that makes life better.'}:null;
+}
+function take(s,id,today=E.day()){const p=E.project(s,today);let n=s;if(p.focus&&p.focus!==id)n=E.append(n,'hold',{id:p.focus,note:'Paused to choose another action.'},today);if(E.project(n,today).focus!==id)n=E.append(n,'focus',{id},today);return n}
+function finish(s,id,note,ready,today=E.day()){if(typeof note!=='string'||!note.trim())throw Error('Record what actually happened.');return E.append(s,'complete',{id,note:note.trim(),ready:!!ready},today)}
+function choosePin(s,id,today=E.day()){const q=E.project(s,today).quests[id];if(!q||q.repeat==='once')throw Error('Choose a repeatable action.');const d=new Date(today+'T12:00:00');d.setDate(d.getDate()+1);return {day:E.day(d),id}}
+function view(s,today=E.day()){const p=E.project(s,today);return {p,completed:p.receipts.filter(e=>e.day===today&&e.type==='complete'),lanes:LANES.map(l=>({...l,quests:l.ids.map(id=>p.quests[id]).filter(Boolean)})),ready:Object.entries(p.ready).filter(([id,v])=>v&&p.quests[id]).map(([id])=>p.quests[id])}}
+function validateSave(x,today=E.day()){if(x?.schema===1)return {schema:'reclamation.tomorrow/v1',native:hydrate(x,today),pin:null};if(x?.schema!=='reclamation.tomorrow/v1'||!x.native)throw Error('Choose a valid Reclamation or Tomorrow save.');const native=hydrate(x.native,today);const pin=x.pin;if(pin!==null&&(!pin||typeof pin.day!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(pin.day)||isNaN(Date.parse(pin.day))||!E.project(native,today).quests[pin.id]))throw Error('Invalid tomorrow pin');return {schema:x.schema,native,pin}}
+const api={EXTRA,LANES,hydrate,next,take,finish,choosePin,view,validateSave};if(typeof module==='object'&&module.exports)module.exports=api;else root.Tomorrow=api;
+})(typeof globalThis==='undefined'?this:globalThis);
