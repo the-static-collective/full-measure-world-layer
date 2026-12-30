@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "sofa",
+    "commit": "e4d0ce014513dd899143e436a4aa56fa6181aac7",
+    "files": [
+      {
+        "path": "experiments/sofacarp/graph-002.json",
+        "git_blob_sha1": "dc5a9d91f7f4c944308d71d1935d6b58d0808a3d"
+      },
+      {
+        "path": "scripts/sofacarp-002.py",
+        "git_blob_sha1": "55ce2faca207ef54c4f880f54c68950901f2be9c"
+      },
+      {
+        "path": "tests/test_sofacarp_002.py",
+        "git_blob_sha1": "3c7ef3a2586df61eacf305085c9874cb1dfd939f"
+      }
+    ]
+  },
+  {
+    "repository": "motif",
+    "commit": "9292675a28175eb481bdce260d92ff3307daaf25",
+    "files": [
+      {
+        "path": "experiments/genius007/benchmark.py",
+        "git_blob_sha1": "c0709828a6d0dff7ffc53dab8c880a107684225c"
+      },
+      {
+        "path": "experiments/genius007/foundry.py",
+        "git_blob_sha1": "c804a1249217da8e865a40c63666882c617f3b8b"
+      },
+      {
+        "path": "experiments/genius007/test_foundry.py",
+        "git_blob_sha1": "c38e98632435f206f91f61a6efb002d85d28f033"
+      }
+    ]
+  },
+  {
+    "repository": "recomposer",
+    "commit": "e25bb810295c79b2b663f8bd8f8b5fe278c82914",
+    "files": [
+      {
+        "path": "question_first/apparatus_compiler.py",
+        "git_blob_sha1": "b7db6637c87552447ec4eafaa956636706f0a7b7"
+      },
+      {
+        "path": "question_first/recomposer_witness.py",
+        "git_blob_sha1": "f8086d2a2f7c0c8cf6f791c25948b91decc05f1e"
+      }
+    ]
+  },
+  {
+    "repository": "cannon",
+    "commit": "03f8c012b3d6eb48ed821a2be25aa5fd6a48970c",
+    "files": [
+      {
+        "path": "experiments/cannon-094/verify.mjs",
+        "git_blob_sha1": "bf544f446f30a48eb485f9c30dbe999883ec1c43"
+      }
+    ]
+  }
+]
