@@ -46,6 +46,8 @@ def run(root,out):
   if app=='local-receipt-digest':
    payload=(roots['banana']/'src/domain/intelligence/localReceiptDigest.ts').read_bytes();assert blob(payload)=='8709332b6d8154e364f573b998f380278c8142b9'
    (p/'instrument.ts').write_bytes(payload);shutil.copyfile(HERE/'run.mjs',p/'run.mjs')
+   # Exact type-only source companion for TypeScript tooling; erased at runtime, not part of the instrument payload.
+   shutil.copyfile(roots['banana']/'src/domain/intelligence/types.ts',p/'types.ts')
    put(p/'manifest.json',{'schema':'metabolism.instrument/v0','instrument':app,'sourceCommit':PINS['banana'],'sourceBlob':blob(payload),'sourceSha256':sha(payload),'authority':'none'})
    put(p/'TEACHME.json',{'schema':'static.teachme/v1','repository':'the-static-collective/BananaSpork','purpose':'Offline factual projection, no semantic synthesis or authorization','useme':'USEME.md','capabilities':[{'id':'local.receipt.digest','summary':'Return latest three eligible supplied projected receipts','inputs':['metabolism.receipt-projection/v0'],'outputs':['metabolism.instrument-result/v0'],'effects':[],'source':'instrument.ts','state':'candidate'}],'neighbors':[]})
    (p/'USEME.md').write_text('Local supplied projection only. Never use this as access control or semantic AI synthesis. No private records are bundled.\n')
@@ -60,7 +62,7 @@ def run(root,out):
   put(p/'package-input.json',{'app':app,'files':names})
   files={n:base64.b64encode((p/n).read_bytes()).decode('ascii') for n in names}
   expected=dump({'schema':'metabolism.checked-instrument/v0','app':app,'files':files})+b'\n'
-  catalog={'schema':'static.toolshed.catalog/v1','source_commit':commit,'runtime':'node v24.24.0','apps':{app:{'releases':{'001':{'label':'001 verified local specimen','inputs':[{'source':f.name,'path':f.name,'sha256':sha(f.read_bytes())} for f in sorted(p.iterdir())],'output_sha256':sha(expected)}}}}}
+  catalog={'schema':'static.toolshed.catalog/v1','source_commit':commit,'runtime':'node v24.24.0','apps':{app:{'releases':{'001':{'label':'001 verified local specimen','inputs':[{'source':f.name,'path':f.name,'sha256':sha(f.read_bytes())} for f in sorted(p.iterdir()) if f.name!='types.ts'],'output_sha256':sha(expected)}}}}}
   lock=HERE/'locks'/f'{app}.json'
   if lock.exists():assert json.loads(lock.read_bytes())==catalog,'Local enrollment differs from pinned independent lock'
   else:
