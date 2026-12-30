@@ -1,0 +1,6 @@
+Reclamation-Graphic-Novel.html
+Field-Guild.html
+*.sqlite
+*.sqlite-*
+__pycache__/
+*.png
