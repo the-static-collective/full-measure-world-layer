@@ -1,0 +1,58 @@
+{
+  "generation": 3,
+  "parent_source_zip_sha256": "3395b0d368b3dea7852963b8ca34a1e0caec3c4d28ee2c76ec79b15277a5bc09",
+  "source_packet": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+  "source_packet_sha256": "1430cfab9ea4ff1611c289001523a0763c08807670828973188c7f299be2bb8c",
+  "source_objects": 94,
+  "source_relationships": 98,
+  "checks": {
+    "browser_engine_and_dom": 17,
+    "native_free_graph": 6,
+    "python_compiler_and_source_fetch": 5,
+    "home_regression": 122,
+    "total_automated_test_groups": 150,
+    "mixed_case_script_escape": "PASS",
+    "actual_chromium": {
+      "mobile_campaign_playback": "PASS",
+      "fresh_desktop_recipe_transfer": "PASS",
+      "home_campaign_source_examination": "PASS",
+      "crisp_pointer_collection": "PASS",
+      "network": "refused"
+    },
+    "godot_4_8": {
+      "foundation_events_exact_replay": 7,
+      "child_events_exact_replay": 12,
+      "headless_model_and_scene_boot": "PASS"
+    }
+  },
+  "search": {
+    "budget": 288,
+    "witnesses": 262,
+    "unique": 288,
+    "seed": 220100,
+    "status": "PLAYABLE_WITNESS",
+    "chosen_id": "campaign:sha256:b6e03d20865a9bf0ba7d946220591c516707f43480774c8d3261cda0ee843de8",
+    "real_journey_progress_awarded": 0
+  },
+  "targets": {
+    "browser": "full campaign",
+    "Godot 4.8": "full campaign + atlas; existing runtime, not a build from registry pin",
+    "Crisp Game Lib": "single independent collect stage; actual downloaded exact upstream source, MIT"
+  },
+  "external_tools": {
+    "registry_seats": 31,
+    "pinnable": 28,
+    "actual_verified_checkout": "Crisp Game Lib @ 4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "other_seats": "catalogued only"
+  },
+  "artifacts": {
+    "standalone_html_sha256": "d4ee1d5fa4360157f4b5aed05bbb4bb46271564449aa78380481b3a1932d3a7d",
+    "crisp_html_sha256": "d75a02ce09c36694b0e64b5a36e07501d2fb333ac92ee3b07bce5cea282a2c8c",
+    "home_desktop_html_sha256": "7449a4524e84e78e7f5d4093cbe7882f589029c7d8085adce52cefa846afde6d"
+  },
+  "inference_calls": 0,
+  "phone_physical_acceptance": "pending",
+  "apk": "not built; existing compatible signing key and toolchain not accessible",
+  "source_graph_mutations": 0,
+  "production_deployment": "none"
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Game Lens 001: native Free Graph compiler and read-only workbench registry."""
 from __future__ import annotations
-import argparse,hashlib,json,os,stat,sys
+import argparse,hashlib,json,os,stat,sys,subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 FG=ROOT/'donors/free-graph'
@@ -131,7 +131,11 @@ def checked(path):
     if errs:raise ValueError('; '.join(errs))
     return p
 def main():
-    a=argparse.ArgumentParser(description=__doc__);s=a.add_subparsers(dest='cmd',required=True)
+    extensions={'tools':('toolbench.py',sys.executable),'forge':('campaign_cli.cjs','node'),'godot':('godot_export.py',sys.executable),'crisp':('crisp_export.py',sys.executable)}
+    if len(sys.argv)>1 and sys.argv[1] in extensions:
+        filename,exe=extensions[sys.argv[1]]
+        raise SystemExit(subprocess.call([exe,str(ROOT/filename),*sys.argv[2:]]))
+    a=argparse.ArgumentParser(description=__doc__,epilog="003 extensions: tools (list/fetch/verify), forge WORLD [RECIPE|-] [SEED BUDGET], godot WORLD --output DIR, crisp WORLD --output HTML.");s=a.add_subparsers(dest='cmd',required=True)
     x=s.add_parser('capture');x.add_argument('--input',default=str(ROOT/'data/observed.json'));x.add_argument('--output',required=True)
     x=s.add_parser('open');x.add_argument('folder');x.add_argument('--output',required=True);x.add_argument('--max-entries',type=int,default=160);x.add_argument('--manifest',action='store_true')
     x=s.add_parser('doctor');x.add_argument('packet',nargs='?')

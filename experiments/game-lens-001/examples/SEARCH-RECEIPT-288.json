@@ -1,0 +1,183 @@
+{
+  "recipe": {
+    "schema": "game-lens.campaign/v1",
+    "name": "Moonwalk: the world already here · seed 220100",
+    "premise": "Deterministic rule variation. A replayable route is an exploration witness, not a completed real task.",
+    "theme": "astral",
+    "stages": [
+      {
+        "key": "s1",
+        "name": "Recover the instruments",
+        "mode": "chart",
+        "kind": "tool",
+        "status": "any",
+        "goal": 5,
+        "after": []
+      },
+      {
+        "key": "s2",
+        "name": "Survey the orchard",
+        "mode": "collect",
+        "kind": "branch",
+        "status": "any",
+        "goal": 2,
+        "after": []
+      },
+      {
+        "key": "s3",
+        "name": "Cross the known sky",
+        "mode": "tend",
+        "kind": "pull-request",
+        "status": "any",
+        "goal": 5,
+        "after": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "parents": [
+      "campaign:sha256:1c217a10e2330455a6b3c1ce2b5aa18428c9bcce6e9b70bd05ce99d559232de0"
+    ],
+    "id": "campaign:sha256:b6e03d20865a9bf0ba7d946220591c516707f43480774c8d3261cda0ee843de8"
+  },
+  "witness": {
+    "status": "PLAYABLE_WITNESS",
+    "completed": 3,
+    "total": 3,
+    "marks": 12,
+    "blocked": [],
+    "events": [
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:014a8c0e0200e6abea3df4fcfee8960e6a4bb209fc9c1cd1273e222158b2f186"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:02ff15c82d4f9de258e095dffb713a15487aadd1b9f5aae6db4e0ff4a1ee4864"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:054379bcf29a65e07dacd8b29d580bb05277abf78886f259c61b439043a3f60b"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:0f7e49bd5aecef55e912d3f24c77fef981b124f5a15340408270df4f60c3f487"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91"
+      },
+      {
+        "stage": "s2",
+        "id": "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602"
+      },
+      {
+        "stage": "s2",
+        "id": "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:091e4c213fd488513fa029400488cf689e97387d49cc75138733a6e8e997b003"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:0dc346bc39d90bca54f765c72cd72af1da500a9f9f9cc96907f6cbdc50b34947"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:5fe8199e4b6ef8f4e9a0a74de65bd48c55e5da3953d8663e2658a59270412a01"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:a3abbe385753aadc0e71d41a9e10dd93b0724be0590353b050fe61b46b5c71b3"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:bb2b2e9de876297cc70151b5754fe71b05f19686ed2c8cfd1b2342278c48f5de"
+      }
+    ]
+  },
+  "expected": {
+    "schema": "reclamation.lens-campaign/v1",
+    "world": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+    "recipe": "campaign:sha256:b6e03d20865a9bf0ba7d946220591c516707f43480774c8d3261cda0ee843de8",
+    "at": "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91",
+    "marks": {
+      "s1": [
+        "fgn:sha256:014a8c0e0200e6abea3df4fcfee8960e6a4bb209fc9c1cd1273e222158b2f186",
+        "fgn:sha256:02ff15c82d4f9de258e095dffb713a15487aadd1b9f5aae6db4e0ff4a1ee4864",
+        "fgn:sha256:054379bcf29a65e07dacd8b29d580bb05277abf78886f259c61b439043a3f60b",
+        "fgn:sha256:0f7e49bd5aecef55e912d3f24c77fef981b124f5a15340408270df4f60c3f487",
+        "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91"
+      ],
+      "s2": [
+        "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602",
+        "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec"
+      ],
+      "s3": [
+        "fgn:sha256:091e4c213fd488513fa029400488cf689e97387d49cc75138733a6e8e997b003",
+        "fgn:sha256:0dc346bc39d90bca54f765c72cd72af1da500a9f9f9cc96907f6cbdc50b34947",
+        "fgn:sha256:5fe8199e4b6ef8f4e9a0a74de65bd48c55e5da3953d8663e2658a59270412a01",
+        "fgn:sha256:a3abbe385753aadc0e71d41a9e10dd93b0724be0590353b050fe61b46b5c71b3",
+        "fgn:sha256:bb2b2e9de876297cc70151b5754fe71b05f19686ed2c8cfd1b2342278c48f5de"
+      ]
+    },
+    "trail": [
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:014a8c0e0200e6abea3df4fcfee8960e6a4bb209fc9c1cd1273e222158b2f186"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:02ff15c82d4f9de258e095dffb713a15487aadd1b9f5aae6db4e0ff4a1ee4864"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:054379bcf29a65e07dacd8b29d580bb05277abf78886f259c61b439043a3f60b"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:0f7e49bd5aecef55e912d3f24c77fef981b124f5a15340408270df4f60c3f487"
+      },
+      {
+        "stage": "s1",
+        "id": "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91"
+      },
+      {
+        "stage": "s2",
+        "id": "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602"
+      },
+      {
+        "stage": "s2",
+        "id": "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:091e4c213fd488513fa029400488cf689e97387d49cc75138733a6e8e997b003"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:0dc346bc39d90bca54f765c72cd72af1da500a9f9f9cc96907f6cbdc50b34947"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:5fe8199e4b6ef8f4e9a0a74de65bd48c55e5da3953d8663e2658a59270412a01"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:a3abbe385753aadc0e71d41a9e10dd93b0724be0590353b050fe61b46b5c71b3"
+      },
+      {
+        "stage": "s3",
+        "id": "fgn:sha256:bb2b2e9de876297cc70151b5754fe71b05f19686ed2c8cfd1b2342278c48f5de"
+      }
+    ]
+  },
+  "search": {
+    "budget": 288,
+    "witnesses": 262,
+    "unique": 288,
+    "seed": 220100
+  }
+}
