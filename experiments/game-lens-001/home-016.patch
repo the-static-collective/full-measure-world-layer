@@ -1,0 +1,31 @@
+--- a/build-apk.sh
++++ b/build-apk.sh
+@@ -19,6 +19,6 @@
+ PY
+ "$BT/zipalign" -f 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
+ if [ ! -f "$OUT/dev-signing.jks" ]; then keytool -genkeypair -keystore "$OUT/dev-signing.jks" -alias test -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=Reclamation local test" >/dev/null; fi
+-"$BT/apksigner" sign --ks "$OUT/dev-signing.jks" --ks-key-alias test --ks-pass pass:android --key-pass pass:android --out RECLAMATION-HOME-015.apk "$OUT/aligned.apk"
+-"$BT/apksigner" verify --verbose --print-certs RECLAMATION-HOME-015.apk
+-"$BT/aapt2" dump badging RECLAMATION-HOME-015.apk | head -16
++"$BT/apksigner" sign --ks "$OUT/dev-signing.jks" --ks-key-alias test --ks-pass pass:android --key-pass pass:android --out RECLAMATION-HOME-016.apk "$OUT/aligned.apk"
++"$BT/apksigner" verify --verbose --print-certs RECLAMATION-HOME-016.apk
++"$BT/aapt2" dump badging RECLAMATION-HOME-016.apk | head -16
+--- a/android/AndroidManifest.xml
++++ b/android/AndroidManifest.xml
+@@ -1,4 +1,4 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="15" android:versionName="0.15.0">
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="16" android:versionName="0.16.0">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+--- a/src/build.py
++++ b/src/build.py
+@@ -27,7 +27,7 @@
+ s=s.replace('/*SEASON*/',esc((root/'src/season.js').read_text())).replace('/*HARBOR*/',esc((root/'src/harbor.js').read_text())).replace('/*HARBOR-UI*/',esc((root/'src/harbor-ui.inc').read_text()))
+ g=root/'donors/gamelens'
+ worlds=[{'label':label,'packet':json.loads((g/file).read_text())} for label,file in [('The Collective','collective-world.json'),('Gamebench itself','workbench-world.json'),('Harbor source files','harbor-workspace.json')]]
+-s=s.replace('/*LENS*/',esc((g/'lens.js').read_text())).replace('/*LENS-PANEL*/',esc((g/'panel.js').read_text())).replace('/*LENS-CSS*/',(g/'lens.css').read_text()).replace('/*LENS-WORLDS*/',esc(json.dumps(worlds,ensure_ascii=False,separators=(',',':'))))
++s=s.replace('/*LENS*/',esc((g/'lens.js').read_text()+'\n'+(g/'genome.js').read_text()+'\n'+(g/'nursery.js').read_text())).replace('/*LENS-PANEL*/',esc((g/'panel.js').read_text())).replace('/*LENS-CSS*/',(g/'lens.css').read_text()).replace('/*LENS-WORLDS*/',esc(json.dumps(worlds,ensure_ascii=False,separators=(',',':'))))
+ bank={f.stem:'data:audio/wav;base64,'+base64.b64encode(f.read_bytes()).decode() for f in (root/'android/assets/voice').glob('*.wav')}
+ (root/'RECLAMATION-HOME.html').write_text(s.replace('/*TAKES*/',json.dumps(bank)))
+ assets=root/'android/assets';assets.mkdir(exist_ok=True)

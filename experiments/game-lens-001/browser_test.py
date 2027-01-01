@@ -6,7 +6,7 @@ with sync_playwright() as p:
   b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
   ctx=b.new_context(viewport={'width':430,'height':932},is_mobile=True,device_scale_factor=1,has_touch=True)
   page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.route('http://**/*',lambda route:route.abort());page.route('https://**/*',lambda route:route.abort())
-  page.goto((ROOT/'GAME-LENS-001.html').as_uri())
+  page.goto((ROOT/'GAME-LENS-002.html').as_uri())
   page.get_by_text('94 source objects',exact=False).wait_for()
   page.get_by_role('button',name='free-graph',exact=False).first.click()
   assert page.locator('.gl-scene h2').inner_text()=='free-graph'

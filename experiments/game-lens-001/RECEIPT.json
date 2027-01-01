@@ -1,1 +1,12 @@
-{"generation":"Game Lens 001","capture_date":"2027-01-01","repos":20,"upstream_registry_entries":31,"pinned_upstream_git_heads":28,"objects":94,"links":98,"quest_proposals":11,"native_free_graph_tests":6,"engine_tests":5,"dom_replays":2,"compiler_tests":2,"offline_packet_and_export":"PASS","external_engines_installed":0,"public_deployment":false,"browser_physical":"HOLD system executable missing","home_015":"native candidate proposal DOM PASS"}
+{
+  "generation": 2,
+  "engine_checks": 10,
+  "native_checks": 6,
+  "compiler_checks": 2,
+  "dom_groups": 3,
+  "home_checks": 122,
+  "actual_browser": "not tested; JSDOM only",
+  "inference_calls": 0,
+  "source_packet": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+  "html_sha256": "d114a70228bf77094e702951f1bf4ac97e20f09f5bf84fad39a737969752b4f4"
+}
