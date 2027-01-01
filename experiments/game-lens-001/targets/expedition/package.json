@@ -1,0 +1,21 @@
+{
+  "name": "engines",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@dimforge/rapier2d-compat": "0.19.3",
+    "boardgame.io": "0.50.2",
+    "esbuild": "0.25.12",
+    "kaplay": "3001.0.19",
+    "phaser": "3.90.0",
+    "wavefunctioncollapse": "2.1.0"
+  }
+}

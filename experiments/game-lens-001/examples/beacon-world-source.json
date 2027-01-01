@@ -1,0 +1,5 @@
+{
+  "description": "Original example game-design document. These are fictional places in a tutorial, not claims about the real world.",
+  "sites": ["Beacon Harbor", "Clockwork Pier", "Glass Observatory", "Seed Vault", "Tidal Workshop"],
+  "passages": [[0,1],[0,2],[1,3],[2,4],[3,4]]
+}

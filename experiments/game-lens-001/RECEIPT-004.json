@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "version": 4,
+  "test_groups": {
+    "lens": 21,
+    "python_compiler": 5,
+    "free_graph_native": 6,
+    "home": 122,
+    "total": 154
+  },
+  "browser_mobile_profiles": 6,
+  "fresh_recipe_transfer": "actual download/file input, reversed bindings, zero inherited marks",
+  "cross_engine": "actual Phaser / KAPLAY / boardgame.io pointer and DOM moves, identical final 4-event journeys, altered import refused",
+  "rapier": "Wasm sensor collision at step 27; repeat matched, 1/60s",
+  "wfc": "actual bounded overlapping solver, seed 220100 same output on repeat in all three browsers",
+  "network_requests": 0,
+  "source_worlds_unchanged": true,
+  "real_phone": "NOT TESTED",
+  "apk": "NOT BUILT",
+  "engine_lock": "targets/expedition/ENGINE-LOCK.json",
+  "artifacts": {
+    "CONSTELLATION-KAPLAY-004.html": "7df93d5508a08cb9eb055f06a96f41a2dc0938abdfe2f58f774b6c6bddc6d1a0",
+    "CONSTELLATION-PHASER-004.html": "521bdc6b371ac92dfa2ee1af33ef72783afbec2c264824cf259f998adf7746cf",
+    "CONSTELLATION-TABLE-004.html": "17f9e97aea45e37ab47e7837fbbce9fcc7592830d733e62e6bfc96650f84b1a7",
+    "GAME-LENS-004.html": "54972ed9c2f6a0161a07bc8287cf8b23bcf0b73dc022fb99df34d17968d2de4f",
+    "RECLAMATION-HOME-018.html": "da9d2dc69ce32d0856aaa4d3ca1e7b9c1cbade24469316fe6f44c7cae5a16f0d",
+    "TWO-SKIES-RECIPE.json": "e63f80e49970d11ce4e9e0ceff5be553d5e68c02bbd42c57dd66a3840dd321c9"
+  },
+  "cold_reconstruction": "PASS: extracted both source ZIPs, rebuilt Game Lens + Home + 3 engine cartridges byte-identical, verified 5 runtime and license hashes"
+}

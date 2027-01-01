@@ -1,0 +1,10 @@
+{
+  "parent": "GAME-LENS-003-SOURCE.zip",
+  "parent_sha256": "1f1ac2b42fc14f47c2899ea816dcb693091839232e42b9a5784546999108291a",
+  "home_parent": "RECLAMATION-HOME-017-SOURCE.zip",
+  "home_parent_sha256": "a999d93102e4fe2ffff38434ff78e42ca39883e9746621b21ec3a7d37a1c3154",
+  "github_parent": "695bbb3db1d1dc21502b9fd7205d7ba4ddd9265d",
+  "original_source_packets_preserved": true,
+  "new_fictional_example": "examples/beacon-world-source.json",
+  "source_scope": "public review delta plus private portable recovery kit"
+}
