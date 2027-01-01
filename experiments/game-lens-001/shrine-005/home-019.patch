@@ -1,0 +1,55 @@
+--- a/src/home-ui.js
++++ b/src/home-ui.js
+@@ -204,7 +204,7 @@
+  return out
+ }
+ 
+-function gameLensDoor(){return card(cap('GAME LENS · THE WORLD THAT WAS ALREADY HERE'),title('The Collective Kingdom'),p('Walk the real source graph, compose campaigns and discover playable routes. Nothing completes itself.'),btn('Equip the Game Lens',()=>go('lens'),'gold full'))}
++function gameLensDoor(){return card(cap('GAME LENS · THE WORLD THAT WAS ALREADY HERE'),title('The Collective Kingdom'),p('Walk the real source graph, compose campaigns and discover playable routes. Nothing completes itself.'),btn('Equip the Game Lens',()=>go('lens'),'gold full'),btn('⚔ Pocket Shrine · real boss',()=>{location.href=native?'pocket.html':'POCKET-SHRINE-005.html'},'chip'))}
+ function gameLensView(){return [card(row(btn('Return to Dawn',()=>go('dawn'),'chip'),btn('The Living World',()=>go('season'),'chip'))),el('div',{id:'game-lens-panel'})]}
+ function mountGameLens(){let host=$('#game-lens-panel');if(!host)return;GameLensPanel.mount(host,{worlds:GAME_WORLDS,copy:copyText,download:exportText,quest:q=>{let label=(q.title+' ['+q.ref.slice(-8)+']').slice(0,200);let prior=n.goals.find(g=>g.workspace.goal===label);update(()=>{if(prior)n=N.select(n,prior.id);else n=N.fromField(n,label,[{title:('Recheck source: '+q.source).slice(0,160),cost:5,route:'build',pre:[],add:['SOURCE_CHECKED']},{title:'Inspect the actual acceptance gate; report a checked next step or blocker.',cost:5,route:'build',pre:['SOURCE_CHECKED'],add:['LOCAL_REPORT']}],E.day(),{targets:[q.ref]});view='quest'},'Source-bound native candidate quest. No repository action or achievement.') }})}
+ /*HARBOR-UI*/
+--- a/android/java/org/staticcollective/reclamation/HomeActivity.java
++++ b/android/java/org/staticcollective/reclamation/HomeActivity.java
+@@ -4,10 +4,10 @@
+  static final String ORIGIN="https://reclamation.local/";static final int VPN=42,IMPORT=43,EXPORT=44,TREASURE_PICK=61,TREASURE_CAMERA=62;private VoiceOrgan voice;private HarborOrgan harbor=new HarborOrgan();private WebView web;private String page="home.html";private ArrayList<String> selected;private int focusMinutes=30;private String exportData;private String treasurePhotoId;
+  @Override public void onCreate(Bundle state){super.onCreate(state);if(state!=null)treasurePhotoId=state.getString("treasurePhotoId");web=new WebView(this);setContentView(web);voice=new VoiceOrgan(this,new VoiceOrgan.Callbacks(){public void status(String t){web.evaluateJavascript("window.voiceStatus && window.voiceStatus("+JSONObject.quote(t)+")",null);}public void transcript(String t){web.evaluateJavascript("window.receiveVoice && window.receiveVoice("+JSONObject.quote(t)+")",null);}});WebSettings w=web.getSettings();w.setJavaScriptEnabled(true);w.setDomStorageEnabled(true);w.setAllowFileAccess(false);w.setAllowContentAccess(false);w.setAllowFileAccessFromFileURLs(false);w.setAllowUniversalAccessFromFileURLs(false);w.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);w.setBlockNetworkLoads(true);web.addJavascriptInterface(new Bridge(),"AndroidHome");
+  web.setWebChromeClient(new WebChromeClient());web.setWebViewClient(new WebViewClient(){
+-  @Override public WebResourceResponse shouldInterceptRequest(WebView v,WebResourceRequest req){String url=req.getUrl().toString();if(!url.equals(ORIGIN+"home.html")&&!url.equals(ORIGIN+"world.html"))return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));try{return new WebResourceResponse("text/html","UTF-8",getAssets().open(url.substring(ORIGIN.length())));}catch(IOException x){return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));}}
+-  @Override public boolean shouldOverrideUrlLoading(WebView v,WebResourceRequest req){String url=req.getUrl().toString();if(url.equals(ORIGIN+"home.html")||url.equals(ORIGIN+"world.html")){loadLocal(url.substring(ORIGIN.length()));return true;}return true;}
++  @Override public WebResourceResponse shouldInterceptRequest(WebView v,WebResourceRequest req){String url=req.getUrl().toString();if(!url.equals(ORIGIN+"home.html")&&!url.equals(ORIGIN+"world.html")&&!url.equals(ORIGIN+"pocket.html"))return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));try{return new WebResourceResponse("text/html","UTF-8",getAssets().open(url.substring(ORIGIN.length())));}catch(IOException x){return new WebResourceResponse("text/plain","UTF-8",new ByteArrayInputStream(new byte[0]));}}
++  @Override public boolean shouldOverrideUrlLoading(WebView v,WebResourceRequest req){String url=req.getUrl().toString();if(url.equals(ORIGIN+"home.html")||url.equals(ORIGIN+"world.html")||url.equals(ORIGIN+"pocket.html")){loadLocal(url.substring(ORIGIN.length()));return true;}return true;}
+  });loadLocal("home.html");}
+- private void loadLocal(String name){if(!name.equals("home.html")&&!name.equals("world.html"))return;try(InputStream in=getAssets().open(name);ByteArrayOutputStream out=new ByteArrayOutputStream()){byte[] buf=new byte[8192];int n;while((n=in.read(buf))!=-1)out.write(buf,0,n);page=name;web.loadDataWithBaseURL(ORIGIN+name,out.toString("UTF-8"),"text/html","UTF-8",ORIGIN+name);}catch(IOException e){release();Toast.makeText(this,"Home could not load; focus released.",Toast.LENGTH_LONG).show();}}
++ private void loadLocal(String name){if(!name.equals("home.html")&&!name.equals("world.html")&&!name.equals("pocket.html"))return;try(InputStream in=getAssets().open(name);ByteArrayOutputStream out=new ByteArrayOutputStream()){byte[] buf=new byte[8192];int n;while((n=in.read(buf))!=-1)out.write(buf,0,n);page=name;web.loadDataWithBaseURL(ORIGIN+name,out.toString("UTF-8"),"text/html","UTF-8",ORIGIN+name);}catch(IOException e){release();Toast.makeText(this,"Home could not load; focus released.",Toast.LENGTH_LONG).show();}}
+  @Override protected void onNewIntent(Intent i){super.onNewIntent(i);loadLocal("home.html");}
+  @Override public void onBackPressed(){if(!page.equals("home.html"))loadLocal("home.html");else new AlertDialog.Builder(this).setTitle("The phone is yours").setMessage("Access Android apps or change your Home app any time.").setPositiveButton("All apps",(d,w)->apps()).setNeutralButton("Home settings",(d,w)->startActivity(new Intent(Settings.ACTION_HOME_SETTINGS))).setNegativeButton("Stay",null).show();}
+  private void launch(Intent i){try{startActivity(i);}catch(Exception ex){Toast.makeText(this,"App not available. Open Settings or All apps instead.",Toast.LENGTH_LONG).show();}}
+@@ -40,6 +40,7 @@
+   @JavascriptInterface public void copyText(String text){if(text==null||text.length()>40000)return;runOnUiThread(()->{android.content.ClipboardManager c=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);c.setPrimaryClip(ClipData.newPlainText("Reclamation quest",text));Toast.makeText(HomeActivity.this,"Copied. Choose where to paste it.",Toast.LENGTH_SHORT).show();});}
+   @JavascriptInterface public void exportNamed(String name,String json){if(name==null||!name.matches("[A-Za-z0-9_-]{1,80}\\.json")||json==null||json.length()>8000000)return;runOnUiThread(()->{exportData=json;Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/json").putExtra(Intent.EXTRA_TITLE,name);startActivityForResult(intent,EXPORT);});}
+ 
++  @JavascriptInterface public void exportShrine(String name,String html){if(!page.equals("pocket.html")||name==null||!name.matches("POCKET-SHRINE-G[0-9]{1,2}\\.html")||html==null||html.length()>300000||!html.startsWith("<!doctype html>"))return;runOnUiThread(()->{exportData=html;Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("text/html").putExtra(Intent.EXTRA_TITLE,name);startActivityForResult(intent,EXPORT);});}
+   @JavascriptInterface public void listen(){runOnUiThread(()->voice.listen());}
+   @JavascriptInterface public void record(){runOnUiThread(()->voice.record());}
+   @JavascriptInterface public void stopRecording(){runOnUiThread(()->voice.stopRecord());}
+--- a/android/AndroidManifest.xml
++++ b/android/AndroidManifest.xml
+@@ -1,4 +1,4 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="18" android:versionName="0.18.0">
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="19" android:versionName="0.19.0">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+--- a/build-apk.sh
++++ b/build-apk.sh
+@@ -20,6 +20,6 @@
+ "$BT/zipalign" -f 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
+ if [ ! -f "$OUT/dev-signing.jks" ]; then echo "Existing compatible Home development signing key is required for an update; no replacement signer generated." >&2; exit 2; fi
+ keytool -list -v -keystore "$OUT/dev-signing.jks" -alias test -storepass android | python3 -c 'import re,sys; s=sys.stdin.read(); match=re.search(r"SHA256:\s*([0-9A-Fa-f:]+)",s); assert match and match.group(1).replace(":", "").lower()=="9f5c7e6364e061b19ab118462cdecbc079afffcae651f3bf28564ce181f782c6", "Incompatible signer"'
+-"$BT/apksigner" sign --ks "$OUT/dev-signing.jks" --ks-key-alias test --ks-pass pass:android --key-pass pass:android --out RECLAMATION-HOME-018.apk "$OUT/aligned.apk"
+-"$BT/apksigner" verify --verbose --print-certs RECLAMATION-HOME-018.apk
+-"$BT/aapt2" dump badging RECLAMATION-HOME-018.apk | head -16
++"$BT/apksigner" sign --ks "$OUT/dev-signing.jks" --ks-key-alias test --ks-pass pass:android --key-pass pass:android --out RECLAMATION-HOME-019.apk "$OUT/aligned.apk"
++"$BT/apksigner" verify --verbose --print-certs RECLAMATION-HOME-019.apk
++"$BT/aapt2" dump badging RECLAMATION-HOME-019.apk | head -16
