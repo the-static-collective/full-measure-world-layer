@@ -1,0 +1,9 @@
+{
+  "source": "independent Python replay of modeled chambers",
+  "accepted": {
+    "plate": 8,
+    "rift": 8,
+    "switch": 9
+  },
+  "physicalOutput": 0
+}
