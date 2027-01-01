@@ -1,0 +1,645 @@
+{
+  "observed_at": "2027-01-01",
+  "repos": [
+    {
+      "name": "full-measure-world-layer",
+      "head": "93cabb25759093aef4461d2b97ce232da284399c",
+      "url": "https://github.com/the-static-collective/full-measure-world-layer",
+      "commit_message": "feat: Full Measure read-only Commons return lens",
+      "commit_date": "2026-10-28T19:09:41Z"
+    },
+    {
+      "name": "free-graph",
+      "head": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+      "url": "https://github.com/the-static-collective/free-graph",
+      "commit_message": "research: expose CODEGEN-COMMONS-001 without runtime admission",
+      "commit_date": "2026-12-20T19:02:13Z"
+    },
+    {
+      "name": "WORLDSEED",
+      "head": "bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0",
+      "url": "https://github.com/the-static-collective/WORLDSEED",
+      "commit_message": "WORLDSEED v0.1 \u2014 First Seed (#1)",
+      "commit_date": "2026-08-24T14:29:45Z"
+    },
+    {
+      "name": "playdeck",
+      "head": "26368ca588d7c26077767cbd8307832017e20342",
+      "url": "https://github.com/the-static-collective/playdeck",
+      "commit_message": "Expose verified source entry points through TEACHME v1",
+      "commit_date": "2026-12-19T11:33:06Z"
+    },
+    {
+      "name": "static-workbench",
+      "head": "53db559bbc510ad1003a0f8330d1673dcd04d7a0",
+      "url": "https://github.com/the-static-collective/static-workbench",
+      "commit_message": "feat(webz): receiver-verified actual-byte custody (WEBZ-003)",
+      "commit_date": "2026-10-07T05:09:25Z"
+    },
+    {
+      "name": "static-os",
+      "head": "e223458ebb9388ad5a956096ce78d2442bcf7173",
+      "url": "https://github.com/the-static-collective/static-os",
+      "commit_message": "Living Ark 3.6: add receipt-bearing JavaScript to Rust Crossforge [skip ci]",
+      "commit_date": "2026-12-20T18:52:26Z"
+    },
+    {
+      "name": "HUMKIN",
+      "head": "e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4",
+      "url": "https://github.com/the-static-collective/HUMKIN",
+      "commit_message": "Fix direct iTwonCarp song collection doorway",
+      "commit_date": "2026-12-30T20:54:23Z"
+    },
+    {
+      "name": "Jubilee-treasury",
+      "head": "66837f2f50f8084ed23f6bb1b0676f696e15e9a2",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury",
+      "commit_message": "Integrate Living Field Atlas and Gold Veins lineage",
+      "commit_date": "2026-11-29T21:04:14Z"
+    },
+    {
+      "name": "fellowSHIP",
+      "head": "c98a35632bb4b5f751afd4a10a07d2ed15965656",
+      "url": "https://github.com/the-static-collective/fellowSHIP",
+      "commit_message": "docs: establish fellowSHIP vision and future radio federation concept",
+      "commit_date": "2026-11-21T14:50:30Z"
+    },
+    {
+      "name": "GHoT",
+      "head": "cf2c1302a196a4b33d654971b9c45a7e80de9ed8",
+      "url": "https://github.com/the-static-collective/GHoT",
+      "commit_message": "chore: retire operational workflow from GitHub Actions [skip ci]",
+      "commit_date": "2026-12-18T11:10:46Z"
+    },
+    {
+      "name": "reLATTE",
+      "head": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+      "url": "https://github.com/the-static-collective/reLATTE",
+      "commit_message": "ANY INVITATION 001: inert source-owned anything invitation cartridge",
+      "commit_date": "2026-11-04T16:26:48Z"
+    },
+    {
+      "name": "MOTIF",
+      "head": "020f96b9501cd015fe940af4ff9b0c4ff0c9873b",
+      "url": "https://github.com/the-static-collective/MOTIF",
+      "commit_message": "Expose existing source-pinned branch discovery capabilities",
+      "commit_date": "2026-12-19T11:40:04Z"
+    },
+    {
+      "name": "What-is-the-static-collective-",
+      "head": "7915ba7d296762810470a578dd5989907d7fa684",
+      "url": "https://github.com/the-static-collective/What-is-the-static-collective-",
+      "commit_message": "GITBOOK-243: The Reconstructible Lineage",
+      "commit_date": "2026-12-22T17:38:15Z"
+    },
+    {
+      "name": "the-haunted-toaster",
+      "head": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+      "url": "https://github.com/the-static-collective/the-haunted-toaster",
+      "commit_message": "GHOT-WITNESS-SIGIL-001: bounded creative adapter",
+      "commit_date": "2026-10-03T03:39:48Z"
+    },
+    {
+      "name": "the-haunted-phonography",
+      "head": "f5709e096756055e1a28c95ac5f9e79873319631",
+      "url": "https://github.com/the-static-collective/the-haunted-phonography",
+      "commit_message": "STEM ORCHARD 001 \u2014 source-owned cross-song stem grafting + private Modal/R2 (#28)",
+      "commit_date": "2026-11-17T12:40:53Z"
+    },
+    {
+      "name": "band-runtime",
+      "head": "f2c889df90905eda533fe6d978cd1a52c788a33e",
+      "url": "https://github.com/the-static-collective/band-runtime",
+      "commit_message": "Merge pull request #25 from the-static-collective/feat/return-of-help-slip-001",
+      "commit_date": "2026-09-18T16:22:48Z"
+    },
+    {
+      "name": "static-live",
+      "head": "38e67b2930cea09c3e01a05447a6e92a67c2468f",
+      "url": "https://github.com/the-static-collective/static-live",
+      "commit_message": "KINSHIP-005: compose a Fall Share campaign track and media review (#30)",
+      "commit_date": "2026-10-01T20:48:25Z"
+    },
+    {
+      "name": "project0",
+      "head": "08f892eb379ef538cce5b3ca081ecf683b448a4b",
+      "url": "https://github.com/the-static-collective/project0",
+      "commit_message": "Merge pull request #63 from the-static-collective/agent/skyslicey72",
+      "commit_date": "2026-08-30T20:30:25Z"
+    },
+    {
+      "name": "tranchnode",
+      "head": "1d731fbb228f68bbefc008d18c48d6be001935be",
+      "url": "https://github.com/the-static-collective/tranchnode",
+      "commit_message": "reconcile: replay aqueous mineral lifecycle on landed parent (#72)",
+      "commit_date": "2026-08-31T17:57:14Z"
+    },
+    {
+      "name": "jubilee-workspace",
+      "head": "c3363c4ef5212105c251b66cc90024980516c9fc",
+      "url": "https://github.com/the-static-collective/jubilee-workspace"
+    }
+  ],
+  "prs": [
+    {
+      "repo": "full-measure-world-layer",
+      "number": 60,
+      "title": "METABOLISM 001 \u2014 Crossroads and regenerative infrastructure specimen",
+      "head": "30245c59b0e4479ee9128cba3b557a34f553b60a",
+      "branch": "experiment/metabolism-001-crossroads",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/full-measure-world-layer/pull/60",
+      "updated_at": "2026-12-30T18:02:20Z"
+    },
+    {
+      "repo": "static-os",
+      "number": 112,
+      "title": "Workshop source home: 041 + Windowseed 003 + Static OS forge",
+      "head": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+      "branch": "feature/workshop-source-home-041",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/static-os/pull/112",
+      "updated_at": "2026-12-28T14:48:56Z"
+    },
+    {
+      "repo": "HUMKIN",
+      "number": 227,
+      "title": "DEEP LISTENER 001\u2013002 + SINGLE SEEKER 002 \u2014 recover clean source",
+      "head": "8828f83577bdbf0a42c78cd2cf6325544f282729",
+      "branch": "feature/deep-listener-single-seeker-source-001",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/HUMKIN/pull/227",
+      "updated_at": "2026-12-30T22:07:21Z"
+    },
+    {
+      "repo": "HUMKIN",
+      "number": 225,
+      "title": "iTwonCarp 003 \u2014 My Songs / Collect, Keep, Compose",
+      "head": "7a2f4596c9d0a68e0f4de41f69b9c1e684af5ad2",
+      "branch": "experiment/itwoncarp-003-song-cards",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "url": "https://github.com/the-static-collective/HUMKIN/pull/225",
+      "updated_at": "2026-12-30T20:41:14Z"
+    },
+    {
+      "repo": "Jubilee-treasury",
+      "number": 95,
+      "title": "INTE-GREAT \u2014 Economic Workbench 001: human and machine desk",
+      "head": "670171084545fe375261d90ea28d12456df4748f",
+      "branch": "integration/economic-workbench-001",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/95",
+      "updated_at": "2026-12-31T22:16:23Z"
+    },
+    {
+      "repo": "fellowSHIP",
+      "number": 3,
+      "title": "LIVING WORLD 012 \u2014 The Harbor: portable multiplayer world exchange",
+      "head": "dc65fc4e4ad1f7225a10ab236c8f74fb24902574",
+      "branch": "experiment/living-world-012-harbor",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/fellowSHIP/pull/3",
+      "updated_at": "2027-01-01T17:08:22Z"
+    },
+    {
+      "repo": "GHoT",
+      "number": 142,
+      "title": "LIVING-WORKSHOP-001 \u2014 ecological embodiment and recursive workshop recovery",
+      "head": "11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f",
+      "branch": "experiment/living-workshop-001-ecological-embodiment",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/GHoT/pull/142",
+      "updated_at": "2026-11-30T00:00:12Z"
+    },
+    {
+      "repo": "reLATTE",
+      "number": 43,
+      "title": "Inhabitable Network 001 \u2014 capabilities, two worlds, private live peers",
+      "head": "08b45ed4b5a62714c197942438ec2c9fc4d62571",
+      "branch": "feat/capability-kernel-two-worlds-001",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "url": "https://github.com/the-static-collective/reLATTE/pull/43",
+      "updated_at": "2026-10-02T01:50:13Z"
+    }
+  ],
+  "issues": [
+    {
+      "repo": "WORLDSEED",
+      "number": 9,
+      "title": "CHAPTER-AS-CARRIER-001 \u2014 a played chapter can travel without transporting the world that produced it",
+      "state": "open",
+      "url": "https://github.com/the-static-collective/WORLDSEED/issues/9",
+      "updated_at": "2026-09-22T03:47:50Z"
+    },
+    {
+      "repo": "free-graph",
+      "number": 11,
+      "title": "Frontier: what survives a crossing, and what must be constituted anew?",
+      "state": "open",
+      "url": "https://github.com/the-static-collective/free-graph/issues/11",
+      "updated_at": "2026-08-25T11:41:24Z"
+    },
+    {
+      "repo": "free-graph",
+      "number": 18,
+      "title": "BODY-FACTORING-CHOICE-001 \u2014 equivalent organ-to-organ function, distinct roads",
+      "state": "open",
+      "url": "https://github.com/the-static-collective/free-graph/issues/18",
+      "updated_at": "2026-09-19T12:45:32Z"
+    },
+    {
+      "repo": "jubilee-workspace",
+      "number": 1,
+      "title": "JUBILEE FIELD LAUNCH 001 \u2014 Mirage + Final Fruits / two independent roots",
+      "state": "open",
+      "url": "https://github.com/the-static-collective/jubilee-workspace/issues/1",
+      "updated_at": "2026-12-29T22:23:08Z"
+    }
+  ],
+  "relations": [
+    [
+      "project0",
+      "band-runtime",
+      "upstream contract",
+      "https://github.com/the-static-collective/band-runtime#readme"
+    ],
+    [
+      "tranchnode",
+      "band-runtime",
+      "upstream contract",
+      "https://github.com/the-static-collective/band-runtime#readme"
+    ],
+    [
+      "band-runtime",
+      "static-live",
+      "stage projection",
+      "https://github.com/the-static-collective/static-live#readme"
+    ],
+    [
+      "the-haunted-toaster",
+      "the-haunted-phonography",
+      "sibling appliance",
+      "https://github.com/the-static-collective/the-haunted-phonography#readme"
+    ]
+  ],
+  "relation_source": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+  "registry": [
+    {
+      "name": "OpenGame",
+      "repo": "nexu-io/opengame",
+      "role": "agent studio",
+      "url": "https://github.com/nexu-io/opengame",
+      "revision": "8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+      "license": "Apache-2.0",
+      "license_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "license_url": "https://github.com/nexu-io/opengame/blob/8b497f8fa76efedcfa763bd20bb793b12366e5a9/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "OhMyGame Studio",
+      "repo": "htvu/ohmygame-game-studio",
+      "role": "agent studio",
+      "url": "https://github.com/htvu/ohmygame-game-studio",
+      "revision": "be73d70c64fb6e9e382bb23c89e7d6f083f59b5e",
+      "license": "Apache-2.0",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "license_url": "https://github.com/htvu/ohmygame-game-studio/blob/be73d70c64fb6e9e382bb23c89e7d6f083f59b5e/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "GameSmith",
+      "repo": "AbdulHannan031/gamesmith-ai-game-generator",
+      "role": "browser studio",
+      "url": "https://github.com/AbdulHannan031/gamesmith-ai-game-generator",
+      "revision": "d3bc5b3ed25ac3ee51a44fe332195a34362e357b",
+      "license": "MIT",
+      "license_blob": "2062856a2da6fc70a161e4786f3a67e27f6f14a8",
+      "license_url": "https://github.com/AbdulHannan031/gamesmith-ai-game-generator/blob/d3bc5b3ed25ac3ee51a44fe332195a34362e357b/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Prompt-N-Click",
+      "repo": "2coderok/prompt-n-click",
+      "role": "adventure pipeline",
+      "url": "https://github.com/2coderok/prompt-n-click",
+      "revision": "0da7775f4df0518a946966f5553ff30459d316bd",
+      "license": "MIT",
+      "license_blob": "bea1f4a2ca8d5694ab389b81a0fca9b507b45380",
+      "license_url": "https://github.com/2coderok/prompt-n-click/blob/0da7775f4df0518a946966f5553ff30459d316bd/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "GameForge AI",
+      "repo": "devinfebrian/GameForge",
+      "role": "agent studio",
+      "url": "https://github.com/devinfebrian/GameForge",
+      "revision": "b56fa0d82c863789a89d4489ec46eccee0748a67",
+      "license": null,
+      "license_blob": null,
+      "license_url": null,
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Aippy",
+      "repo": "AippyAI/Aippy",
+      "role": "reference only",
+      "url": "https://github.com/AippyAI/Aippy",
+      "revision": "e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b",
+      "license": "MIT",
+      "license_blob": "62c7a839fedd9dae49fdea61ae8cd41414811beb",
+      "license_url": "https://github.com/AippyAI/Aippy/blob/e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Phaser",
+      "repo": "phaserjs/phaser",
+      "role": "runtime",
+      "url": "https://github.com/phaserjs/phaser",
+      "revision": "b53cd9cd86a1d30d99249bd3f7d4b7025af08d91",
+      "license": "MIT",
+      "license_blob": "33aa21b2adf01a08ca6acb55ddaf8fd2dc4b3368",
+      "license_url": "https://github.com/phaserjs/phaser/blob/b53cd9cd86a1d30d99249bd3f7d4b7025af08d91/LICENSE.md",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "KAPLAY",
+      "repo": "kaplayjs/kaplay",
+      "role": "runtime",
+      "url": "https://github.com/kaplayjs/kaplay",
+      "revision": "130fde7c61759e02a54edc0db08519b10ef778c9",
+      "license": "MIT",
+      "license_blob": "bebeade75f07963ca8c99172633e1014010133c9",
+      "license_url": "https://github.com/kaplayjs/kaplay/blob/130fde7c61759e02a54edc0db08519b10ef778c9/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Crisp Game Lib",
+      "repo": "abagames/crisp-game-lib",
+      "role": "microgame runtime",
+      "url": "https://github.com/abagames/crisp-game-lib",
+      "revision": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+      "license": "MIT",
+      "license_blob": "b7c96c78d9df140fae32174c2044c128c8e7fff8",
+      "license_url": "https://github.com/abagames/crisp-game-lib/blob/4df7621bdacd97e6f66ce481902d2188d02b9930/LICENSE.txt",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "microStudio",
+      "repo": "pmgl/microstudio",
+      "role": "studio",
+      "url": "https://github.com/pmgl/microstudio",
+      "revision": "01ffdf5f0942b734f577db711b6149308beadeff",
+      "license": "MIT",
+      "license_blob": "bf5e3ff5a6fee58e70dd0f8680e554323bca6e23",
+      "license_url": "https://github.com/pmgl/microstudio/blob/01ffdf5f0942b734f577db711b6149308beadeff/LICENSE.txt",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "GDevelop",
+      "repo": "4ian/GDevelop",
+      "role": "runtime and editor",
+      "url": "https://github.com/4ian/GDevelop",
+      "revision": "7cbb3b054d91275f994d23f8804fefacb68a1193",
+      "license": "MIT",
+      "license_blob": "f57bac1faad6f8e52d2423a34b4fc7876ffff1d3",
+      "license_url": "https://github.com/4ian/GDevelop/blob/7cbb3b054d91275f994d23f8804fefacb68a1193/LICENSE.md",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Bevy",
+      "repo": "bevyengine/bevy",
+      "role": "native runtime",
+      "url": "https://github.com/bevyengine/bevy",
+      "revision": "dcba42879860faf8513a4b53c1cc2b8b04567c04",
+      "license": "MIT",
+      "license_blob": "9cf106272ac3b56b0c4c80218e8fc10a664ca5f4",
+      "license_url": "https://github.com/bevyengine/bevy/blob/dcba42879860faf8513a4b53c1cc2b8b04567c04/LICENSE-MIT",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Godot",
+      "repo": "godotengine/godot",
+      "role": "native runtime",
+      "url": "https://github.com/godotengine/godot",
+      "revision": "b729a56c899680fdc5093270d727c5c8f31479a9",
+      "license": "MIT",
+      "license_blob": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "license_url": "https://github.com/godotengine/godot/blob/b729a56c899680fdc5093270d727c5c8f31479a9/LICENSE.txt",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "boardgame.io",
+      "repo": "boardgameio/boardgame.io",
+      "role": "turn based runtime",
+      "url": "https://github.com/boardgameio/boardgame.io",
+      "revision": "47adef2b46e375999931209ba7b41e9654c506e1",
+      "license": "MIT",
+      "license_blob": "73286ca8024e1227fc045294fdc1022e449fcb25",
+      "license_url": "https://github.com/boardgameio/boardgame.io/blob/47adef2b46e375999931209ba7b41e9654c506e1/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "py-vgdl",
+      "repo": "rubenvereecken/py-vgdl",
+      "role": "mechanic grammar",
+      "url": "https://github.com/rubenvereecken/py-vgdl",
+      "revision": "e1d491c658c62f01bdfe391f0f7815320caae5b0",
+      "license": null,
+      "license_blob": "ecf7d173325fee9a911d9c6cc45b347cd8df6f9c",
+      "license_url": "https://github.com/rubenvereecken/py-vgdl/blob/e1d491c658c62f01bdfe391f0f7815320caae5b0/LICENSE.txt",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "PuzzleScript",
+      "repo": "increpare/PuzzleScript",
+      "role": "mechanic grammar",
+      "url": "https://github.com/increpare/PuzzleScript",
+      "revision": "0af8ac23104bd670fd9c4903d5d1325d1e2baab3",
+      "license": "MIT",
+      "license_blob": "465ebdc284a6e5736ef8adf6ce71f00f16def513",
+      "license_url": "https://github.com/increpare/PuzzleScript/blob/0af8ac23104bd670fd9c4903d5d1325d1e2baab3/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "PuzzleScriptAI",
+      "repo": "icelabMIT/PuzzleScriptAI",
+      "role": "mechanic research",
+      "url": "https://github.com/icelabMIT/PuzzleScriptAI",
+      "revision": "e58d37541ebb554d2526319c1726745c54cf6206",
+      "license": null,
+      "license_blob": null,
+      "license_url": null,
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Mechanic Miner",
+      "repo": "Niels-NTG/Mechanic-Miner-2023",
+      "role": "mechanic research",
+      "url": "https://github.com/Niels-NTG/Mechanic-Miner-2023",
+      "revision": "2d094d035ef0e6b6767bc3a0cad695434fb00c05",
+      "license": "MIT",
+      "license_blob": "80ee93c4da202573e5d493e9dc792cd663c1bde8",
+      "license_url": "https://github.com/Niels-NTG/Mechanic-Miner-2023/blob/2d094d035ef0e6b6767bc3a0cad695434fb00c05/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Ludii",
+      "repo": "Ludeme/Ludii",
+      "role": "mechanic grammar",
+      "url": "https://github.com/Ludeme/Ludii",
+      "revision": "8ba67089dd65129c9256031f00c5a32b4618da76",
+      "license": null,
+      "license_blob": "31728e7cffbcab6e54bdfce1bc6c901a87aadf50",
+      "license_url": "https://github.com/Ludeme/Ludii/blob/8ba67089dd65129c9256031f00c5a32b4618da76/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Claude One-Button Game Creation",
+      "repo": "abagames/claude-one-button-game-creation",
+      "role": "batch experiment",
+      "url": "https://github.com/abagames/claude-one-button-game-creation",
+      "revision": "d81f02a0928b35d9c979e9918aa9dc3c2770821b",
+      "license": "MIT",
+      "license_blob": "2ab77d3e149f02f50385d16e2ef7ea459215ca43",
+      "license_url": "https://github.com/abagames/claude-one-button-game-creation/blob/d81f02a0928b35d9c979e9918aa9dc3c2770821b/LICENSE.txt",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Agentic GameDev Skills",
+      "repo": "abagames/agentic-gamedev-skills",
+      "role": "workflow",
+      "url": "https://github.com/abagames/agentic-gamedev-skills",
+      "revision": "2c1ea34e58470b7da72bf515230f54b9b9824958",
+      "license": "MIT",
+      "license_blob": "0cb34e3f6a4fbc564d578beb485d104c2f3aa8ef",
+      "license_url": "https://github.com/abagames/agentic-gamedev-skills/blob/2c1ea34e58470b7da72bf515230f54b9b9824958/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "PPAE",
+      "repo": "Mairon31/ppae-engine",
+      "role": "procedural asset",
+      "url": "https://github.com/Mairon31/ppae-engine",
+      "revision": "ed98da220d9ac30e35b23da555d60f5a0ec84a51",
+      "license": "Apache-2.0",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "license_url": "https://github.com/Mairon31/ppae-engine/blob/ed98da220d9ac30e35b23da555d60f5a0ec84a51/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Wave Function Collapse",
+      "repo": "mxgmn/WaveFunctionCollapse",
+      "role": "procedural world",
+      "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "revision": "de7d22e705e816b62b4d613199d0463820fcaef3",
+      "license": "MIT",
+      "license_blob": "736e9e615e7c6356597d10992a567c315e488ca8",
+      "license_url": "https://github.com/mxgmn/WaveFunctionCollapse/blob/de7d22e705e816b62b4d613199d0463820fcaef3/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Rust WFC",
+      "repo": "sunsided/wave-function-collapse",
+      "role": "procedural world",
+      "url": "https://github.com/sunsided/wave-function-collapse",
+      "revision": "6e6c663f4571d64bc8bf459b10a9c1e148811744",
+      "license": null,
+      "license_blob": "6d8cea430e21d06532225018850da91a3f44abf5",
+      "license_url": "https://github.com/sunsided/wave-function-collapse/blob/6e6c663f4571d64bc8bf459b10a9c1e148811744/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Brileta",
+      "repo": "mayz/brileta",
+      "role": "procedural world",
+      "url": "https://github.com/mayz/brileta",
+      "revision": "bf92f40dba87039f4441c48b31024a50c1350752",
+      "license": "AGPL (check version)",
+      "license_blob": "9eff1c802cb4982a62e8f6a78cf749852a123427",
+      "license_url": "https://github.com/mayz/brileta/blob/bf92f40dba87039f4441c48b31024a50c1350752/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "jsfxr",
+      "repo": "chr15m/jsfxr",
+      "role": "procedural sound",
+      "url": "https://github.com/chr15m/jsfxr",
+      "revision": "b7b6aa27d62f8f356db267276bf54b451555c49d",
+      "license": null,
+      "license_blob": null,
+      "license_url": null,
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Rapier",
+      "repo": "dimforge/rapier",
+      "role": "physics",
+      "url": "https://github.com/dimforge/rapier",
+      "revision": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+      "license": "Apache-2.0",
+      "license_blob": "97f4383a35a48ddd50566a879e836491d2fe9b75",
+      "license_url": "https://github.com/dimforge/rapier/blob/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Maul2D",
+      "repo": "Rawframe-Project/maul2d",
+      "role": "physics",
+      "url": "https://github.com/Rawframe-Project/maul2d",
+      "revision": "70893e1beba46552a462def8d3a72ec9ae73ccc5",
+      "license": "MIT",
+      "license_blob": "aa127517c8d60b06c9daef6f1bf1f273fdd8f0f2",
+      "license_url": "https://github.com/Rawframe-Project/maul2d/blob/70893e1beba46552a462def8d3a72ec9ae73ccc5/LICENSE",
+      "status": "PINNED_NOT_INSTALLED"
+    },
+    {
+      "name": "Kenney",
+      "repo": null,
+      "role": "asset catalogue",
+      "url": "https://kenney.nl/assets",
+      "revision": null,
+      "license": null,
+      "license_blob": null,
+      "license_url": null,
+      "status": "REFERENCE_VERIFY_INDIVIDUAL_ASSET"
+    },
+    {
+      "name": "Loopit",
+      "repo": null,
+      "role": "interaction reference only",
+      "url": "https://loopit.me/download",
+      "revision": null,
+      "license": null,
+      "license_blob": null,
+      "license_url": null,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "name": "Phaser AE",
+      "repo": null,
+      "role": "source-available runtime; separate from MIT Phaser",
+      "url": "https://phaser.io/kernel",
+      "revision": "3.0.0-2 (c164d62f)",
+      "license": "PolyForm Shield 1.0.0 + game permission; not MIT",
+      "license_blob": null,
+      "license_url": "https://phaser.io/kernel",
+      "status": "REFERENCE_ONLY_REVIEW_LICENSE"
+    }
+  ]
+}

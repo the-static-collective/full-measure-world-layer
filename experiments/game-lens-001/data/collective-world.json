@@ -1,0 +1,4124 @@
+{
+  "schema": "free-graph.packet/v0",
+  "purpose": "The Static Collective · observed terrain",
+  "modes": [
+    "re-enter",
+    "seed"
+  ],
+  "scope": {
+    "task": "Playable source projection, not source authority",
+    "worlds": [
+      "Game Lens 001"
+    ]
+  },
+  "task_world_cut": {
+    "status": "not-required",
+    "selected_ids": [],
+    "owner_head_source_ids": [],
+    "omitted": [],
+    "rationale": "Read-only interpretation; no execution or owner adoption."
+  },
+  "sources": [
+    {
+      "id": "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective",
+        "revision": "observed-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:3b6f53279b753c16c2d93f1bd2334abc9f048cac2e029d0a8084e5a0293d086f",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective",
+      "excerpt": "{\"scope\": \"20 deliberately selected repository refs; not comprehensive\"}"
+    },
+    {
+      "id": "fgs:sha256:b35009f65f15f0134abcba3075044e45db5e1930d42e5a74155473b99fea3be5",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/full-measure-world-layer/tree/93cabb25759093aef4461d2b97ce232da284399c",
+        "revision": "93cabb25759093aef4461d2b97ce232da284399c",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:b00c102851f8e7a3adab6dd4bb3c9ca3caf25913d6891b62e446aea57e65a0b5",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/full-measure-world-layer/tree/93cabb25759093aef4461d2b97ce232da284399c",
+      "excerpt": "{\"commit_date\": \"2026-10-28T19:09:41Z\", \"commit_message\": \"feat: Full Measure read-only Commons return lens\", \"head\": \"93cabb25759093aef4461d2b97ce232da284399c\", \"ref\": \"HEAD\", \"repository\": \"full-measure-world-layer\"}"
+    },
+    {
+      "id": "fgs:sha256:7106564afa1966250bbe872d5c02e8eeee577be803aaa1233c1aba5794f50b46",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/free-graph/tree/5164ecd36e2456e360daa28c659d5d75d241aa39",
+        "revision": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:8dc8c08b13874054ec97ef10b35206ed80241a6fb8586e9ac4661810114f0fd6",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/free-graph/tree/5164ecd36e2456e360daa28c659d5d75d241aa39",
+      "excerpt": "{\"commit_date\": \"2026-12-20T19:02:13Z\", \"commit_message\": \"research: expose CODEGEN-COMMONS-001 without runtime admission\", \"head\": \"5164ecd36e2456e360daa28c659d5d75d241aa39\", \"ref\": \"HEAD\", \"repository\": \"free-graph\"}"
+    },
+    {
+      "id": "fgs:sha256:ffbc4dae3c5adabd3e9d425d83843161ab57e77705d8e2774c64f6b271a2620c",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/WORLDSEED/tree/bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0",
+        "revision": "bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:5a0f2a8b80965ce2a74ed5cf4e91c523efb5825b0484deeabc8fa4cf14c21082",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/WORLDSEED/tree/bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0",
+      "excerpt": "{\"commit_date\": \"2026-08-24T14:29:45Z\", \"commit_message\": \"WORLDSEED v0.1 — First Seed (#1)\", \"head\": \"bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0\", \"ref\": \"HEAD\", \"repository\": \"WORLDSEED\"}"
+    },
+    {
+      "id": "fgs:sha256:e867316047b2b9509060980a3d28dd09aad492e3d242fcdbdc2c80ca45331332",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/playdeck/tree/26368ca588d7c26077767cbd8307832017e20342",
+        "revision": "26368ca588d7c26077767cbd8307832017e20342",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1e5c38536a9f92a81f59fc9bc88d5286e66ec00d191565cc327113a18da73207",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/playdeck/tree/26368ca588d7c26077767cbd8307832017e20342",
+      "excerpt": "{\"commit_date\": \"2026-12-19T11:33:06Z\", \"commit_message\": \"Expose verified source entry points through TEACHME v1\", \"head\": \"26368ca588d7c26077767cbd8307832017e20342\", \"ref\": \"HEAD\", \"repository\": \"playdeck\"}"
+    },
+    {
+      "id": "fgs:sha256:841e1d03a2046c1caece4899eebdde1ec9d1de407babd76cd8c4b97effd8e2f9",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/static-workbench/tree/53db559bbc510ad1003a0f8330d1673dcd04d7a0",
+        "revision": "53db559bbc510ad1003a0f8330d1673dcd04d7a0",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:70fc2044321d02aa66b1f4d544b0575de77692fc4cd2bc6d544e906f0ca9a032",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/static-workbench/tree/53db559bbc510ad1003a0f8330d1673dcd04d7a0",
+      "excerpt": "{\"commit_date\": \"2026-10-07T05:09:25Z\", \"commit_message\": \"feat(webz): receiver-verified actual-byte custody (WEBZ-003)\", \"head\": \"53db559bbc510ad1003a0f8330d1673dcd04d7a0\", \"ref\": \"HEAD\", \"repository\": \"static-workbench\"}"
+    },
+    {
+      "id": "fgs:sha256:e7658143c295a105a194c62e982a1434b0315960e5794d8fd0471da54ce75e8d",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/static-os/tree/e223458ebb9388ad5a956096ce78d2442bcf7173",
+        "revision": "e223458ebb9388ad5a956096ce78d2442bcf7173",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:3b9ed6dc0f8ba62d5efc974893b38e66b93e1b95d87dbd7174689a2a4feb2868",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/static-os/tree/e223458ebb9388ad5a956096ce78d2442bcf7173",
+      "excerpt": "{\"commit_date\": \"2026-12-20T18:52:26Z\", \"commit_message\": \"Living Ark 3.6: add receipt-bearing JavaScript to Rust Crossforge [skip ci]\", \"head\": \"e223458ebb9388ad5a956096ce78d2442bcf7173\", \"ref\": \"HEAD\", \"repository\": \"static-os\"}"
+    },
+    {
+      "id": "fgs:sha256:dbcdfd4c7616426fb15c64336312c639b9a299c0ec807b892dca4f34093fe71e",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/HUMKIN/tree/e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4",
+        "revision": "e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:8b9aced54a91b8bfb840dbc3237fe9a179b41cf84102094c3ea74341da896719",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/HUMKIN/tree/e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4",
+      "excerpt": "{\"commit_date\": \"2026-12-30T20:54:23Z\", \"commit_message\": \"Fix direct iTwonCarp song collection doorway\", \"head\": \"e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4\", \"ref\": \"HEAD\", \"repository\": \"HUMKIN\"}"
+    },
+    {
+      "id": "fgs:sha256:2390d3d7007c24e89533dfaf401005f8baabdb1a61c826179e3b8ffe9b6a98d6",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/Jubilee-treasury/tree/66837f2f50f8084ed23f6bb1b0676f696e15e9a2",
+        "revision": "66837f2f50f8084ed23f6bb1b0676f696e15e9a2",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:0f0ae688f2b88b451cd6634ba7c3bbcc22145b68ddc293a03a83bb5ccba16a48",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/Jubilee-treasury/tree/66837f2f50f8084ed23f6bb1b0676f696e15e9a2",
+      "excerpt": "{\"commit_date\": \"2026-11-29T21:04:14Z\", \"commit_message\": \"Integrate Living Field Atlas and Gold Veins lineage\", \"head\": \"66837f2f50f8084ed23f6bb1b0676f696e15e9a2\", \"ref\": \"HEAD\", \"repository\": \"Jubilee-treasury\"}"
+    },
+    {
+      "id": "fgs:sha256:7af8bce775507425e3b39fb63900b2aecf5774a2bc69d2efe593964f60533ffe",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/fellowSHIP/tree/c98a35632bb4b5f751afd4a10a07d2ed15965656",
+        "revision": "c98a35632bb4b5f751afd4a10a07d2ed15965656",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:879b93e9b8a8832292deff40a1d7d7ea443e0838f6a07ca23b6426a34ccfb415",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/fellowSHIP/tree/c98a35632bb4b5f751afd4a10a07d2ed15965656",
+      "excerpt": "{\"commit_date\": \"2026-11-21T14:50:30Z\", \"commit_message\": \"docs: establish fellowSHIP vision and future radio federation concept\", \"head\": \"c98a35632bb4b5f751afd4a10a07d2ed15965656\", \"ref\": \"HEAD\", \"repository\": \"fellowSHIP\"}"
+    },
+    {
+      "id": "fgs:sha256:84c144d08d26d007de443142344b6470e2fc1468e70cf7bf6d62ceeb50631a47",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/GHoT/tree/cf2c1302a196a4b33d654971b9c45a7e80de9ed8",
+        "revision": "cf2c1302a196a4b33d654971b9c45a7e80de9ed8",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:71b836d90fb05381bc3be14a2e95bbfec9532d460d7f813f785ab3c7dfef20bd",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/GHoT/tree/cf2c1302a196a4b33d654971b9c45a7e80de9ed8",
+      "excerpt": "{\"commit_date\": \"2026-12-18T11:10:46Z\", \"commit_message\": \"chore: retire operational workflow from GitHub Actions [skip ci]\", \"head\": \"cf2c1302a196a4b33d654971b9c45a7e80de9ed8\", \"ref\": \"HEAD\", \"repository\": \"GHoT\"}"
+    },
+    {
+      "id": "fgs:sha256:f23098d93683f5df98fc7639f365c2158c288b5e5c925eeb9a53da390a6fb642",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/reLATTE/tree/d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+        "revision": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:a1034ec181d8cf48210769ec68bb2286ead46c9f0d159b95ed86eea6e55d235c",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/reLATTE/tree/d2f18b0a26d177c76ebfe45edcf93aa60c10fd49",
+      "excerpt": "{\"commit_date\": \"2026-11-04T16:26:48Z\", \"commit_message\": \"ANY INVITATION 001: inert source-owned anything invitation cartridge\", \"head\": \"d2f18b0a26d177c76ebfe45edcf93aa60c10fd49\", \"ref\": \"HEAD\", \"repository\": \"reLATTE\"}"
+    },
+    {
+      "id": "fgs:sha256:998dc3b99d00e2543d6338d5a2fe21114afb71b99100e11771f5665325be1773",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/MOTIF/tree/020f96b9501cd015fe940af4ff9b0c4ff0c9873b",
+        "revision": "020f96b9501cd015fe940af4ff9b0c4ff0c9873b",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:8bb2d6f66100de031ad68b4199b7e00273dfcfb37696a8729aa0d1877356b3cc",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/MOTIF/tree/020f96b9501cd015fe940af4ff9b0c4ff0c9873b",
+      "excerpt": "{\"commit_date\": \"2026-12-19T11:40:04Z\", \"commit_message\": \"Expose existing source-pinned branch discovery capabilities\", \"head\": \"020f96b9501cd015fe940af4ff9b0c4ff0c9873b\", \"ref\": \"HEAD\", \"repository\": \"MOTIF\"}"
+    },
+    {
+      "id": "fgs:sha256:7c33ded6bde35d4dec11cf21f5b5d035b43d413b25614ac0e899602eecd4d500",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/What-is-the-static-collective-/tree/7915ba7d296762810470a578dd5989907d7fa684",
+        "revision": "7915ba7d296762810470a578dd5989907d7fa684",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:32ddad0548ea520f64be32e1f0e89adca723db6b69812c6843b21ca8d1148305",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/What-is-the-static-collective-/tree/7915ba7d296762810470a578dd5989907d7fa684",
+      "excerpt": "{\"commit_date\": \"2026-12-22T17:38:15Z\", \"commit_message\": \"GITBOOK-243: The Reconstructible Lineage\", \"head\": \"7915ba7d296762810470a578dd5989907d7fa684\", \"ref\": \"HEAD\", \"repository\": \"What-is-the-static-collective-\"}"
+    },
+    {
+      "id": "fgs:sha256:bc5d22f933ec1fe9176bef801431481e8e1cde2c123a0a61b1a37423a9999844",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/the-haunted-toaster/tree/3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+        "revision": "3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:86f92b4627871a9ad8b97659e5beece8f753c674c290db05ae392e1bf12579e7",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/the-haunted-toaster/tree/3652c2a96b6b287cda316d1c92daadf7c7417eaf",
+      "excerpt": "{\"commit_date\": \"2026-10-03T03:39:48Z\", \"commit_message\": \"GHOT-WITNESS-SIGIL-001: bounded creative adapter\", \"head\": \"3652c2a96b6b287cda316d1c92daadf7c7417eaf\", \"ref\": \"HEAD\", \"repository\": \"the-haunted-toaster\"}"
+    },
+    {
+      "id": "fgs:sha256:fc68e056725bd4078f6a5af270dd7f342c45e6d86f0743f5553dc6b4ad0545f1",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/the-haunted-phonography/tree/f5709e096756055e1a28c95ac5f9e79873319631",
+        "revision": "f5709e096756055e1a28c95ac5f9e79873319631",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:29db68d3280e0e96ab5c5524df3ab0736c817dc6fb6f7091c0cdea7b95fac8dc",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/the-haunted-phonography/tree/f5709e096756055e1a28c95ac5f9e79873319631",
+      "excerpt": "{\"commit_date\": \"2026-11-17T12:40:53Z\", \"commit_message\": \"STEM ORCHARD 001 — source-owned cross-song stem grafting + private Modal/R2 (#28)\", \"head\": \"f5709e096756055e1a28c95ac5f9e79873319631\", \"ref\": \"HEAD\", \"repository\": \"the-haunted-phonography\"}"
+    },
+    {
+      "id": "fgs:sha256:45eace66e0fd2b747f2f84ea1e3d62e97f4c0a6ea195bcea31c6c5844adc9ba0",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/band-runtime/tree/f2c889df90905eda533fe6d978cd1a52c788a33e",
+        "revision": "f2c889df90905eda533fe6d978cd1a52c788a33e",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:50017d37f8f0747d2e515babd826684d8e9abf2da81fc157bb74d76fcce5d2ca",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/band-runtime/tree/f2c889df90905eda533fe6d978cd1a52c788a33e",
+      "excerpt": "{\"commit_date\": \"2026-09-18T16:22:48Z\", \"commit_message\": \"Merge pull request #25 from the-static-collective/feat/return-of-help-slip-001\", \"head\": \"f2c889df90905eda533fe6d978cd1a52c788a33e\", \"ref\": \"HEAD\", \"repository\": \"band-runtime\"}"
+    },
+    {
+      "id": "fgs:sha256:01ad06d7902188cdab26781ed26407819657ea0943ab02616934fbe597efe5a9",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/static-live/tree/38e67b2930cea09c3e01a05447a6e92a67c2468f",
+        "revision": "38e67b2930cea09c3e01a05447a6e92a67c2468f",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:fffda74a488edc4f132ae10824233209fe71cf1620c971a57fa2d32a20b0238e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/static-live/tree/38e67b2930cea09c3e01a05447a6e92a67c2468f",
+      "excerpt": "{\"commit_date\": \"2026-10-01T20:48:25Z\", \"commit_message\": \"KINSHIP-005: compose a Fall Share campaign track and media review (#30)\", \"head\": \"38e67b2930cea09c3e01a05447a6e92a67c2468f\", \"ref\": \"HEAD\", \"repository\": \"static-live\"}"
+    },
+    {
+      "id": "fgs:sha256:3fed4dd8fc55cd622ad442a7a32e3b65069377df6cf03f755380f32ec7fcbbfc",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/project0/tree/08f892eb379ef538cce5b3ca081ecf683b448a4b",
+        "revision": "08f892eb379ef538cce5b3ca081ecf683b448a4b",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:7090b78f2c817e658f679a8cba393ac6d4641a13b2e91fdfbdf5cd89fd7414aa",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/project0/tree/08f892eb379ef538cce5b3ca081ecf683b448a4b",
+      "excerpt": "{\"commit_date\": \"2026-08-30T20:30:25Z\", \"commit_message\": \"Merge pull request #63 from the-static-collective/agent/skyslicey72\", \"head\": \"08f892eb379ef538cce5b3ca081ecf683b448a4b\", \"ref\": \"HEAD\", \"repository\": \"project0\"}"
+    },
+    {
+      "id": "fgs:sha256:c27fa534e953109777439f41d4878e204d10fcabd06c7f86309a696213969c7c",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/tranchnode/tree/1d731fbb228f68bbefc008d18c48d6be001935be",
+        "revision": "1d731fbb228f68bbefc008d18c48d6be001935be",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:138127f89e0c1569aaba54298bf036c96eeff93de93b27590398b820521267b1",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/tranchnode/tree/1d731fbb228f68bbefc008d18c48d6be001935be",
+      "excerpt": "{\"commit_date\": \"2026-08-31T17:57:14Z\", \"commit_message\": \"reconcile: replay aqueous mineral lifecycle on landed parent (#72)\", \"head\": \"1d731fbb228f68bbefc008d18c48d6be001935be\", \"ref\": \"HEAD\", \"repository\": \"tranchnode\"}"
+    },
+    {
+      "id": "fgs:sha256:e94776f7d67bab2e85099d3822af52c6b8068887c90dc55e3696a2238ef48f03",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/jubilee-workspace/tree/c3363c4ef5212105c251b66cc90024980516c9fc",
+        "revision": "c3363c4ef5212105c251b66cc90024980516c9fc",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:5633f3cb3ee26b803c0ff41a3df0cbd3492b64db7e0b9c3d6767f41a8b462ce6",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/jubilee-workspace/tree/c3363c4ef5212105c251b66cc90024980516c9fc",
+      "excerpt": "{\"commit_date\": null, \"commit_message\": null, \"head\": \"c3363c4ef5212105c251b66cc90024980516c9fc\", \"ref\": \"HEAD\", \"repository\": \"jubilee-workspace\"}"
+    },
+    {
+      "id": "fgs:sha256:d73a89432f8b20da885879f17cb674b683114c3e8708eb01f3c928a2b00fa1a6",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/full-measure-world-layer/pull/60",
+        "revision": "30245c59b0e4479ee9128cba3b557a34f553b60a",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:2d3bdb0927a8e1436fa92bf88ad542071ec7260a260d246ac4d66f1e7bc2d18d",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/full-measure-world-layer/pull/60",
+      "excerpt": "{\"branch\": \"experiment/metabolism-001-crossroads\", \"draft\": true, \"head\": \"30245c59b0e4479ee9128cba3b557a34f553b60a\", \"merged\": false, \"number\": 60, \"repo\": \"full-measure-world-layer\", \"state\": \"open\", \"title\": \"METABOLISM 001 — Crossroads and regenerative infrastructure specimen\", \"updated_at\": \"2026-12-30T18:02:20Z\", \"url\": \"https://github.com/the-static-collective/full-measure-world-layer/pull/60\"}"
+    },
+    {
+      "id": "fgs:sha256:12b79bf8e443a5da477d403e235a790c099987d9576b2974d0bea7447b0c0d39",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/static-os/pull/112",
+        "revision": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:feb71c2306b192a785ab80157d87a0a419d6c04ced044e8e8c525eb913c2ead5",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/static-os/pull/112",
+      "excerpt": "{\"branch\": \"feature/workshop-source-home-041\", \"draft\": true, \"head\": \"65fb7eea5ec8891a3b56bc47f9387e56f97961bc\", \"merged\": false, \"number\": 112, \"repo\": \"static-os\", \"state\": \"open\", \"title\": \"Workshop source home: 041 + Windowseed 003 + Static OS forge\", \"updated_at\": \"2026-12-28T14:48:56Z\", \"url\": \"https://github.com/the-static-collective/static-os/pull/112\"}"
+    },
+    {
+      "id": "fgs:sha256:4663fc5da20c2b20f0673b8282bea63f11b0e8bbfb7218d7dab1f119068cb8ee",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/HUMKIN/pull/227",
+        "revision": "8828f83577bdbf0a42c78cd2cf6325544f282729",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:c8fdf552776320773e9bbb3db8647f41de94fc51bc91f8a7fe9deb33e32840bd",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/HUMKIN/pull/227",
+      "excerpt": "{\"branch\": \"feature/deep-listener-single-seeker-source-001\", \"draft\": true, \"head\": \"8828f83577bdbf0a42c78cd2cf6325544f282729\", \"merged\": false, \"number\": 227, \"repo\": \"HUMKIN\", \"state\": \"open\", \"title\": \"DEEP LISTENER 001–002 + SINGLE SEEKER 002 — recover clean source\", \"updated_at\": \"2026-12-30T22:07:21Z\", \"url\": \"https://github.com/the-static-collective/HUMKIN/pull/227\"}"
+    },
+    {
+      "id": "fgs:sha256:6a1c0663aec75d6052b962b775f039de30ddfb936bdbc6c00cf2e70ca4dab210",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/HUMKIN/pull/225",
+        "revision": "7a2f4596c9d0a68e0f4de41f69b9c1e684af5ad2",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:f3eb2a8639e624cd5add1fde87283f0fabaee54d2b24eecfb995c60f6132e5df",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/HUMKIN/pull/225",
+      "excerpt": "{\"branch\": \"experiment/itwoncarp-003-song-cards\", \"draft\": false, \"head\": \"7a2f4596c9d0a68e0f4de41f69b9c1e684af5ad2\", \"merged\": true, \"number\": 225, \"repo\": \"HUMKIN\", \"state\": \"closed\", \"title\": \"iTwonCarp 003 — My Songs / Collect, Keep, Compose\", \"updated_at\": \"2026-12-30T20:41:14Z\", \"url\": \"https://github.com/the-static-collective/HUMKIN/pull/225\"}"
+    },
+    {
+      "id": "fgs:sha256:681c62be03c6a855e39643a59d77665ee56586e5f054227e837b23d4b519c462",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/Jubilee-treasury/pull/95",
+        "revision": "670171084545fe375261d90ea28d12456df4748f",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:34b81b1e42b8a25e8d7aa4a0fd8928d4f626340977e2862bd82177f86da88c6c",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/Jubilee-treasury/pull/95",
+      "excerpt": "{\"branch\": \"integration/economic-workbench-001\", \"draft\": true, \"head\": \"670171084545fe375261d90ea28d12456df4748f\", \"merged\": false, \"number\": 95, \"repo\": \"Jubilee-treasury\", \"state\": \"open\", \"title\": \"INTE-GREAT — Economic Workbench 001: human and machine desk\", \"updated_at\": \"2026-12-31T22:16:23Z\", \"url\": \"https://github.com/the-static-collective/Jubilee-treasury/pull/95\"}"
+    },
+    {
+      "id": "fgs:sha256:91b71f92167bd4c4050db8d739166a06f7fe75e2e9197db22b6c3c8a8298e6ca",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/fellowSHIP/pull/3",
+        "revision": "dc65fc4e4ad1f7225a10ab236c8f74fb24902574",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:2bc18b2b8e3ba1330e2aa001777e128452fd867df7c31d737048ca3c91ba0cb2",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/fellowSHIP/pull/3",
+      "excerpt": "{\"branch\": \"experiment/living-world-012-harbor\", \"draft\": true, \"head\": \"dc65fc4e4ad1f7225a10ab236c8f74fb24902574\", \"merged\": false, \"number\": 3, \"repo\": \"fellowSHIP\", \"state\": \"open\", \"title\": \"LIVING WORLD 012 — The Harbor: portable multiplayer world exchange\", \"updated_at\": \"2027-01-01T17:08:22Z\", \"url\": \"https://github.com/the-static-collective/fellowSHIP/pull/3\"}"
+    },
+    {
+      "id": "fgs:sha256:dc6942bea2030587d4087c38d40130a076501f769c4411b617a9c71f444f351e",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/GHoT/pull/142",
+        "revision": "11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:aca4986e4250a6e05e002f37008a755ae7d603adcb8bc50627c83e1739cc422e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/GHoT/pull/142",
+      "excerpt": "{\"branch\": \"experiment/living-workshop-001-ecological-embodiment\", \"draft\": true, \"head\": \"11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f\", \"merged\": false, \"number\": 142, \"repo\": \"GHoT\", \"state\": \"open\", \"title\": \"LIVING-WORKSHOP-001 — ecological embodiment and recursive workshop recovery\", \"updated_at\": \"2026-11-30T00:00:12Z\", \"url\": \"https://github.com/the-static-collective/GHoT/pull/142\"}"
+    },
+    {
+      "id": "fgs:sha256:fcaa153a5ae83c51d2418d2ab3eb2ecb87d434ebf61b9516db0822ca21bbc52d",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/reLATTE/pull/43",
+        "revision": "08b45ed4b5a62714c197942438ec2c9fc4d62571",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1993fdce91e7156f5213a109284385de97dc89dc3326165ecd6ce89247a1eff9",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/reLATTE/pull/43",
+      "excerpt": "{\"branch\": \"feat/capability-kernel-two-worlds-001\", \"draft\": false, \"head\": \"08b45ed4b5a62714c197942438ec2c9fc4d62571\", \"merged\": false, \"number\": 43, \"repo\": \"reLATTE\", \"state\": \"open\", \"title\": \"Inhabitable Network 001 — capabilities, two worlds, private live peers\", \"updated_at\": \"2026-10-02T01:50:13Z\", \"url\": \"https://github.com/the-static-collective/reLATTE/pull/43\"}"
+    },
+    {
+      "id": "fgs:sha256:ed28b9145dddb368401449f484a211bc8717204377b8810e107fa8022931235f",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/WORLDSEED/issues/9",
+        "revision": "2026-09-22T03:47:50Z",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:573b8fc3437730bd27d9b1b0472425fd1b7bb411e63526c600aa83deb67db22e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/WORLDSEED/issues/9",
+      "excerpt": "{\"number\": 9, \"repo\": \"WORLDSEED\", \"state\": \"open\", \"title\": \"CHAPTER-AS-CARRIER-001 — a played chapter can travel without transporting the world that produced it\", \"updated_at\": \"2026-09-22T03:47:50Z\", \"url\": \"https://github.com/the-static-collective/WORLDSEED/issues/9\"}"
+    },
+    {
+      "id": "fgs:sha256:94f37f674249525feacced93f26af4390d7b3227fe7858c4d5d4956dd322cbd2",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/free-graph/issues/11",
+        "revision": "2026-08-25T11:41:24Z",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:3251ddb3002dfd6122fc18496f2e9d186ee41af2115922711065ab182fc9c23e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/free-graph/issues/11",
+      "excerpt": "{\"number\": 11, \"repo\": \"free-graph\", \"state\": \"open\", \"title\": \"Frontier: what survives a crossing, and what must be constituted anew?\", \"updated_at\": \"2026-08-25T11:41:24Z\", \"url\": \"https://github.com/the-static-collective/free-graph/issues/11\"}"
+    },
+    {
+      "id": "fgs:sha256:9d2a156935c53479bec93b927dfa73a28b8fddd73b165d360d031cf0fdf9e62f",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/free-graph/issues/18",
+        "revision": "2026-09-19T12:45:32Z",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:8b8ad9b50b4832f0398c2e500606624cb4e15364080fb53929a655fc3bb14a82",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/free-graph/issues/18",
+      "excerpt": "{\"number\": 18, \"repo\": \"free-graph\", \"state\": \"open\", \"title\": \"BODY-FACTORING-CHOICE-001 — equivalent organ-to-organ function, distinct roads\", \"updated_at\": \"2026-09-19T12:45:32Z\", \"url\": \"https://github.com/the-static-collective/free-graph/issues/18\"}"
+    },
+    {
+      "id": "fgs:sha256:2a234288fdb6e03f8eb0b2d46ad672ab12b8bea0b16e54391eb07bb700cf3ff7",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/jubilee-workspace/issues/1",
+        "revision": "2026-12-29T22:23:08Z",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:9c50b1c20f75658b783ac394affc01a638154724f926a221b470aed94da89d86",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/jubilee-workspace/issues/1",
+      "excerpt": "{\"number\": 1, \"repo\": \"jubilee-workspace\", \"state\": \"open\", \"title\": \"JUBILEE FIELD LAUNCH 001 — Mirage + Final Fruits / two independent roots\", \"updated_at\": \"2026-12-29T22:23:08Z\", \"url\": \"https://github.com/the-static-collective/jubilee-workspace/issues/1\"}"
+    },
+    {
+      "id": "fgs:sha256:facb55f09e20226dfec78c401280ee260468e24ce532cba6641cdb916a000241",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+        "revision": "gitbook-relations-observed-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:8993ed488919a50b4cb9682c8d8ef932b5fa832de7b9e1c036860f21690dafd0",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+      "excerpt": "{\"declared_relation\": \"upstream contract\", \"from\": \"project0\", \"owner_source\": \"https://github.com/the-static-collective/band-runtime#readme\", \"to\": \"band-runtime\"}"
+    },
+    {
+      "id": "fgs:sha256:817266d09d7b40eaae12f72300af820be6f91d31418c02aead40d909f0eab4b1",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+        "revision": "gitbook-relations-observed-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1dbf7eaa04b64402e8233f448d7b347daf9a6b54e96588dd1ef44dce2dfcdfde",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+      "excerpt": "{\"declared_relation\": \"upstream contract\", \"from\": \"tranchnode\", \"owner_source\": \"https://github.com/the-static-collective/band-runtime#readme\", \"to\": \"band-runtime\"}"
+    },
+    {
+      "id": "fgs:sha256:a7549681301bdcccfdd453574ee6194c728655c97b19bbd2ebd4fff320eb8306",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+        "revision": "gitbook-relations-observed-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:40a940867d1f6f569f3427ef01a8691fa2c9d6037d47a497d9b4b17da4f94eff",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+      "excerpt": "{\"declared_relation\": \"stage projection\", \"from\": \"band-runtime\", \"owner_source\": \"https://github.com/the-static-collective/static-live#readme\", \"to\": \"static-live\"}"
+    },
+    {
+      "id": "fgs:sha256:6c8eb67a037ba84aca7500a2b49905a6ac33c56d0388992fade56713658fd0be",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+        "revision": "gitbook-relations-observed-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:c25ea3f0abe04c60065989679e0c0c8d5a2c39a73c4576f9b2b9aa5c5676eacf",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/What-is-the-static-collective-/blob/7915ba7d296762810470a578dd5989907d7fa684/atlas/generated/relations.md",
+      "excerpt": "{\"declared_relation\": \"sibling appliance\", \"from\": \"the-haunted-toaster\", \"owner_source\": \"https://github.com/the-static-collective/the-haunted-phonography#readme\", \"to\": \"the-haunted-phonography\"}"
+    },
+    {
+      "id": "fgs:sha256:49705450edd398360f6479e3653540212ceb1b3bd402a5e7e4f1cbe6738aa6b1",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "local-files",
+        "coordinate": "workspace:/data/observed.json",
+        "revision": "2027-01-01-reconnaissance",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1c24c5237c6765c1dbf74dc1753845bc92fce2299f9746a006cf5563cd781769",
+      "access": "private",
+      "export": "pointer-only",
+      "redaction": "Content stays in selected local workspace; only path metadata was observed."
+    },
+    {
+      "id": "fgs:sha256:39ee2e27c40689e90529c0f65b7ed8addd34df44a360a0bc4db7fc1bd2eb964a",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/nexu-io/opengame/tree/8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+        "revision": "8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:6869d7831210f79e4773332a6f7362d5f5c13df1e1f7890e5e9f700b32f8c72b",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/nexu-io/opengame/tree/8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+      "excerpt": "{\"license\": \"Apache-2.0\", \"license_blob\": \"d645695673349e3947e8e5ae42332d0ac3164cd7\", \"license_url\": \"https://github.com/nexu-io/opengame/blob/8b497f8fa76efedcfa763bd20bb793b12366e5a9/LICENSE\", \"name\": \"OpenGame\", \"repo\": \"nexu-io/opengame\", \"revision\": \"8b497f8fa76efedcfa763bd20bb793b12366e5a9\", \"role\": \"agent studio\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/nexu-io/opengame\"}"
+    },
+    {
+      "id": "fgs:sha256:aa5f00b97fa645cc4977d7b1f733991ff27b04a1ce92048ad1a61c21eda7032d",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/htvu/ohmygame-game-studio/tree/be73d70c64fb6e9e382bb23c89e7d6f083f59b5e",
+        "revision": "be73d70c64fb6e9e382bb23c89e7d6f083f59b5e",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1ad28d54ed99ba4b38aa5f4e9bd0c72562c265dce998c1d83ac9eaaab519db8a",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/htvu/ohmygame-game-studio/tree/be73d70c64fb6e9e382bb23c89e7d6f083f59b5e",
+      "excerpt": "{\"license\": \"Apache-2.0\", \"license_blob\": \"261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64\", \"license_url\": \"https://github.com/htvu/ohmygame-game-studio/blob/be73d70c64fb6e9e382bb23c89e7d6f083f59b5e/LICENSE\", \"name\": \"OhMyGame Studio\", \"repo\": \"htvu/ohmygame-game-studio\", \"revision\": \"be73d70c64fb6e9e382bb23c89e7d6f083f59b5e\", \"role\": \"agent studio\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/htvu/ohmygame-game-studio\"}"
+    },
+    {
+      "id": "fgs:sha256:c5cc019419534ad4855dd9cb1975ad6792d6e89c8f644a6633357a229ac599fc",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/AbdulHannan031/gamesmith-ai-game-generator/tree/d3bc5b3ed25ac3ee51a44fe332195a34362e357b",
+        "revision": "d3bc5b3ed25ac3ee51a44fe332195a34362e357b",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:fff73eaceb34a0f4cd44fdf10453514794b7fac8e231697f4e83e1dae566f262",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/AbdulHannan031/gamesmith-ai-game-generator/tree/d3bc5b3ed25ac3ee51a44fe332195a34362e357b",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"2062856a2da6fc70a161e4786f3a67e27f6f14a8\", \"license_url\": \"https://github.com/AbdulHannan031/gamesmith-ai-game-generator/blob/d3bc5b3ed25ac3ee51a44fe332195a34362e357b/LICENSE\", \"name\": \"GameSmith\", \"repo\": \"AbdulHannan031/gamesmith-ai-game-generator\", \"revision\": \"d3bc5b3ed25ac3ee51a44fe332195a34362e357b\", \"role\": \"browser studio\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/AbdulHannan031/gamesmith-ai-game-generator\"}"
+    },
+    {
+      "id": "fgs:sha256:06a73daffa86cbebc963c77109eb85c401ea826498070955f6595f63ba4b02ba",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/2coderok/prompt-n-click/tree/0da7775f4df0518a946966f5553ff30459d316bd",
+        "revision": "0da7775f4df0518a946966f5553ff30459d316bd",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1c2b239fc00beeb3b21bcab29be8f8f9b3dc6e25dbc20e19eea319f1a2c664cb",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/2coderok/prompt-n-click/tree/0da7775f4df0518a946966f5553ff30459d316bd",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"bea1f4a2ca8d5694ab389b81a0fca9b507b45380\", \"license_url\": \"https://github.com/2coderok/prompt-n-click/blob/0da7775f4df0518a946966f5553ff30459d316bd/LICENSE\", \"name\": \"Prompt-N-Click\", \"repo\": \"2coderok/prompt-n-click\", \"revision\": \"0da7775f4df0518a946966f5553ff30459d316bd\", \"role\": \"adventure pipeline\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/2coderok/prompt-n-click\"}"
+    },
+    {
+      "id": "fgs:sha256:63d730465ce62f245a1c6bff20c6234bf70077f24efe17c379762f8cb4045802",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/devinfebrian/GameForge/tree/b56fa0d82c863789a89d4489ec46eccee0748a67",
+        "revision": "b56fa0d82c863789a89d4489ec46eccee0748a67",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:941c56b3822c9eb5eb3ecdb79f48bc4a778f0e904e51607752f2d09bb6a16377",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/devinfebrian/GameForge/tree/b56fa0d82c863789a89d4489ec46eccee0748a67",
+      "excerpt": "{\"license\": null, \"license_blob\": null, \"license_url\": null, \"name\": \"GameForge AI\", \"repo\": \"devinfebrian/GameForge\", \"revision\": \"b56fa0d82c863789a89d4489ec46eccee0748a67\", \"role\": \"agent studio\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/devinfebrian/GameForge\"}"
+    },
+    {
+      "id": "fgs:sha256:07f3c53cd617555a40880b56d162275bcfe16ded18fda18085c19c158c301891",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/AippyAI/Aippy/tree/e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b",
+        "revision": "e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:30350f2dd5e71027e066559ddfd6adf75d235dd3ef9816975b5e82c95dca2fb5",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/AippyAI/Aippy/tree/e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"62c7a839fedd9dae49fdea61ae8cd41414811beb\", \"license_url\": \"https://github.com/AippyAI/Aippy/blob/e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b/LICENSE\", \"name\": \"Aippy\", \"repo\": \"AippyAI/Aippy\", \"revision\": \"e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b\", \"role\": \"reference only\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/AippyAI/Aippy\"}"
+    },
+    {
+      "id": "fgs:sha256:5935d7a12d37355891cd1c9d23843350f7be2d6ed04b46f0c66c5fd92283723a",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/phaserjs/phaser/tree/b53cd9cd86a1d30d99249bd3f7d4b7025af08d91",
+        "revision": "b53cd9cd86a1d30d99249bd3f7d4b7025af08d91",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:3117482c85f0c8327ec0312121acb33f73f816011cce63e1e1060a431119a1fb",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/phaserjs/phaser/tree/b53cd9cd86a1d30d99249bd3f7d4b7025af08d91",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"33aa21b2adf01a08ca6acb55ddaf8fd2dc4b3368\", \"license_url\": \"https://github.com/phaserjs/phaser/blob/b53cd9cd86a1d30d99249bd3f7d4b7025af08d91/LICENSE.md\", \"name\": \"Phaser\", \"repo\": \"phaserjs/phaser\", \"revision\": \"b53cd9cd86a1d30d99249bd3f7d4b7025af08d91\", \"role\": \"runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/phaserjs/phaser\"}"
+    },
+    {
+      "id": "fgs:sha256:c51fb4f57d9a68363d347f865cae3ccc8f8c49aa33e9e6e5095ec057e4a8342a",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/kaplayjs/kaplay/tree/130fde7c61759e02a54edc0db08519b10ef778c9",
+        "revision": "130fde7c61759e02a54edc0db08519b10ef778c9",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:531dfe75fe70eb50117538a9eb67395a9ec04ff6ee3b88c3c6f5ef9dd6360c1f",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/kaplayjs/kaplay/tree/130fde7c61759e02a54edc0db08519b10ef778c9",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"bebeade75f07963ca8c99172633e1014010133c9\", \"license_url\": \"https://github.com/kaplayjs/kaplay/blob/130fde7c61759e02a54edc0db08519b10ef778c9/LICENSE\", \"name\": \"KAPLAY\", \"repo\": \"kaplayjs/kaplay\", \"revision\": \"130fde7c61759e02a54edc0db08519b10ef778c9\", \"role\": \"runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/kaplayjs/kaplay\"}"
+    },
+    {
+      "id": "fgs:sha256:fc21c9d7815be708e229291e7d463827e32e3b81dbf39ab967854716a8f1fe09",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/abagames/crisp-game-lib/tree/4df7621bdacd97e6f66ce481902d2188d02b9930",
+        "revision": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1ebdc10fe7b1638e8123d75d15a2291f2d051d6e812f8a5c1045895627f36a84",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/abagames/crisp-game-lib/tree/4df7621bdacd97e6f66ce481902d2188d02b9930",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"b7c96c78d9df140fae32174c2044c128c8e7fff8\", \"license_url\": \"https://github.com/abagames/crisp-game-lib/blob/4df7621bdacd97e6f66ce481902d2188d02b9930/LICENSE.txt\", \"name\": \"Crisp Game Lib\", \"repo\": \"abagames/crisp-game-lib\", \"revision\": \"4df7621bdacd97e6f66ce481902d2188d02b9930\", \"role\": \"microgame runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/abagames/crisp-game-lib\"}"
+    },
+    {
+      "id": "fgs:sha256:c953dc66969ea8d4a2711fb82b9adab35fa4600e5dfb4351d91338098e8936a9",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/pmgl/microstudio/tree/01ffdf5f0942b734f577db711b6149308beadeff",
+        "revision": "01ffdf5f0942b734f577db711b6149308beadeff",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:d9bd5b3377b17e6866d66623d83176b0581dc13bf931f2ea7d4f7ae22ef48391",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/pmgl/microstudio/tree/01ffdf5f0942b734f577db711b6149308beadeff",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"bf5e3ff5a6fee58e70dd0f8680e554323bca6e23\", \"license_url\": \"https://github.com/pmgl/microstudio/blob/01ffdf5f0942b734f577db711b6149308beadeff/LICENSE.txt\", \"name\": \"microStudio\", \"repo\": \"pmgl/microstudio\", \"revision\": \"01ffdf5f0942b734f577db711b6149308beadeff\", \"role\": \"studio\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/pmgl/microstudio\"}"
+    },
+    {
+      "id": "fgs:sha256:be2dd8412d8d0e0e986847db6d66923da18991ad30e97c20f0ee4deb9364317b",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/4ian/GDevelop/tree/7cbb3b054d91275f994d23f8804fefacb68a1193",
+        "revision": "7cbb3b054d91275f994d23f8804fefacb68a1193",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:26a6e4923da24b3617dcd516c03b7a41f38c6ec25561943655a9a0ff3b889cae",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/4ian/GDevelop/tree/7cbb3b054d91275f994d23f8804fefacb68a1193",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"f57bac1faad6f8e52d2423a34b4fc7876ffff1d3\", \"license_url\": \"https://github.com/4ian/GDevelop/blob/7cbb3b054d91275f994d23f8804fefacb68a1193/LICENSE.md\", \"name\": \"GDevelop\", \"repo\": \"4ian/GDevelop\", \"revision\": \"7cbb3b054d91275f994d23f8804fefacb68a1193\", \"role\": \"runtime and editor\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/4ian/GDevelop\"}"
+    },
+    {
+      "id": "fgs:sha256:a525922a18cf2a0969e88b037208c621ed381f6f1537b0bd9f9a2601b2decfe9",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/bevyengine/bevy/tree/dcba42879860faf8513a4b53c1cc2b8b04567c04",
+        "revision": "dcba42879860faf8513a4b53c1cc2b8b04567c04",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:66af47c4b45f09cdbffaa8a392e111d5bad8bcc96aeaef7f9f4795006d1d9f9e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/bevyengine/bevy/tree/dcba42879860faf8513a4b53c1cc2b8b04567c04",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"9cf106272ac3b56b0c4c80218e8fc10a664ca5f4\", \"license_url\": \"https://github.com/bevyengine/bevy/blob/dcba42879860faf8513a4b53c1cc2b8b04567c04/LICENSE-MIT\", \"name\": \"Bevy\", \"repo\": \"bevyengine/bevy\", \"revision\": \"dcba42879860faf8513a4b53c1cc2b8b04567c04\", \"role\": \"native runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/bevyengine/bevy\"}"
+    },
+    {
+      "id": "fgs:sha256:3fc46923b71d5ba181234eaf38203218596f567848722e6832906c0ccc18c6b8",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/godotengine/godot/tree/b729a56c899680fdc5093270d727c5c8f31479a9",
+        "revision": "b729a56c899680fdc5093270d727c5c8f31479a9",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:451be752f284a0e317e4218dfef2d692e02161275c8897173317b5503ca5b176",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/godotengine/godot/tree/b729a56c899680fdc5093270d727c5c8f31479a9",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"0e3ba08d6b2e8cf435241829c96f10b74e4356fe\", \"license_url\": \"https://github.com/godotengine/godot/blob/b729a56c899680fdc5093270d727c5c8f31479a9/LICENSE.txt\", \"name\": \"Godot\", \"repo\": \"godotengine/godot\", \"revision\": \"b729a56c899680fdc5093270d727c5c8f31479a9\", \"role\": \"native runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/godotengine/godot\"}"
+    },
+    {
+      "id": "fgs:sha256:1dd8e71859ec85f67449d2702bf5a68979e210b1314ea23569f2b3387fd8ae3c",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/boardgameio/boardgame.io/tree/47adef2b46e375999931209ba7b41e9654c506e1",
+        "revision": "47adef2b46e375999931209ba7b41e9654c506e1",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:721c4dae3d2779f514b7c7ad09c54af565ff29cf8e9b657b79fde1b1cd4dca46",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/boardgameio/boardgame.io/tree/47adef2b46e375999931209ba7b41e9654c506e1",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"73286ca8024e1227fc045294fdc1022e449fcb25\", \"license_url\": \"https://github.com/boardgameio/boardgame.io/blob/47adef2b46e375999931209ba7b41e9654c506e1/LICENSE\", \"name\": \"boardgame.io\", \"repo\": \"boardgameio/boardgame.io\", \"revision\": \"47adef2b46e375999931209ba7b41e9654c506e1\", \"role\": \"turn based runtime\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/boardgameio/boardgame.io\"}"
+    },
+    {
+      "id": "fgs:sha256:52a164dab1eaa1d5b9017d62fa7a7f3f51eb3b22a6c2ae9b178de9f1d1274c93",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/rubenvereecken/py-vgdl/tree/e1d491c658c62f01bdfe391f0f7815320caae5b0",
+        "revision": "e1d491c658c62f01bdfe391f0f7815320caae5b0",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:cd9398a92549b8cbbec9d0aae5fff557c03640795bae7b7f8959f868f1443287",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/rubenvereecken/py-vgdl/tree/e1d491c658c62f01bdfe391f0f7815320caae5b0",
+      "excerpt": "{\"license\": null, \"license_blob\": \"ecf7d173325fee9a911d9c6cc45b347cd8df6f9c\", \"license_url\": \"https://github.com/rubenvereecken/py-vgdl/blob/e1d491c658c62f01bdfe391f0f7815320caae5b0/LICENSE.txt\", \"name\": \"py-vgdl\", \"repo\": \"rubenvereecken/py-vgdl\", \"revision\": \"e1d491c658c62f01bdfe391f0f7815320caae5b0\", \"role\": \"mechanic grammar\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/rubenvereecken/py-vgdl\"}"
+    },
+    {
+      "id": "fgs:sha256:436c8dbc067f0a00af700da8ad99aea21854b2add05f78daa0436bf3396a5221",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/increpare/PuzzleScript/tree/0af8ac23104bd670fd9c4903d5d1325d1e2baab3",
+        "revision": "0af8ac23104bd670fd9c4903d5d1325d1e2baab3",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:d5a36a9181a755b213f55787b2220744f4287c3345469550f80588bf1d38375c",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/increpare/PuzzleScript/tree/0af8ac23104bd670fd9c4903d5d1325d1e2baab3",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"465ebdc284a6e5736ef8adf6ce71f00f16def513\", \"license_url\": \"https://github.com/increpare/PuzzleScript/blob/0af8ac23104bd670fd9c4903d5d1325d1e2baab3/LICENSE\", \"name\": \"PuzzleScript\", \"repo\": \"increpare/PuzzleScript\", \"revision\": \"0af8ac23104bd670fd9c4903d5d1325d1e2baab3\", \"role\": \"mechanic grammar\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/increpare/PuzzleScript\"}"
+    },
+    {
+      "id": "fgs:sha256:ca9f4d5de2a018e0d4748aad3fd30570776f8c0ce13c2c22998e2ebcbeaae58b",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/icelabMIT/PuzzleScriptAI/tree/e58d37541ebb554d2526319c1726745c54cf6206",
+        "revision": "e58d37541ebb554d2526319c1726745c54cf6206",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:7261e9f3967abebad96facc5fc87871842f7e05d3d8a5e75ff7d7bd7dcb53639",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/icelabMIT/PuzzleScriptAI/tree/e58d37541ebb554d2526319c1726745c54cf6206",
+      "excerpt": "{\"license\": null, \"license_blob\": null, \"license_url\": null, \"name\": \"PuzzleScriptAI\", \"repo\": \"icelabMIT/PuzzleScriptAI\", \"revision\": \"e58d37541ebb554d2526319c1726745c54cf6206\", \"role\": \"mechanic research\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/icelabMIT/PuzzleScriptAI\"}"
+    },
+    {
+      "id": "fgs:sha256:8248868dbddc0891d616d26455dfe0d48927ccd8e9472c1300d82e08a2e73222",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/Niels-NTG/Mechanic-Miner-2023/tree/2d094d035ef0e6b6767bc3a0cad695434fb00c05",
+        "revision": "2d094d035ef0e6b6767bc3a0cad695434fb00c05",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:88de531a5383c49a45eb9a0cde6dc5a0ab8717f268ba9446d6560938733f613d",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/Niels-NTG/Mechanic-Miner-2023/tree/2d094d035ef0e6b6767bc3a0cad695434fb00c05",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"80ee93c4da202573e5d493e9dc792cd663c1bde8\", \"license_url\": \"https://github.com/Niels-NTG/Mechanic-Miner-2023/blob/2d094d035ef0e6b6767bc3a0cad695434fb00c05/LICENSE\", \"name\": \"Mechanic Miner\", \"repo\": \"Niels-NTG/Mechanic-Miner-2023\", \"revision\": \"2d094d035ef0e6b6767bc3a0cad695434fb00c05\", \"role\": \"mechanic research\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/Niels-NTG/Mechanic-Miner-2023\"}"
+    },
+    {
+      "id": "fgs:sha256:b75758003c51b7f032e4d7a7d41785724be87597fafbd9719699eae623c3ad8d",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/Ludeme/Ludii/tree/8ba67089dd65129c9256031f00c5a32b4618da76",
+        "revision": "8ba67089dd65129c9256031f00c5a32b4618da76",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1433b90db341bf23983d493b8e4cd62bf182da196c206861623ea7e2ad9342f3",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/Ludeme/Ludii/tree/8ba67089dd65129c9256031f00c5a32b4618da76",
+      "excerpt": "{\"license\": null, \"license_blob\": \"31728e7cffbcab6e54bdfce1bc6c901a87aadf50\", \"license_url\": \"https://github.com/Ludeme/Ludii/blob/8ba67089dd65129c9256031f00c5a32b4618da76/LICENSE\", \"name\": \"Ludii\", \"repo\": \"Ludeme/Ludii\", \"revision\": \"8ba67089dd65129c9256031f00c5a32b4618da76\", \"role\": \"mechanic grammar\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/Ludeme/Ludii\"}"
+    },
+    {
+      "id": "fgs:sha256:f1c4287a5c412374791abce53db73e1c476d194c57b023abb069cf6fbd05fb3a",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/abagames/claude-one-button-game-creation/tree/d81f02a0928b35d9c979e9918aa9dc3c2770821b",
+        "revision": "d81f02a0928b35d9c979e9918aa9dc3c2770821b",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:70a877a922d083ec9a163a6dd17fcc157f0b23a7b2ce3d52a63783e49fd5dbd3",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/abagames/claude-one-button-game-creation/tree/d81f02a0928b35d9c979e9918aa9dc3c2770821b",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"2ab77d3e149f02f50385d16e2ef7ea459215ca43\", \"license_url\": \"https://github.com/abagames/claude-one-button-game-creation/blob/d81f02a0928b35d9c979e9918aa9dc3c2770821b/LICENSE.txt\", \"name\": \"Claude One-Button Game Creation\", \"repo\": \"abagames/claude-one-button-game-creation\", \"revision\": \"d81f02a0928b35d9c979e9918aa9dc3c2770821b\", \"role\": \"batch experiment\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/abagames/claude-one-button-game-creation\"}"
+    },
+    {
+      "id": "fgs:sha256:2aa4fcf8d8f69a52c8d0ee249d9e9b0c167e2c0a3cf2158494e3f457fdefecbc",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/abagames/agentic-gamedev-skills/tree/2c1ea34e58470b7da72bf515230f54b9b9824958",
+        "revision": "2c1ea34e58470b7da72bf515230f54b9b9824958",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:1620da09abc77360df4f176174c4c8d568668ed31e2240cd0225ec512d8d1cfc",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/abagames/agentic-gamedev-skills/tree/2c1ea34e58470b7da72bf515230f54b9b9824958",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"0cb34e3f6a4fbc564d578beb485d104c2f3aa8ef\", \"license_url\": \"https://github.com/abagames/agentic-gamedev-skills/blob/2c1ea34e58470b7da72bf515230f54b9b9824958/LICENSE\", \"name\": \"Agentic GameDev Skills\", \"repo\": \"abagames/agentic-gamedev-skills\", \"revision\": \"2c1ea34e58470b7da72bf515230f54b9b9824958\", \"role\": \"workflow\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/abagames/agentic-gamedev-skills\"}"
+    },
+    {
+      "id": "fgs:sha256:7ec9a54edb45573e7c29dc3f96f08bfaadc71b1767cc19106b362f067ea64fff",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/Mairon31/ppae-engine/tree/ed98da220d9ac30e35b23da555d60f5a0ec84a51",
+        "revision": "ed98da220d9ac30e35b23da555d60f5a0ec84a51",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:a9bf83472dcfaded685d15e9988f88f9ed02eeb57ff9ea3af1f926dc0dd2450a",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/Mairon31/ppae-engine/tree/ed98da220d9ac30e35b23da555d60f5a0ec84a51",
+      "excerpt": "{\"license\": \"Apache-2.0\", \"license_blob\": \"261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64\", \"license_url\": \"https://github.com/Mairon31/ppae-engine/blob/ed98da220d9ac30e35b23da555d60f5a0ec84a51/LICENSE\", \"name\": \"PPAE\", \"repo\": \"Mairon31/ppae-engine\", \"revision\": \"ed98da220d9ac30e35b23da555d60f5a0ec84a51\", \"role\": \"procedural asset\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/Mairon31/ppae-engine\"}"
+    },
+    {
+      "id": "fgs:sha256:26f6fb2f449250b197dcceeb65bab6fdcd7d8665840ea3ec4af0b356871fd84c",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/mxgmn/WaveFunctionCollapse/tree/de7d22e705e816b62b4d613199d0463820fcaef3",
+        "revision": "de7d22e705e816b62b4d613199d0463820fcaef3",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:fd823d522e57d6cefcea4b80aa045a556c216b73ed0a7e24145a4e4f917c426b",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/mxgmn/WaveFunctionCollapse/tree/de7d22e705e816b62b4d613199d0463820fcaef3",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"736e9e615e7c6356597d10992a567c315e488ca8\", \"license_url\": \"https://github.com/mxgmn/WaveFunctionCollapse/blob/de7d22e705e816b62b4d613199d0463820fcaef3/LICENSE\", \"name\": \"Wave Function Collapse\", \"repo\": \"mxgmn/WaveFunctionCollapse\", \"revision\": \"de7d22e705e816b62b4d613199d0463820fcaef3\", \"role\": \"procedural world\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/mxgmn/WaveFunctionCollapse\"}"
+    },
+    {
+      "id": "fgs:sha256:3203a153f2c7a8b7a7fb397d962705c45565862b377118d76527421e6991ec04",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/sunsided/wave-function-collapse/tree/6e6c663f4571d64bc8bf459b10a9c1e148811744",
+        "revision": "6e6c663f4571d64bc8bf459b10a9c1e148811744",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:c9383a278a0429f0664a1fad5440d72ee9739ea283a795e167c63f3eb5d4ab66",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/sunsided/wave-function-collapse/tree/6e6c663f4571d64bc8bf459b10a9c1e148811744",
+      "excerpt": "{\"license\": null, \"license_blob\": \"6d8cea430e21d06532225018850da91a3f44abf5\", \"license_url\": \"https://github.com/sunsided/wave-function-collapse/blob/6e6c663f4571d64bc8bf459b10a9c1e148811744/LICENSE\", \"name\": \"Rust WFC\", \"repo\": \"sunsided/wave-function-collapse\", \"revision\": \"6e6c663f4571d64bc8bf459b10a9c1e148811744\", \"role\": \"procedural world\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/sunsided/wave-function-collapse\"}"
+    },
+    {
+      "id": "fgs:sha256:4f2be291704db0745a9e3c03fb572baee3a13d3c7b23593347cbb485603fa50e",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/mayz/brileta/tree/bf92f40dba87039f4441c48b31024a50c1350752",
+        "revision": "bf92f40dba87039f4441c48b31024a50c1350752",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:39acca37a65a0f62aa995114bd850a00395799b51a165a803b35e5d1bd069ce4",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/mayz/brileta/tree/bf92f40dba87039f4441c48b31024a50c1350752",
+      "excerpt": "{\"license\": \"AGPL (check version)\", \"license_blob\": \"9eff1c802cb4982a62e8f6a78cf749852a123427\", \"license_url\": \"https://github.com/mayz/brileta/blob/bf92f40dba87039f4441c48b31024a50c1350752/LICENSE\", \"name\": \"Brileta\", \"repo\": \"mayz/brileta\", \"revision\": \"bf92f40dba87039f4441c48b31024a50c1350752\", \"role\": \"procedural world\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/mayz/brileta\"}"
+    },
+    {
+      "id": "fgs:sha256:19d1aa63aa8ac75681f44edc9d37667622553c5ba1411a97f4f5496570ed7ab0",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/chr15m/jsfxr/tree/b7b6aa27d62f8f356db267276bf54b451555c49d",
+        "revision": "b7b6aa27d62f8f356db267276bf54b451555c49d",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:40571327df8cd56492c217561a2913ee185bfcdc43883c6caab309e42175e2ed",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/chr15m/jsfxr/tree/b7b6aa27d62f8f356db267276bf54b451555c49d",
+      "excerpt": "{\"license\": null, \"license_blob\": null, \"license_url\": null, \"name\": \"jsfxr\", \"repo\": \"chr15m/jsfxr\", \"revision\": \"b7b6aa27d62f8f356db267276bf54b451555c49d\", \"role\": \"procedural sound\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/chr15m/jsfxr\"}"
+    },
+    {
+      "id": "fgs:sha256:a7807acec9d3040880ac435eeb8af412842ae4a3224a6025ba5cf670b024ad1d",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/dimforge/rapier/tree/475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "revision": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:15b222a76123e9a962f8be8073e7f2c4e4a4fb1eede723625fda2ce11345f1e6",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/dimforge/rapier/tree/475caa3ff4646fd9a796b67d14116256f4962bc7",
+      "excerpt": "{\"license\": \"Apache-2.0\", \"license_blob\": \"97f4383a35a48ddd50566a879e836491d2fe9b75\", \"license_url\": \"https://github.com/dimforge/rapier/blob/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE\", \"name\": \"Rapier\", \"repo\": \"dimforge/rapier\", \"revision\": \"475caa3ff4646fd9a796b67d14116256f4962bc7\", \"role\": \"physics\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/dimforge/rapier\"}"
+    },
+    {
+      "id": "fgs:sha256:c439373ce8944c37af55122c29389caec0a3988db966996540d11869a54fd279",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/Rawframe-Project/maul2d/tree/70893e1beba46552a462def8d3a72ec9ae73ccc5",
+        "revision": "70893e1beba46552a462def8d3a72ec9ae73ccc5",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:597fe8882e10435cdd3fa254509759aa9148af3a48045478feba1438f9bef43e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/Rawframe-Project/maul2d/tree/70893e1beba46552a462def8d3a72ec9ae73ccc5",
+      "excerpt": "{\"license\": \"MIT\", \"license_blob\": \"aa127517c8d60b06c9daef6f1bf1f273fdd8f0f2\", \"license_url\": \"https://github.com/Rawframe-Project/maul2d/blob/70893e1beba46552a462def8d3a72ec9ae73ccc5/LICENSE\", \"name\": \"Maul2D\", \"repo\": \"Rawframe-Project/maul2d\", \"revision\": \"70893e1beba46552a462def8d3a72ec9ae73ccc5\", \"role\": \"physics\", \"status\": \"PINNED_NOT_INSTALLED\", \"url\": \"https://github.com/Rawframe-Project/maul2d\"}"
+    },
+    {
+      "id": "fgs:sha256:1eb2ab8bf4a394b553e9ebd590cda2e2bbfb9237e532b72ee86a9dd0e7ed48f6",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://kenney.nl/assets",
+        "revision": "reference-only-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:21c90f27f1a3b6f2a1f7c9c7613c280237f2046aedbab09b09e5967f532cfc94",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://kenney.nl/assets",
+      "excerpt": "{\"license\": null, \"license_blob\": null, \"license_url\": null, \"name\": \"Kenney\", \"repo\": null, \"revision\": null, \"role\": \"asset catalogue\", \"status\": \"REFERENCE_VERIFY_INDIVIDUAL_ASSET\", \"url\": \"https://kenney.nl/assets\"}"
+    },
+    {
+      "id": "fgs:sha256:0ed94b7657687407ecaaa371aa5ab9613369598e7d4a27e7c0506216e40eb0b5",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://loopit.me/download",
+        "revision": "reference-only-2027-01-01",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:d6b6deff7cb0ee1e19d9c5011991c8acd49080ce21e6225f9eaeacbd9d88945e",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://loopit.me/download",
+      "excerpt": "{\"license\": null, \"license_blob\": null, \"license_url\": null, \"name\": \"Loopit\", \"repo\": null, \"revision\": null, \"role\": \"interaction reference only\", \"status\": \"REFERENCE_ONLY\", \"url\": \"https://loopit.me/download\"}"
+    },
+    {
+      "id": "fgs:sha256:3b577c4df62257b77c21890c14da99ad7b73694e1c06f1b2e4d94bf596d56615",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://phaser.io/kernel",
+        "revision": "3.0.0-2 (c164d62f)",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:08ee86216b277d2fdb4fd5b12dd31dac9a42dcc75a19e711161678efdcf1584d",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://phaser.io/kernel",
+      "excerpt": "{\"license\": \"PolyForm Shield 1.0.0 + game permission; not MIT\", \"license_blob\": null, \"license_url\": \"https://phaser.io/kernel\", \"name\": \"Phaser AE\", \"repo\": null, \"revision\": \"3.0.0-2 (c164d62f)\", \"role\": \"source-available runtime; separate from MIT Phaser\", \"status\": \"REFERENCE_ONLY_REVIEW_LICENSE\", \"url\": \"https://phaser.io/kernel\"}"
+    },
+    {
+      "id": "fgs:sha256:e0987e4b38f31f7c9837dd5683f771f7df223423c8dbe6596ef6cc76d9f7a1c3",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "https://github.com/the-static-collective/free-graph/tree/5164ecd36e2456e360daa28c659d5d75d241aa39",
+        "revision": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:fdabe819dc6c4b50500855927eb17d0432081c48541f2bd4b7a3f5ef617ec619",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "https://github.com/the-static-collective/free-graph/tree/5164ecd36e2456e360daa28c659d5d75d241aa39",
+      "excerpt": "{\"scope\": \"bounded local test only\", \"tests\": 6, \"validator\": \"native executed\"}"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "kind": "world",
+      "label": "The Collective Kingdom",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "aliases": [
+        "collective:game-lens"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    },
+    {
+      "id": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979",
+      "kind": "world",
+      "label": "full-measure-world-layer",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:b35009f65f15f0134abcba3075044e45db5e1930d42e5a74155473b99fea3be5"
+      ],
+      "aliases": [
+        "github:full-measure-world-layer"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "93cabb25759093aef4461d2b97ce232da284399c"
+      }
+    },
+    {
+      "id": "fgn:sha256:1e02de0441eb7582401716e8e4b50faf986be34481e28da0dbcb50f96414e1cd",
+      "kind": "receipt",
+      "label": "feat: Full Measure read-only Commons return lens",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:b35009f65f15f0134abcba3075044e45db5e1930d42e5a74155473b99fea3be5"
+      ],
+      "aliases": [
+        "github:commit:full-measure-world-layer:93cabb25759093aef4461d2b97ce232da284399c"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-10-28T19:09:41Z",
+        "head": "93cabb25759093aef4461d2b97ce232da284399c"
+      }
+    },
+    {
+      "id": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "kind": "world",
+      "label": "free-graph",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7106564afa1966250bbe872d5c02e8eeee577be803aaa1233c1aba5794f50b46"
+      ],
+      "aliases": [
+        "github:free-graph"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "5164ecd36e2456e360daa28c659d5d75d241aa39"
+      }
+    },
+    {
+      "id": "fgn:sha256:51af3617c6c51af160fb257896c8859c34cdcf69e198f2b18024af1c350313e6",
+      "kind": "receipt",
+      "label": "research: expose CODEGEN-COMMONS-001 without runtime admission",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7106564afa1966250bbe872d5c02e8eeee577be803aaa1233c1aba5794f50b46"
+      ],
+      "aliases": [
+        "github:commit:free-graph:5164ecd36e2456e360daa28c659d5d75d241aa39"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-20T19:02:13Z",
+        "head": "5164ecd36e2456e360daa28c659d5d75d241aa39"
+      }
+    },
+    {
+      "id": "fgn:sha256:91e62626e92732693a7c5d7aecb1d27827e76432ad5b080e55a7037d0698efaf",
+      "kind": "world",
+      "label": "WORLDSEED",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ffbc4dae3c5adabd3e9d425d83843161ab57e77705d8e2774c64f6b271a2620c"
+      ],
+      "aliases": [
+        "github:WORLDSEED"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0"
+      }
+    },
+    {
+      "id": "fgn:sha256:64ecf727ec1aad245e976fae33b233a3e4ff4fadddbe839ffe8fea821c4d9828",
+      "kind": "receipt",
+      "label": "WORLDSEED v0.1 — First Seed (#1)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ffbc4dae3c5adabd3e9d425d83843161ab57e77705d8e2774c64f6b271a2620c"
+      ],
+      "aliases": [
+        "github:commit:WORLDSEED:bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-08-24T14:29:45Z",
+        "head": "bffcedd9e5c5c42e0cf122c27c4e33c097cfb0e0"
+      }
+    },
+    {
+      "id": "fgn:sha256:0b2f0f90b4896f249aa56c2f421e3e6680e17d3012679d96a18505672ebd022d",
+      "kind": "world",
+      "label": "playdeck",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e867316047b2b9509060980a3d28dd09aad492e3d242fcdbdc2c80ca45331332"
+      ],
+      "aliases": [
+        "github:playdeck"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "26368ca588d7c26077767cbd8307832017e20342"
+      }
+    },
+    {
+      "id": "fgn:sha256:825aac3c3c63be3c47c33589acdae647302d687817c5006ef09b0f203b7849e9",
+      "kind": "receipt",
+      "label": "Expose verified source entry points through TEACHME v1",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e867316047b2b9509060980a3d28dd09aad492e3d242fcdbdc2c80ca45331332"
+      ],
+      "aliases": [
+        "github:commit:playdeck:26368ca588d7c26077767cbd8307832017e20342"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-19T11:33:06Z",
+        "head": "26368ca588d7c26077767cbd8307832017e20342"
+      }
+    },
+    {
+      "id": "fgn:sha256:821b0101455a169c5466217e9ccf12fce1730c99a60c6b2cf2cd49a834fd6d46",
+      "kind": "world",
+      "label": "static-workbench",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:841e1d03a2046c1caece4899eebdde1ec9d1de407babd76cd8c4b97effd8e2f9"
+      ],
+      "aliases": [
+        "github:static-workbench"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "53db559bbc510ad1003a0f8330d1673dcd04d7a0"
+      }
+    },
+    {
+      "id": "fgn:sha256:152f006b289281d0a54a7556d990cac7b55fe049a3dcac6360fb28653c523396",
+      "kind": "receipt",
+      "label": "feat(webz): receiver-verified actual-byte custody (WEBZ-003)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:841e1d03a2046c1caece4899eebdde1ec9d1de407babd76cd8c4b97effd8e2f9"
+      ],
+      "aliases": [
+        "github:commit:static-workbench:53db559bbc510ad1003a0f8330d1673dcd04d7a0"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-10-07T05:09:25Z",
+        "head": "53db559bbc510ad1003a0f8330d1673dcd04d7a0"
+      }
+    },
+    {
+      "id": "fgn:sha256:36cfdc3fa293b2ee43ef670cfc01df20190fe731577e3b2e7cbb00e5dc367a84",
+      "kind": "world",
+      "label": "static-os",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e7658143c295a105a194c62e982a1434b0315960e5794d8fd0471da54ce75e8d"
+      ],
+      "aliases": [
+        "github:static-os"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "e223458ebb9388ad5a956096ce78d2442bcf7173"
+      }
+    },
+    {
+      "id": "fgn:sha256:a3128942a749653c22907f929d6980d04e73925a2eaa203a21307ec5a297c670",
+      "kind": "receipt",
+      "label": "Living Ark 3.6: add receipt-bearing JavaScript to Rust Crossforge [skip ci]",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e7658143c295a105a194c62e982a1434b0315960e5794d8fd0471da54ce75e8d"
+      ],
+      "aliases": [
+        "github:commit:static-os:e223458ebb9388ad5a956096ce78d2442bcf7173"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-20T18:52:26Z",
+        "head": "e223458ebb9388ad5a956096ce78d2442bcf7173"
+      }
+    },
+    {
+      "id": "fgn:sha256:f8d5fc0ec729a5593509b201943a8b9bc2704d7fbbbbc9f3792c82d8ca6eccd6",
+      "kind": "world",
+      "label": "HUMKIN",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dbcdfd4c7616426fb15c64336312c639b9a299c0ec807b892dca4f34093fe71e"
+      ],
+      "aliases": [
+        "github:HUMKIN"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4"
+      }
+    },
+    {
+      "id": "fgn:sha256:163d073818df453dc65fc539e45e3ac95a95747a6cd4a4fbf7f44fb018233dd8",
+      "kind": "receipt",
+      "label": "Fix direct iTwonCarp song collection doorway",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dbcdfd4c7616426fb15c64336312c639b9a299c0ec807b892dca4f34093fe71e"
+      ],
+      "aliases": [
+        "github:commit:HUMKIN:e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-30T20:54:23Z",
+        "head": "e4dfb8fdfc9687fc2e824efcd9d0cd05e92966c4"
+      }
+    },
+    {
+      "id": "fgn:sha256:7c5396626a599bc80aecc1e15b2de9542652f861f1e438444288b34a0de7d7b6",
+      "kind": "world",
+      "label": "Jubilee-treasury",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2390d3d7007c24e89533dfaf401005f8baabdb1a61c826179e3b8ffe9b6a98d6"
+      ],
+      "aliases": [
+        "github:Jubilee-treasury"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "66837f2f50f8084ed23f6bb1b0676f696e15e9a2"
+      }
+    },
+    {
+      "id": "fgn:sha256:b16ff9bb7639c801661b31b91b6e69d2dabe2d3d2977548ee92f244e8b5b219a",
+      "kind": "receipt",
+      "label": "Integrate Living Field Atlas and Gold Veins lineage",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2390d3d7007c24e89533dfaf401005f8baabdb1a61c826179e3b8ffe9b6a98d6"
+      ],
+      "aliases": [
+        "github:commit:Jubilee-treasury:66837f2f50f8084ed23f6bb1b0676f696e15e9a2"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-11-29T21:04:14Z",
+        "head": "66837f2f50f8084ed23f6bb1b0676f696e15e9a2"
+      }
+    },
+    {
+      "id": "fgn:sha256:4d38c44bf4ea7e0c237d2f96448037727f73e01cb0bce120f6c4d90291a530df",
+      "kind": "world",
+      "label": "fellowSHIP",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7af8bce775507425e3b39fb63900b2aecf5774a2bc69d2efe593964f60533ffe"
+      ],
+      "aliases": [
+        "github:fellowSHIP"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "c98a35632bb4b5f751afd4a10a07d2ed15965656"
+      }
+    },
+    {
+      "id": "fgn:sha256:51842ee249ccdb042216c675835797872df4ea4d392ff754e8f951e9953f9386",
+      "kind": "receipt",
+      "label": "docs: establish fellowSHIP vision and future radio federation concept",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7af8bce775507425e3b39fb63900b2aecf5774a2bc69d2efe593964f60533ffe"
+      ],
+      "aliases": [
+        "github:commit:fellowSHIP:c98a35632bb4b5f751afd4a10a07d2ed15965656"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-11-21T14:50:30Z",
+        "head": "c98a35632bb4b5f751afd4a10a07d2ed15965656"
+      }
+    },
+    {
+      "id": "fgn:sha256:4afddb9787f0701f81269c35d331107fdfc42a5b1c21aa2136a02cee3fb3ac4c",
+      "kind": "world",
+      "label": "GHoT",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:84c144d08d26d007de443142344b6470e2fc1468e70cf7bf6d62ceeb50631a47"
+      ],
+      "aliases": [
+        "github:GHoT"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "cf2c1302a196a4b33d654971b9c45a7e80de9ed8"
+      }
+    },
+    {
+      "id": "fgn:sha256:5aaf3ed2b52fcb92e7bb5f17bb0b1ab7cec0f8a04e1171e8c5067fbbafa2052b",
+      "kind": "receipt",
+      "label": "chore: retire operational workflow from GitHub Actions [skip ci]",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:84c144d08d26d007de443142344b6470e2fc1468e70cf7bf6d62ceeb50631a47"
+      ],
+      "aliases": [
+        "github:commit:GHoT:cf2c1302a196a4b33d654971b9c45a7e80de9ed8"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-18T11:10:46Z",
+        "head": "cf2c1302a196a4b33d654971b9c45a7e80de9ed8"
+      }
+    },
+    {
+      "id": "fgn:sha256:5dd4a9c6a2a9eda2db47d8a7ebe8aaa35ebc4d778785a076c25eff32440f231b",
+      "kind": "world",
+      "label": "reLATTE",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:f23098d93683f5df98fc7639f365c2158c288b5e5c925eeb9a53da390a6fb642"
+      ],
+      "aliases": [
+        "github:reLATTE"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49"
+      }
+    },
+    {
+      "id": "fgn:sha256:a5370f9fd7c83819a7a1eb7418688bf60886152bc76925e09f01ef89d68088f8",
+      "kind": "receipt",
+      "label": "ANY INVITATION 001: inert source-owned anything invitation cartridge",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:f23098d93683f5df98fc7639f365c2158c288b5e5c925eeb9a53da390a6fb642"
+      ],
+      "aliases": [
+        "github:commit:reLATTE:d2f18b0a26d177c76ebfe45edcf93aa60c10fd49"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-11-04T16:26:48Z",
+        "head": "d2f18b0a26d177c76ebfe45edcf93aa60c10fd49"
+      }
+    },
+    {
+      "id": "fgn:sha256:63acc10035c47204aa03f15c1df96a69141cbbdc61c98fd02ba094ae7eff9b9d",
+      "kind": "world",
+      "label": "MOTIF",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:998dc3b99d00e2543d6338d5a2fe21114afb71b99100e11771f5665325be1773"
+      ],
+      "aliases": [
+        "github:MOTIF"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "020f96b9501cd015fe940af4ff9b0c4ff0c9873b"
+      }
+    },
+    {
+      "id": "fgn:sha256:e15fec7478ca3f582a11cf7a03c05b699b630f0a1ede618c11f828c8cc9e2d22",
+      "kind": "receipt",
+      "label": "Expose existing source-pinned branch discovery capabilities",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:998dc3b99d00e2543d6338d5a2fe21114afb71b99100e11771f5665325be1773"
+      ],
+      "aliases": [
+        "github:commit:MOTIF:020f96b9501cd015fe940af4ff9b0c4ff0c9873b"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-19T11:40:04Z",
+        "head": "020f96b9501cd015fe940af4ff9b0c4ff0c9873b"
+      }
+    },
+    {
+      "id": "fgn:sha256:7516bfa14846dbbb0e42af9b9568499ecc3a61c5b5c3480c82e3117bbd09097d",
+      "kind": "world",
+      "label": "What-is-the-static-collective-",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7c33ded6bde35d4dec11cf21f5b5d035b43d413b25614ac0e899602eecd4d500"
+      ],
+      "aliases": [
+        "github:What-is-the-static-collective-"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "7915ba7d296762810470a578dd5989907d7fa684"
+      }
+    },
+    {
+      "id": "fgn:sha256:4d14fb7904b5e642bc82d66086ac910006372dad39aa8f1da9ada8bd0eb48df5",
+      "kind": "receipt",
+      "label": "GITBOOK-243: The Reconstructible Lineage",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7c33ded6bde35d4dec11cf21f5b5d035b43d413b25614ac0e899602eecd4d500"
+      ],
+      "aliases": [
+        "github:commit:What-is-the-static-collective-:7915ba7d296762810470a578dd5989907d7fa684"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-12-22T17:38:15Z",
+        "head": "7915ba7d296762810470a578dd5989907d7fa684"
+      }
+    },
+    {
+      "id": "fgn:sha256:1b69f38a6a18e443a41db31e2f717132126e0c58e0d22dbca643efa4d65b4b47",
+      "kind": "world",
+      "label": "the-haunted-toaster",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:bc5d22f933ec1fe9176bef801431481e8e1cde2c123a0a61b1a37423a9999844"
+      ],
+      "aliases": [
+        "github:the-haunted-toaster"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "3652c2a96b6b287cda316d1c92daadf7c7417eaf"
+      }
+    },
+    {
+      "id": "fgn:sha256:c2e596c20ea6e7e70dccefecc10e7a81613b05ce22197da3aab83887a696117f",
+      "kind": "receipt",
+      "label": "GHOT-WITNESS-SIGIL-001: bounded creative adapter",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:bc5d22f933ec1fe9176bef801431481e8e1cde2c123a0a61b1a37423a9999844"
+      ],
+      "aliases": [
+        "github:commit:the-haunted-toaster:3652c2a96b6b287cda316d1c92daadf7c7417eaf"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-10-03T03:39:48Z",
+        "head": "3652c2a96b6b287cda316d1c92daadf7c7417eaf"
+      }
+    },
+    {
+      "id": "fgn:sha256:299401135d5fe7c12cc64abccfa2744a547b0760a9364e96f57cf7f2ec725e66",
+      "kind": "world",
+      "label": "the-haunted-phonography",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fc68e056725bd4078f6a5af270dd7f342c45e6d86f0743f5553dc6b4ad0545f1"
+      ],
+      "aliases": [
+        "github:the-haunted-phonography"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "f5709e096756055e1a28c95ac5f9e79873319631"
+      }
+    },
+    {
+      "id": "fgn:sha256:92d8c0cd195616e1183ddb67009bfc8519bd348705470891e3d9e1ff7b9dd875",
+      "kind": "receipt",
+      "label": "STEM ORCHARD 001 — source-owned cross-song stem grafting + private Modal/R2 (#28)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fc68e056725bd4078f6a5af270dd7f342c45e6d86f0743f5553dc6b4ad0545f1"
+      ],
+      "aliases": [
+        "github:commit:the-haunted-phonography:f5709e096756055e1a28c95ac5f9e79873319631"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-11-17T12:40:53Z",
+        "head": "f5709e096756055e1a28c95ac5f9e79873319631"
+      }
+    },
+    {
+      "id": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "kind": "world",
+      "label": "band-runtime",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:45eace66e0fd2b747f2f84ea1e3d62e97f4c0a6ea195bcea31c6c5844adc9ba0"
+      ],
+      "aliases": [
+        "github:band-runtime"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "f2c889df90905eda533fe6d978cd1a52c788a33e"
+      }
+    },
+    {
+      "id": "fgn:sha256:cddfc8ea6c45794975af78035ee00ece0d48d14bd06482c566340a57afaefb9a",
+      "kind": "receipt",
+      "label": "Merge pull request #25 from the-static-collective/feat/return-of-help-slip-001",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:45eace66e0fd2b747f2f84ea1e3d62e97f4c0a6ea195bcea31c6c5844adc9ba0"
+      ],
+      "aliases": [
+        "github:commit:band-runtime:f2c889df90905eda533fe6d978cd1a52c788a33e"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-09-18T16:22:48Z",
+        "head": "f2c889df90905eda533fe6d978cd1a52c788a33e"
+      }
+    },
+    {
+      "id": "fgn:sha256:b1bf3707e87e3b8a6f755932ce3feccd7ab8bbc2e4f84befebd9e94cbd0ac9b0",
+      "kind": "world",
+      "label": "static-live",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:01ad06d7902188cdab26781ed26407819657ea0943ab02616934fbe597efe5a9"
+      ],
+      "aliases": [
+        "github:static-live"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "38e67b2930cea09c3e01a05447a6e92a67c2468f"
+      }
+    },
+    {
+      "id": "fgn:sha256:e7dc1ea0afc86aa4fc70774f8bcc6584ca53d9dcf2768bae96c6690a3a273111",
+      "kind": "receipt",
+      "label": "KINSHIP-005: compose a Fall Share campaign track and media review (#30)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:01ad06d7902188cdab26781ed26407819657ea0943ab02616934fbe597efe5a9"
+      ],
+      "aliases": [
+        "github:commit:static-live:38e67b2930cea09c3e01a05447a6e92a67c2468f"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-10-01T20:48:25Z",
+        "head": "38e67b2930cea09c3e01a05447a6e92a67c2468f"
+      }
+    },
+    {
+      "id": "fgn:sha256:6244e2f39babd0b5eda29757b14936c8db8072f8171fdbb5eb0162ef5ea29e47",
+      "kind": "world",
+      "label": "project0",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3fed4dd8fc55cd622ad442a7a32e3b65069377df6cf03f755380f32ec7fcbbfc"
+      ],
+      "aliases": [
+        "github:project0"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "08f892eb379ef538cce5b3ca081ecf683b448a4b"
+      }
+    },
+    {
+      "id": "fgn:sha256:9020daf51d6efb3a0777c7cd4132c3daa755ecd7c8c32ec52a5756e095ccc241",
+      "kind": "receipt",
+      "label": "Merge pull request #63 from the-static-collective/agent/skyslicey72",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3fed4dd8fc55cd622ad442a7a32e3b65069377df6cf03f755380f32ec7fcbbfc"
+      ],
+      "aliases": [
+        "github:commit:project0:08f892eb379ef538cce5b3ca081ecf683b448a4b"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-08-30T20:30:25Z",
+        "head": "08f892eb379ef538cce5b3ca081ecf683b448a4b"
+      }
+    },
+    {
+      "id": "fgn:sha256:f99e9ca8ba2b861ced3f3936630bea74c7960939b77c19c02010001656ff0e3c",
+      "kind": "world",
+      "label": "tranchnode",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c27fa534e953109777439f41d4878e204d10fcabd06c7f86309a696213969c7c"
+      ],
+      "aliases": [
+        "github:tranchnode"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "1d731fbb228f68bbefc008d18c48d6be001935be"
+      }
+    },
+    {
+      "id": "fgn:sha256:83d3fc888bd06fc03c77d4d124aaf43fc5a6510c32d6fb61588b3dfbe0e77d59",
+      "kind": "receipt",
+      "label": "reconcile: replay aqueous mineral lifecycle on landed parent (#72)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c27fa534e953109777439f41d4878e204d10fcabd06c7f86309a696213969c7c"
+      ],
+      "aliases": [
+        "github:commit:tranchnode:1d731fbb228f68bbefc008d18c48d6be001935be"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": "2026-08-31T17:57:14Z",
+        "head": "1d731fbb228f68bbefc008d18c48d6be001935be"
+      }
+    },
+    {
+      "id": "fgn:sha256:f07a326f2ae4ab91ba14175186a46e7eac8e8cb0c35a8a7fda8032833c27ed0c",
+      "kind": "world",
+      "label": "jubilee-workspace",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e94776f7d67bab2e85099d3822af52c6b8068887c90dc55e3696a2238ef48f03"
+      ],
+      "aliases": [
+        "github:jubilee-workspace"
+      ],
+      "extensions": {
+        "game_type": "repo",
+        "head": "c3363c4ef5212105c251b66cc90024980516c9fc"
+      }
+    },
+    {
+      "id": "fgn:sha256:5bc7e60761d08da06745127bc6777c5a89e6b37f9041c36df6db9af16675664f",
+      "kind": "receipt",
+      "label": "HEAD c3363c4e",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e94776f7d67bab2e85099d3822af52c6b8068887c90dc55e3696a2238ef48f03"
+      ],
+      "aliases": [
+        "github:commit:jubilee-workspace:c3363c4ef5212105c251b66cc90024980516c9fc"
+      ],
+      "extensions": {
+        "game_type": "commit",
+        "date": null,
+        "head": "c3363c4ef5212105c251b66cc90024980516c9fc"
+      }
+    },
+    {
+      "id": "fgn:sha256:a7d4ef89a3f578fc78e90215d3f04241fe6204a5b6f81e06bd42abe473efd9c6",
+      "kind": "artifact",
+      "label": "experiment/metabolism-001-crossroads",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:d73a89432f8b20da885879f17cb674b683114c3e8708eb01f3c928a2b00fa1a6"
+      ],
+      "aliases": [
+        "github:full-measure-world-layer:experiment/metabolism-001-crossroads"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "30245c59b0e4479ee9128cba3b557a34f553b60a"
+      }
+    },
+    {
+      "id": "fgn:sha256:a3abbe385753aadc0e71d41a9e10dd93b0724be0590353b050fe61b46b5c71b3",
+      "kind": "question",
+      "label": "METABOLISM 001 — Crossroads and regenerative infrastructure specimen",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:d73a89432f8b20da885879f17cb674b683114c3e8708eb01f3c928a2b00fa1a6"
+      ],
+      "aliases": [
+        "github:pr:full-measure-world-layer:60"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "30245c59b0e4479ee9128cba3b557a34f553b60a",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:d7612b701efc708314a9dce9e4b9d1cacb3e2b05fbb3008b367dfcb77b9941eb",
+      "kind": "artifact",
+      "label": "feature/workshop-source-home-041",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:12b79bf8e443a5da477d403e235a790c099987d9576b2974d0bea7447b0c0d39"
+      ],
+      "aliases": [
+        "github:static-os:feature/workshop-source-home-041"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc"
+      }
+    },
+    {
+      "id": "fgn:sha256:091e4c213fd488513fa029400488cf689e97387d49cc75138733a6e8e997b003",
+      "kind": "question",
+      "label": "Workshop source home: 041 + Windowseed 003 + Static OS forge",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:12b79bf8e443a5da477d403e235a790c099987d9576b2974d0bea7447b0c0d39"
+      ],
+      "aliases": [
+        "github:pr:static-os:112"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "65fb7eea5ec8891a3b56bc47f9387e56f97961bc",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602",
+      "kind": "artifact",
+      "label": "feature/deep-listener-single-seeker-source-001",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:4663fc5da20c2b20f0673b8282bea63f11b0e8bbfb7218d7dab1f119068cb8ee"
+      ],
+      "aliases": [
+        "github:HUMKIN:feature/deep-listener-single-seeker-source-001"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "8828f83577bdbf0a42c78cd2cf6325544f282729"
+      }
+    },
+    {
+      "id": "fgn:sha256:e693c1267c41d5b379eda28726f931e42d0b09950f49fb7a11e88ecf8f8198d9",
+      "kind": "question",
+      "label": "DEEP LISTENER 001–002 + SINGLE SEEKER 002 — recover clean source",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:4663fc5da20c2b20f0673b8282bea63f11b0e8bbfb7218d7dab1f119068cb8ee"
+      ],
+      "aliases": [
+        "github:pr:HUMKIN:227"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "8828f83577bdbf0a42c78cd2cf6325544f282729",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:d57f34373b49bdcab6c6e6ec4bdbbd0cb7644db5cb4b512564d273ff8cb74b36",
+      "kind": "artifact",
+      "label": "experiment/itwoncarp-003-song-cards",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:6a1c0663aec75d6052b962b775f039de30ddfb936bdbc6c00cf2e70ca4dab210"
+      ],
+      "aliases": [
+        "github:HUMKIN:experiment/itwoncarp-003-song-cards"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "7a2f4596c9d0a68e0f4de41f69b9c1e684af5ad2"
+      }
+    },
+    {
+      "id": "fgn:sha256:d3151fffc6567747f7aea2608af33cae72c29206259fe86deebc14f966ff06b2",
+      "kind": "artifact",
+      "label": "iTwonCarp 003 — My Songs / Collect, Keep, Compose",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:6a1c0663aec75d6052b962b775f039de30ddfb936bdbc6c00cf2e70ca4dab210"
+      ],
+      "aliases": [
+        "github:pr:HUMKIN:225"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "closed",
+        "draft": false,
+        "merged": true,
+        "head": "7a2f4596c9d0a68e0f4de41f69b9c1e684af5ad2",
+        "quest": null
+      }
+    },
+    {
+      "id": "fgn:sha256:cac4b6249b0190736149c079cafb7055536d3026e24a9886c146452188c6fe6d",
+      "kind": "artifact",
+      "label": "integration/economic-workbench-001",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:681c62be03c6a855e39643a59d77665ee56586e5f054227e837b23d4b519c462"
+      ],
+      "aliases": [
+        "github:Jubilee-treasury:integration/economic-workbench-001"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "670171084545fe375261d90ea28d12456df4748f"
+      }
+    },
+    {
+      "id": "fgn:sha256:f60d0c32540e59f3bc41a3d518ec90cd0fce727e37b70600754245dd5c129e22",
+      "kind": "question",
+      "label": "INTE-GREAT — Economic Workbench 001: human and machine desk",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:681c62be03c6a855e39643a59d77665ee56586e5f054227e837b23d4b519c462"
+      ],
+      "aliases": [
+        "github:pr:Jubilee-treasury:95"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "670171084545fe375261d90ea28d12456df4748f",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:f2845d3e89a83795cf3a0e5df0c5bc8f6c02ba53f1e46a4f5133c462e144816a",
+      "kind": "artifact",
+      "label": "experiment/living-world-012-harbor",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:91b71f92167bd4c4050db8d739166a06f7fe75e2e9197db22b6c3c8a8298e6ca"
+      ],
+      "aliases": [
+        "github:fellowSHIP:experiment/living-world-012-harbor"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "dc65fc4e4ad1f7225a10ab236c8f74fb24902574"
+      }
+    },
+    {
+      "id": "fgn:sha256:bb2b2e9de876297cc70151b5754fe71b05f19686ed2c8cfd1b2342278c48f5de",
+      "kind": "question",
+      "label": "LIVING WORLD 012 — The Harbor: portable multiplayer world exchange",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:91b71f92167bd4c4050db8d739166a06f7fe75e2e9197db22b6c3c8a8298e6ca"
+      ],
+      "aliases": [
+        "github:pr:fellowSHIP:3"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "dc65fc4e4ad1f7225a10ab236c8f74fb24902574",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:e1c3c53cc4a11209c9777361a39c94a953e0f63d93be78d9a007a57afd758b98",
+      "kind": "artifact",
+      "label": "experiment/living-workshop-001-ecological-embodiment",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dc6942bea2030587d4087c38d40130a076501f769c4411b617a9c71f444f351e"
+      ],
+      "aliases": [
+        "github:GHoT:experiment/living-workshop-001-ecological-embodiment"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f"
+      }
+    },
+    {
+      "id": "fgn:sha256:5fe8199e4b6ef8f4e9a0a74de65bd48c55e5da3953d8663e2658a59270412a01",
+      "kind": "question",
+      "label": "LIVING-WORKSHOP-001 — ecological embodiment and recursive workshop recovery",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:dc6942bea2030587d4087c38d40130a076501f769c4411b617a9c71f444f351e"
+      ],
+      "aliases": [
+        "github:pr:GHoT:142"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "11c4dbe2ba92f08ca04c48f99c6a3d0884a4663f",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec",
+      "kind": "artifact",
+      "label": "feat/capability-kernel-two-worlds-001",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fcaa153a5ae83c51d2418d2ab3eb2ecb87d434ebf61b9516db0822ca21bbc52d"
+      ],
+      "aliases": [
+        "github:reLATTE:feat/capability-kernel-two-worlds-001"
+      ],
+      "extensions": {
+        "game_type": "branch",
+        "head": "08b45ed4b5a62714c197942438ec2c9fc4d62571"
+      }
+    },
+    {
+      "id": "fgn:sha256:0dc346bc39d90bca54f765c72cd72af1da500a9f9f9cc96907f6cbdc50b34947",
+      "kind": "question",
+      "label": "Inhabitable Network 001 — capabilities, two worlds, private live peers",
+      "status": "proposed",
+      "source_ids": [
+        "fgs:sha256:fcaa153a5ae83c51d2418d2ab3eb2ecb87d434ebf61b9516db0822ca21bbc52d"
+      ],
+      "aliases": [
+        "github:pr:reLATTE:43"
+      ],
+      "extensions": {
+        "game_type": "pull-request",
+        "pr_state": "open",
+        "draft": false,
+        "merged": false,
+        "head": "08b45ed4b5a62714c197942438ec2c9fc4d62571",
+        "quest": "Review the current source and acceptance gates"
+      }
+    },
+    {
+      "id": "fgn:sha256:9e93249e13435d928e5c82b65d63f5bac202fd2926d6a982edd9192bfefa840c",
+      "kind": "question",
+      "label": "CHAPTER-AS-CARRIER-001 — a played chapter can travel without transporting the world that produced it",
+      "status": "unresolved",
+      "source_ids": [
+        "fgs:sha256:ed28b9145dddb368401449f484a211bc8717204377b8810e107fa8022931235f"
+      ],
+      "aliases": [
+        "github:issue:WORLDSEED:9"
+      ],
+      "extensions": {
+        "game_type": "issue",
+        "issue_state": "open",
+        "quest": "Read the open issue and identify the smallest evidence-bearing next step"
+      }
+    },
+    {
+      "id": "fgn:sha256:acb0d27ce54a217d1fbc989f4585d8ae26cc665c82387eed28f8d74c442f40b9",
+      "kind": "question",
+      "label": "Frontier: what survives a crossing, and what must be constituted anew?",
+      "status": "unresolved",
+      "source_ids": [
+        "fgs:sha256:94f37f674249525feacced93f26af4390d7b3227fe7858c4d5d4956dd322cbd2"
+      ],
+      "aliases": [
+        "github:issue:free-graph:11"
+      ],
+      "extensions": {
+        "game_type": "issue",
+        "issue_state": "open",
+        "quest": "Read the open issue and identify the smallest evidence-bearing next step"
+      }
+    },
+    {
+      "id": "fgn:sha256:776461821d578c7d5211533fc9a69d13e37701bb8bf5cba9af6ee45c15a756bd",
+      "kind": "question",
+      "label": "BODY-FACTORING-CHOICE-001 — equivalent organ-to-organ function, distinct roads",
+      "status": "unresolved",
+      "source_ids": [
+        "fgs:sha256:9d2a156935c53479bec93b927dfa73a28b8fddd73b165d360d031cf0fdf9e62f"
+      ],
+      "aliases": [
+        "github:issue:free-graph:18"
+      ],
+      "extensions": {
+        "game_type": "issue",
+        "issue_state": "open",
+        "quest": "Read the open issue and identify the smallest evidence-bearing next step"
+      }
+    },
+    {
+      "id": "fgn:sha256:fa4fc5f4c7185c860ba2255678fc4a59571df2b1326bd667e02a009a6e83cabc",
+      "kind": "question",
+      "label": "JUBILEE FIELD LAUNCH 001 — Mirage + Final Fruits / two independent roots",
+      "status": "unresolved",
+      "source_ids": [
+        "fgs:sha256:2a234288fdb6e03f8eb0b2d46ad672ab12b8bea0b16e54391eb07bb700cf3ff7"
+      ],
+      "aliases": [
+        "github:issue:jubilee-workspace:1"
+      ],
+      "extensions": {
+        "game_type": "issue",
+        "issue_state": "open",
+        "quest": "Read the open issue and identify the smallest evidence-bearing next step"
+      }
+    },
+    {
+      "id": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "kind": "world",
+      "label": "The Arcade Foundry",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:49705450edd398360f6479e3653540212ceb1b3bd402a5e7e4f1cbe6738aa6b1"
+      ],
+      "aliases": [
+        "gamebench:registry"
+      ],
+      "extensions": {
+        "game_type": "registry"
+      }
+    },
+    {
+      "id": "fgn:sha256:4892a4eaa4431a5f1c6593d4a8a3426592359890e9521d75bfb5c4b1cff26c11",
+      "kind": "artifact",
+      "label": "OpenGame",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:39ee2e27c40689e90529c0f65b7ed8addd34df44a360a0bc4db7fc1bd2eb964a"
+      ],
+      "aliases": [
+        "gamebench:OpenGame"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "agent studio",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "Apache-2.0",
+        "revision": "8b497f8fa76efedcfa763bd20bb793b12366e5a9"
+      }
+    },
+    {
+      "id": "fgn:sha256:02ff15c82d4f9de258e095dffb713a15487aadd1b9f5aae6db4e0ff4a1ee4864",
+      "kind": "artifact",
+      "label": "OhMyGame Studio",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:aa5f00b97fa645cc4977d7b1f733991ff27b04a1ce92048ad1a61c21eda7032d"
+      ],
+      "aliases": [
+        "gamebench:OhMyGame Studio"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "agent studio",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "Apache-2.0",
+        "revision": "be73d70c64fb6e9e382bb23c89e7d6f083f59b5e"
+      }
+    },
+    {
+      "id": "fgn:sha256:054379bcf29a65e07dacd8b29d580bb05277abf78886f259c61b439043a3f60b",
+      "kind": "artifact",
+      "label": "GameSmith",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c5cc019419534ad4855dd9cb1975ad6792d6e89c8f644a6633357a229ac599fc"
+      ],
+      "aliases": [
+        "gamebench:GameSmith"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "browser studio",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "d3bc5b3ed25ac3ee51a44fe332195a34362e357b"
+      }
+    },
+    {
+      "id": "fgn:sha256:16dad78d6a36eee13938a58df88de87754f4d4c273245f14dfa20c22e701ae15",
+      "kind": "artifact",
+      "label": "Prompt-N-Click",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:06a73daffa86cbebc963c77109eb85c401ea826498070955f6595f63ba4b02ba"
+      ],
+      "aliases": [
+        "gamebench:Prompt-N-Click"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "adventure pipeline",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "0da7775f4df0518a946966f5553ff30459d316bd"
+      }
+    },
+    {
+      "id": "fgn:sha256:aaaf85cd79c988bf18381a233400293ddebfdbf2385578c57e0d421f4e44058a",
+      "kind": "artifact",
+      "label": "GameForge AI",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:63d730465ce62f245a1c6bff20c6234bf70077f24efe17c379762f8cb4045802"
+      ],
+      "aliases": [
+        "gamebench:GameForge AI"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "agent studio",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "b56fa0d82c863789a89d4489ec46eccee0748a67"
+      }
+    },
+    {
+      "id": "fgn:sha256:d38d3c9415a96a3d726fdc46d063418844e42893e91c55bbb62e5af650e75d14",
+      "kind": "artifact",
+      "label": "Aippy",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:07f3c53cd617555a40880b56d162275bcfe16ded18fda18085c19c158c301891"
+      ],
+      "aliases": [
+        "gamebench:Aippy"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "reference only",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "e6ef87e3f7595d8cdbde067b7ec34d83e1660c7b"
+      }
+    },
+    {
+      "id": "fgn:sha256:3de38f5e65e7060d5a784be1d3dfe92c2dcc55fb76a241bb213df2a65684a38b",
+      "kind": "artifact",
+      "label": "Phaser",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:5935d7a12d37355891cd1c9d23843350f7be2d6ed04b46f0c66c5fd92283723a"
+      ],
+      "aliases": [
+        "gamebench:Phaser"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "b53cd9cd86a1d30d99249bd3f7d4b7025af08d91"
+      }
+    },
+    {
+      "id": "fgn:sha256:badabe2b46b7d431854dbe83cd93e4499977594cb575793539a0328de1d8db4a",
+      "kind": "artifact",
+      "label": "KAPLAY",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c51fb4f57d9a68363d347f865cae3ccc8f8c49aa33e9e6e5095ec057e4a8342a"
+      ],
+      "aliases": [
+        "gamebench:KAPLAY"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "130fde7c61759e02a54edc0db08519b10ef778c9"
+      }
+    },
+    {
+      "id": "fgn:sha256:bc6ba60223eba47b3ce6b3dfee0dc44501312e82e7a6813d3cf1fcad95c7d44c",
+      "kind": "artifact",
+      "label": "Crisp Game Lib",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fc21c9d7815be708e229291e7d463827e32e3b81dbf39ab967854716a8f1fe09"
+      ],
+      "aliases": [
+        "gamebench:Crisp Game Lib"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "microgame runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "4df7621bdacd97e6f66ce481902d2188d02b9930"
+      }
+    },
+    {
+      "id": "fgn:sha256:0f7e49bd5aecef55e912d3f24c77fef981b124f5a15340408270df4f60c3f487",
+      "kind": "artifact",
+      "label": "microStudio",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c953dc66969ea8d4a2711fb82b9adab35fa4600e5dfb4351d91338098e8936a9"
+      ],
+      "aliases": [
+        "gamebench:microStudio"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "studio",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "01ffdf5f0942b734f577db711b6149308beadeff"
+      }
+    },
+    {
+      "id": "fgn:sha256:2dc0ded211da37751e880a8edf21559c83a654b1d6f66b772835c05c3c8bbd0b",
+      "kind": "artifact",
+      "label": "GDevelop",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:be2dd8412d8d0e0e986847db6d66923da18991ad30e97c20f0ee4deb9364317b"
+      ],
+      "aliases": [
+        "gamebench:GDevelop"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "runtime and editor",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "7cbb3b054d91275f994d23f8804fefacb68a1193"
+      }
+    },
+    {
+      "id": "fgn:sha256:ac3c4dd2d42581b97500db54502bd0b3e08b36b40cdb7e07038493830524eda9",
+      "kind": "artifact",
+      "label": "Bevy",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:a525922a18cf2a0969e88b037208c621ed381f6f1537b0bd9f9a2601b2decfe9"
+      ],
+      "aliases": [
+        "gamebench:Bevy"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "native runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "dcba42879860faf8513a4b53c1cc2b8b04567c04"
+      }
+    },
+    {
+      "id": "fgn:sha256:b8461f4477e191ad2966a47aea64cced4bd68ded5e8b61bcbacfd63da0557ef8",
+      "kind": "artifact",
+      "label": "Godot",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3fc46923b71d5ba181234eaf38203218596f567848722e6832906c0ccc18c6b8"
+      ],
+      "aliases": [
+        "gamebench:Godot"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "native runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "b729a56c899680fdc5093270d727c5c8f31479a9"
+      }
+    },
+    {
+      "id": "fgn:sha256:e56f7aab9e475b76a05ca4baf704c776e4e540c9520ec4b0dcd32958af173942",
+      "kind": "artifact",
+      "label": "boardgame.io",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:1dd8e71859ec85f67449d2702bf5a68979e210b1314ea23569f2b3387fd8ae3c"
+      ],
+      "aliases": [
+        "gamebench:boardgame.io"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "turn based runtime",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "47adef2b46e375999931209ba7b41e9654c506e1"
+      }
+    },
+    {
+      "id": "fgn:sha256:95c7eecb5b7917ae2acc5baf46c06111208874954849390cd342be61bd41feb0",
+      "kind": "artifact",
+      "label": "py-vgdl",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:52a164dab1eaa1d5b9017d62fa7a7f3f51eb3b22a6c2ae9b178de9f1d1274c93"
+      ],
+      "aliases": [
+        "gamebench:py-vgdl"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "mechanic grammar",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "e1d491c658c62f01bdfe391f0f7815320caae5b0"
+      }
+    },
+    {
+      "id": "fgn:sha256:dac7f1af678f556dd5acfe3e78fcf464bdd6daf8836129763e60c0cd43ce0449",
+      "kind": "artifact",
+      "label": "PuzzleScript",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:436c8dbc067f0a00af700da8ad99aea21854b2add05f78daa0436bf3396a5221"
+      ],
+      "aliases": [
+        "gamebench:PuzzleScript"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "mechanic grammar",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "0af8ac23104bd670fd9c4903d5d1325d1e2baab3"
+      }
+    },
+    {
+      "id": "fgn:sha256:377e480fd525bbf27ac96a514550986fe790bfd12178bf57e22ef15cb38b26a5",
+      "kind": "artifact",
+      "label": "PuzzleScriptAI",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ca9f4d5de2a018e0d4748aad3fd30570776f8c0ce13c2c22998e2ebcbeaae58b"
+      ],
+      "aliases": [
+        "gamebench:PuzzleScriptAI"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "mechanic research",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "e58d37541ebb554d2526319c1726745c54cf6206"
+      }
+    },
+    {
+      "id": "fgn:sha256:ff250ec8cc4940f0a10cb6cfc3529775f69adc26af787d8a74b647a52d2d7247",
+      "kind": "artifact",
+      "label": "Mechanic Miner",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:8248868dbddc0891d616d26455dfe0d48927ccd8e9472c1300d82e08a2e73222"
+      ],
+      "aliases": [
+        "gamebench:Mechanic Miner"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "mechanic research",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "2d094d035ef0e6b6767bc3a0cad695434fb00c05"
+      }
+    },
+    {
+      "id": "fgn:sha256:c7077f5f91c4e684ca62187d650cf67ef058f094ce5556be35c9f26496b384d9",
+      "kind": "artifact",
+      "label": "Ludii",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:b75758003c51b7f032e4d7a7d41785724be87597fafbd9719699eae623c3ad8d"
+      ],
+      "aliases": [
+        "gamebench:Ludii"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "mechanic grammar",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "8ba67089dd65129c9256031f00c5a32b4618da76"
+      }
+    },
+    {
+      "id": "fgn:sha256:cf275dc5f3475983d92aac22b45a8a15786a5d67160306ce86b426ad38334fa1",
+      "kind": "artifact",
+      "label": "Claude One-Button Game Creation",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:f1c4287a5c412374791abce53db73e1c476d194c57b023abb069cf6fbd05fb3a"
+      ],
+      "aliases": [
+        "gamebench:Claude One-Button Game Creation"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "batch experiment",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "d81f02a0928b35d9c979e9918aa9dc3c2770821b"
+      }
+    },
+    {
+      "id": "fgn:sha256:8894b2060c259c3ab3fea37832a5b8c864a9bc05ddd21bb50b4ba51cf5ab18f3",
+      "kind": "artifact",
+      "label": "Agentic GameDev Skills",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2aa4fcf8d8f69a52c8d0ee249d9e9b0c167e2c0a3cf2158494e3f457fdefecbc"
+      ],
+      "aliases": [
+        "gamebench:Agentic GameDev Skills"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "workflow",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "2c1ea34e58470b7da72bf515230f54b9b9824958"
+      }
+    },
+    {
+      "id": "fgn:sha256:5e641dbe72715dbe016d15d6772485843a6f2566cdd4d0b18e3e937b4c154b92",
+      "kind": "artifact",
+      "label": "PPAE",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7ec9a54edb45573e7c29dc3f96f08bfaadc71b1767cc19106b362f067ea64fff"
+      ],
+      "aliases": [
+        "gamebench:PPAE"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "procedural asset",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "Apache-2.0",
+        "revision": "ed98da220d9ac30e35b23da555d60f5a0ec84a51"
+      }
+    },
+    {
+      "id": "fgn:sha256:41bccd88ffba554ce34fd1b8c9d889fb724e4153df42df8de356413ced71527b",
+      "kind": "artifact",
+      "label": "Wave Function Collapse",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:26f6fb2f449250b197dcceeb65bab6fdcd7d8665840ea3ec4af0b356871fd84c"
+      ],
+      "aliases": [
+        "gamebench:Wave Function Collapse"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "procedural world",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "de7d22e705e816b62b4d613199d0463820fcaef3"
+      }
+    },
+    {
+      "id": "fgn:sha256:5188d5b6bc5d796942868d80619cb23b668c12e277cf659b8869c5437d6de19e",
+      "kind": "artifact",
+      "label": "Rust WFC",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3203a153f2c7a8b7a7fb397d962705c45565862b377118d76527421e6991ec04"
+      ],
+      "aliases": [
+        "gamebench:Rust WFC"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "procedural world",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "6e6c663f4571d64bc8bf459b10a9c1e148811744"
+      }
+    },
+    {
+      "id": "fgn:sha256:014a8c0e0200e6abea3df4fcfee8960e6a4bb209fc9c1cd1273e222158b2f186",
+      "kind": "artifact",
+      "label": "Brileta",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:4f2be291704db0745a9e3c03fb572baee3a13d3c7b23593347cbb485603fa50e"
+      ],
+      "aliases": [
+        "gamebench:Brileta"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "procedural world",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "AGPL (check version)",
+        "revision": "bf92f40dba87039f4441c48b31024a50c1350752"
+      }
+    },
+    {
+      "id": "fgn:sha256:7fd6aead9a86172a6f9181f1f9a58f73dc02a446512ac2b73be2e8304a47761a",
+      "kind": "artifact",
+      "label": "jsfxr",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:19d1aa63aa8ac75681f44edc9d37667622553c5ba1411a97f4f5496570ed7ab0"
+      ],
+      "aliases": [
+        "gamebench:jsfxr"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "procedural sound",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": null,
+        "revision": "b7b6aa27d62f8f356db267276bf54b451555c49d"
+      }
+    },
+    {
+      "id": "fgn:sha256:c9a71d434acca6d342cb7dc8086c7b9736826b963681a2db0cff25a25cced26f",
+      "kind": "artifact",
+      "label": "Rapier",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:a7807acec9d3040880ac435eeb8af412842ae4a3224a6025ba5cf670b024ad1d"
+      ],
+      "aliases": [
+        "gamebench:Rapier"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "physics",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "Apache-2.0",
+        "revision": "475caa3ff4646fd9a796b67d14116256f4962bc7"
+      }
+    },
+    {
+      "id": "fgn:sha256:4268c80d719e3b6b595201afb2072623faa928f6f4ffe7d0b912a81064be6221",
+      "kind": "artifact",
+      "label": "Maul2D",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c439373ce8944c37af55122c29389caec0a3988db966996540d11869a54fd279"
+      ],
+      "aliases": [
+        "gamebench:Maul2D"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "physics",
+        "installation": "PINNED_NOT_INSTALLED",
+        "license": "MIT",
+        "revision": "70893e1beba46552a462def8d3a72ec9ae73ccc5"
+      }
+    },
+    {
+      "id": "fgn:sha256:dcea914d4822d57bb25c8ac49e89833f44bd4a11e17efcb7397de870a61def5d",
+      "kind": "artifact",
+      "label": "Kenney",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:1eb2ab8bf4a394b553e9ebd590cda2e2bbfb9237e532b72ee86a9dd0e7ed48f6"
+      ],
+      "aliases": [
+        "gamebench:Kenney"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "asset catalogue",
+        "installation": "REFERENCE_VERIFY_INDIVIDUAL_ASSET",
+        "license": null,
+        "revision": null
+      }
+    },
+    {
+      "id": "fgn:sha256:66d60bb9f19ba80795fd8d50e41260a796c8898371374040871c07bf4d58a8ac",
+      "kind": "artifact",
+      "label": "Loopit",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:0ed94b7657687407ecaaa371aa5ab9613369598e7d4a27e7c0506216e40eb0b5"
+      ],
+      "aliases": [
+        "gamebench:Loopit"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "interaction reference only",
+        "installation": "REFERENCE_ONLY",
+        "license": null,
+        "revision": null
+      }
+    },
+    {
+      "id": "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91",
+      "kind": "artifact",
+      "label": "Phaser AE",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3b577c4df62257b77c21890c14da99ad7b73694e1c06f1b2e4d94bf596d56615"
+      ],
+      "aliases": [
+        "gamebench:Phaser AE"
+      ],
+      "extensions": {
+        "game_type": "tool",
+        "role": "source-available runtime; separate from MIT Phaser",
+        "installation": "REFERENCE_ONLY_REVIEW_LICENSE",
+        "license": "PolyForm Shield 1.0.0 + game permission; not MIT",
+        "revision": "3.0.0-2 (c164d62f)"
+      }
+    },
+    {
+      "id": "fgn:sha256:76f98d97a07c7db5506d6a60f7ce5d0330e775e1478eb1b455a4fbcf8e497fbb",
+      "kind": "artifact",
+      "label": "Free Graph · native world compiler",
+      "status": "tested",
+      "source_ids": [
+        "fgs:sha256:e0987e4b38f31f7c9837dd5683f771f7df223423c8dbe6596ef6cc76d9f7a1c3"
+      ],
+      "aliases": [
+        "gamebench:free-graph-native"
+      ],
+      "extensions": {
+        "game_type": "ability",
+        "installation": "LOCAL_NATIVE_TESTED"
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "fgl:sha256:0ba3dc9240b086a8fc09dc6ac3bf7d822ae646fa5ce47c2bf6b5ebe222aa946c",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:a886092338504c37862d86a2ffe688b909c359528b7d89496fdf5c8c46ac0c5a",
+      "from": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979",
+      "to": "fgn:sha256:1e02de0441eb7582401716e8e4b50faf986be34481e28da0dbcb50f96414e1cd",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:b35009f65f15f0134abcba3075044e45db5e1930d42e5a74155473b99fea3be5"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:f8b202c13ff5d71bcab0effd3c8cbb03841657284d9deb984583254b771348e8",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:2253af3e07222d098c83027d10eac38ea3b137bebeae89103053dbe15ce4f880",
+      "from": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "to": "fgn:sha256:51af3617c6c51af160fb257896c8859c34cdcf69e198f2b18024af1c350313e6",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7106564afa1966250bbe872d5c02e8eeee577be803aaa1233c1aba5794f50b46"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:564c75f6fa8c357bd80ed85fd5d255018a6db585a2e25da4e6688c78c6b07a7a",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:91e62626e92732693a7c5d7aecb1d27827e76432ad5b080e55a7037d0698efaf",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:13ef146105fce7b612d9977fba3b11e00cf3eeb4722815cea033051e6a2531d2",
+      "from": "fgn:sha256:91e62626e92732693a7c5d7aecb1d27827e76432ad5b080e55a7037d0698efaf",
+      "to": "fgn:sha256:64ecf727ec1aad245e976fae33b233a3e4ff4fadddbe839ffe8fea821c4d9828",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ffbc4dae3c5adabd3e9d425d83843161ab57e77705d8e2774c64f6b271a2620c"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:2d668a0a12181e69162e4101c14ce7680b1f3dd7e6b4dfdf135ef5593d35e0f1",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:0b2f0f90b4896f249aa56c2f421e3e6680e17d3012679d96a18505672ebd022d",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:b69aae1dfa9be0d27bc97dc545ead73de3be3954aac0dc8790eb3c3f09c7606d",
+      "from": "fgn:sha256:0b2f0f90b4896f249aa56c2f421e3e6680e17d3012679d96a18505672ebd022d",
+      "to": "fgn:sha256:825aac3c3c63be3c47c33589acdae647302d687817c5006ef09b0f203b7849e9",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e867316047b2b9509060980a3d28dd09aad492e3d242fcdbdc2c80ca45331332"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:4363f6f9a4aa4e7f26d83e08f72fc9cd26b2be214471e2b8eddb95bffd932ee7",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:821b0101455a169c5466217e9ccf12fce1730c99a60c6b2cf2cd49a834fd6d46",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:20cb9df56ef5632b77ed2a8286dbe1a2219a8883dab2b39c68df016aa71b2322",
+      "from": "fgn:sha256:821b0101455a169c5466217e9ccf12fce1730c99a60c6b2cf2cd49a834fd6d46",
+      "to": "fgn:sha256:152f006b289281d0a54a7556d990cac7b55fe049a3dcac6360fb28653c523396",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:841e1d03a2046c1caece4899eebdde1ec9d1de407babd76cd8c4b97effd8e2f9"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:39053de2a13710042c7ab824f7ffaf1348d1816c2e970e945780bfece0d91642",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:36cfdc3fa293b2ee43ef670cfc01df20190fe731577e3b2e7cbb00e5dc367a84",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:297cdd060a937277a7ca1ec11fcbf2d25fdcb8b6eafff05f6cb88745d0729f45",
+      "from": "fgn:sha256:36cfdc3fa293b2ee43ef670cfc01df20190fe731577e3b2e7cbb00e5dc367a84",
+      "to": "fgn:sha256:a3128942a749653c22907f929d6980d04e73925a2eaa203a21307ec5a297c670",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e7658143c295a105a194c62e982a1434b0315960e5794d8fd0471da54ce75e8d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:6284556f662c1b94951571f67d2375fad75f29bf69c6ef0a199028707e0ad44c",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:f8d5fc0ec729a5593509b201943a8b9bc2704d7fbbbbc9f3792c82d8ca6eccd6",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:77f07f3204e3cef569af930fc5b2190682b352697dce2a23d6da25bbb729f800",
+      "from": "fgn:sha256:f8d5fc0ec729a5593509b201943a8b9bc2704d7fbbbbc9f3792c82d8ca6eccd6",
+      "to": "fgn:sha256:163d073818df453dc65fc539e45e3ac95a95747a6cd4a4fbf7f44fb018233dd8",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dbcdfd4c7616426fb15c64336312c639b9a299c0ec807b892dca4f34093fe71e"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:a944c41f7dea845c1ecdef41f188778e1e8fd6fcfca1bae37613bb9aba211cb0",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:7c5396626a599bc80aecc1e15b2de9542652f861f1e438444288b34a0de7d7b6",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:41b3997839b12991dd40fa22830b3aff2b7b273dd8b661938dc032f007d58125",
+      "from": "fgn:sha256:7c5396626a599bc80aecc1e15b2de9542652f861f1e438444288b34a0de7d7b6",
+      "to": "fgn:sha256:b16ff9bb7639c801661b31b91b6e69d2dabe2d3d2977548ee92f244e8b5b219a",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2390d3d7007c24e89533dfaf401005f8baabdb1a61c826179e3b8ffe9b6a98d6"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:e0ecf1759a928bbf14053c5aaac3b7e81b325913482f24410907bfd2dde67766",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:4d38c44bf4ea7e0c237d2f96448037727f73e01cb0bce120f6c4d90291a530df",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:a11af289e333f64b8913d22afead93357e822c68ce52e4b0ec52de9d1a872908",
+      "from": "fgn:sha256:4d38c44bf4ea7e0c237d2f96448037727f73e01cb0bce120f6c4d90291a530df",
+      "to": "fgn:sha256:51842ee249ccdb042216c675835797872df4ea4d392ff754e8f951e9953f9386",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7af8bce775507425e3b39fb63900b2aecf5774a2bc69d2efe593964f60533ffe"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:389d0dca38b945159d10c07444035b02cc84cba549b86cc21b759b5a60046ec5",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:4afddb9787f0701f81269c35d331107fdfc42a5b1c21aa2136a02cee3fb3ac4c",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:93b660adaf008ab2fc7fd8c0deaa4d9facab241406f09488479608018dbe1a18",
+      "from": "fgn:sha256:4afddb9787f0701f81269c35d331107fdfc42a5b1c21aa2136a02cee3fb3ac4c",
+      "to": "fgn:sha256:5aaf3ed2b52fcb92e7bb5f17bb0b1ab7cec0f8a04e1171e8c5067fbbafa2052b",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:84c144d08d26d007de443142344b6470e2fc1468e70cf7bf6d62ceeb50631a47"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:dbe2f1f4f123ce23bad2955928cde34c3d2efbc82253d4e216f9107344790034",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:5dd4a9c6a2a9eda2db47d8a7ebe8aaa35ebc4d778785a076c25eff32440f231b",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:88e27f4b80de72c123c4d0dc0c4c5567db4c8dc06e5a35c3cc4645be6ed072f5",
+      "from": "fgn:sha256:5dd4a9c6a2a9eda2db47d8a7ebe8aaa35ebc4d778785a076c25eff32440f231b",
+      "to": "fgn:sha256:a5370f9fd7c83819a7a1eb7418688bf60886152bc76925e09f01ef89d68088f8",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:f23098d93683f5df98fc7639f365c2158c288b5e5c925eeb9a53da390a6fb642"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:f2d5ce04af38a5f01269136f9f535d4d0dde3f0d48c28f2c7f9e54fe90afc3e7",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:63acc10035c47204aa03f15c1df96a69141cbbdc61c98fd02ba094ae7eff9b9d",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:8b63fa9c4d8229d6f838dbb520bbd4d1b16aba3bcabc7e8c7d9067981315aa60",
+      "from": "fgn:sha256:63acc10035c47204aa03f15c1df96a69141cbbdc61c98fd02ba094ae7eff9b9d",
+      "to": "fgn:sha256:e15fec7478ca3f582a11cf7a03c05b699b630f0a1ede618c11f828c8cc9e2d22",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:998dc3b99d00e2543d6338d5a2fe21114afb71b99100e11771f5665325be1773"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:8888d466991eaffd48ec5b6d99551b89502607e368e45d295f38cee450550c35",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:7516bfa14846dbbb0e42af9b9568499ecc3a61c5b5c3480c82e3117bbd09097d",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:29cd7dd19b1a7ff857da6a87be9338d0bcf474ec503efee8e57974f752ea7bdf",
+      "from": "fgn:sha256:7516bfa14846dbbb0e42af9b9568499ecc3a61c5b5c3480c82e3117bbd09097d",
+      "to": "fgn:sha256:4d14fb7904b5e642bc82d66086ac910006372dad39aa8f1da9ada8bd0eb48df5",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7c33ded6bde35d4dec11cf21f5b5d035b43d413b25614ac0e899602eecd4d500"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:14649ad0e22ee62dc6f10118f8396921d1e095ab4898ef76e019531c86b2d9b0",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:1b69f38a6a18e443a41db31e2f717132126e0c58e0d22dbca643efa4d65b4b47",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:9f23d0ec34728b3f378657e5273bd76b1d6b36597d9144d8e299bf70cdf7568e",
+      "from": "fgn:sha256:1b69f38a6a18e443a41db31e2f717132126e0c58e0d22dbca643efa4d65b4b47",
+      "to": "fgn:sha256:c2e596c20ea6e7e70dccefecc10e7a81613b05ce22197da3aab83887a696117f",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:bc5d22f933ec1fe9176bef801431481e8e1cde2c123a0a61b1a37423a9999844"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:42309531b06ac2fbf8e01b78f11e8ecc3aa45caa30b70bd12fb98c1eff9b8ee7",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:299401135d5fe7c12cc64abccfa2744a547b0760a9364e96f57cf7f2ec725e66",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:3525f2afa22cb2e2dc2f91f54c62479062383db337967edfd68d5153673e85e1",
+      "from": "fgn:sha256:299401135d5fe7c12cc64abccfa2744a547b0760a9364e96f57cf7f2ec725e66",
+      "to": "fgn:sha256:92d8c0cd195616e1183ddb67009bfc8519bd348705470891e3d9e1ff7b9dd875",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fc68e056725bd4078f6a5af270dd7f342c45e6d86f0743f5553dc6b4ad0545f1"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:c17ac80c6df4f1161a0edb5761b0bbe4b7f1ad2500cd5a593d8c3f9269525a9b",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:3fa327761e5381c0b22d79d03c750479e1d07ec35ba04cf05e1cc7555a58e22a",
+      "from": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "to": "fgn:sha256:cddfc8ea6c45794975af78035ee00ece0d48d14bd06482c566340a57afaefb9a",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:45eace66e0fd2b747f2f84ea1e3d62e97f4c0a6ea195bcea31c6c5844adc9ba0"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:0515161a57611be94194ba2f0eda9098ce82420e2d2137a97f2daa7d99bba99e",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:b1bf3707e87e3b8a6f755932ce3feccd7ab8bbc2e4f84befebd9e94cbd0ac9b0",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:79606f87bea3be9647c101b21d35ab5743373131207810e50b5ff901170efd61",
+      "from": "fgn:sha256:b1bf3707e87e3b8a6f755932ce3feccd7ab8bbc2e4f84befebd9e94cbd0ac9b0",
+      "to": "fgn:sha256:e7dc1ea0afc86aa4fc70774f8bcc6584ca53d9dcf2768bae96c6690a3a273111",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:01ad06d7902188cdab26781ed26407819657ea0943ab02616934fbe597efe5a9"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:1fd75d9f42bb6ebc085e0e6e734754ae29b1eaaf3356e4e8c153828d2aa31987",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:6244e2f39babd0b5eda29757b14936c8db8072f8171fdbb5eb0162ef5ea29e47",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:5ce8afdea2f25eae63b3d5a53fa860c8bf34222ee37c6f68f1be684d75957535",
+      "from": "fgn:sha256:6244e2f39babd0b5eda29757b14936c8db8072f8171fdbb5eb0162ef5ea29e47",
+      "to": "fgn:sha256:9020daf51d6efb3a0777c7cd4132c3daa755ecd7c8c32ec52a5756e095ccc241",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3fed4dd8fc55cd622ad442a7a32e3b65069377df6cf03f755380f32ec7fcbbfc"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:5e20c9ca913d9d178f82da63bc7f1723ab5e371bcc2a23d8405f81499a4610c4",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:f99e9ca8ba2b861ced3f3936630bea74c7960939b77c19c02010001656ff0e3c",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:6e07d014c6b830722924ac6cf9f72f05715952215b610b12454b08cfaf370fd0",
+      "from": "fgn:sha256:f99e9ca8ba2b861ced3f3936630bea74c7960939b77c19c02010001656ff0e3c",
+      "to": "fgn:sha256:83d3fc888bd06fc03c77d4d124aaf43fc5a6510c32d6fb61588b3dfbe0e77d59",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c27fa534e953109777439f41d4878e204d10fcabd06c7f86309a696213969c7c"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:fb6f832a726f09e9e94c3e1e2e611c507317afe6576885a37252d8b0ff45e471",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:f07a326f2ae4ab91ba14175186a46e7eac8e8cb0c35a8a7fda8032833c27ed0c",
+      "verb": "connects",
+      "qualifier": "selected repository in this capture",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:259e0d5ad3d6c0b42151796bc193c19456fbf3e751a82721b66349bc0a4fa838"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:96508dbb1a641be60d0b898cc45cf9bd0bfa809d98a6440f7be34a46a8dd2f8a",
+      "from": "fgn:sha256:f07a326f2ae4ab91ba14175186a46e7eac8e8cb0c35a8a7fda8032833c27ed0c",
+      "to": "fgn:sha256:5bc7e60761d08da06745127bc6777c5a89e6b37f9041c36df6db9af16675664f",
+      "verb": "connects",
+      "qualifier": "observed HEAD commit event",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:e94776f7d67bab2e85099d3822af52c6b8068887c90dc55e3696a2238ef48f03"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:897603bb29cbed6b8c1853c8540a651a589e79a2d341ad9a1673c3427b5598ff",
+      "from": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979",
+      "to": "fgn:sha256:a7d4ef89a3f578fc78e90215d3f04241fe6204a5b6f81e06bd42abe473efd9c6",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:d73a89432f8b20da885879f17cb674b683114c3e8708eb01f3c928a2b00fa1a6"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:e98d596e0445a213e1d7cab9f2d23c0513e6e879dd2fc3f7ed1835e1d74c50cc",
+      "from": "fgn:sha256:a7d4ef89a3f578fc78e90215d3f04241fe6204a5b6f81e06bd42abe473efd9c6",
+      "to": "fgn:sha256:a3abbe385753aadc0e71d41a9e10dd93b0724be0590353b050fe61b46b5c71b3",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:d73a89432f8b20da885879f17cb674b683114c3e8708eb01f3c928a2b00fa1a6"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:4a9aff38a0e168c74f8f020c0a4430e7444e9754028377f84be0b9dffe55a132",
+      "from": "fgn:sha256:36cfdc3fa293b2ee43ef670cfc01df20190fe731577e3b2e7cbb00e5dc367a84",
+      "to": "fgn:sha256:d7612b701efc708314a9dce9e4b9d1cacb3e2b05fbb3008b367dfcb77b9941eb",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:12b79bf8e443a5da477d403e235a790c099987d9576b2974d0bea7447b0c0d39"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:221921099bb9e157ee852f3e5a8cfeff5a2821f4092b81e86aff3c07a494414f",
+      "from": "fgn:sha256:d7612b701efc708314a9dce9e4b9d1cacb3e2b05fbb3008b367dfcb77b9941eb",
+      "to": "fgn:sha256:091e4c213fd488513fa029400488cf689e97387d49cc75138733a6e8e997b003",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:12b79bf8e443a5da477d403e235a790c099987d9576b2974d0bea7447b0c0d39"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:af740db938411c36acf94be7ab1a3a4add7324055ff5aec77c58e147973702a2",
+      "from": "fgn:sha256:f8d5fc0ec729a5593509b201943a8b9bc2704d7fbbbbc9f3792c82d8ca6eccd6",
+      "to": "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:4663fc5da20c2b20f0673b8282bea63f11b0e8bbfb7218d7dab1f119068cb8ee"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:eb997caaf2f4033117617f5804e1557b152ee6350ced944d553a3cf08486a0d0",
+      "from": "fgn:sha256:92588c31466f7faa531f26a9f6a6e47d39032974b188b8de9a6aed52c6c49602",
+      "to": "fgn:sha256:e693c1267c41d5b379eda28726f931e42d0b09950f49fb7a11e88ecf8f8198d9",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:4663fc5da20c2b20f0673b8282bea63f11b0e8bbfb7218d7dab1f119068cb8ee"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:521e1cc4cf296288649c4f27f5c99ef2b0b7676518a4ef6040950d00928d9dff",
+      "from": "fgn:sha256:f8d5fc0ec729a5593509b201943a8b9bc2704d7fbbbbc9f3792c82d8ca6eccd6",
+      "to": "fgn:sha256:d57f34373b49bdcab6c6e6ec4bdbbd0cb7644db5cb4b512564d273ff8cb74b36",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:6a1c0663aec75d6052b962b775f039de30ddfb936bdbc6c00cf2e70ca4dab210"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:594ba3a6d8bfc65d026f9980651765ed2bcd01beb8c86a6001741983b138bfbe",
+      "from": "fgn:sha256:d57f34373b49bdcab6c6e6ec4bdbbd0cb7644db5cb4b512564d273ff8cb74b36",
+      "to": "fgn:sha256:d3151fffc6567747f7aea2608af33cae72c29206259fe86deebc14f966ff06b2",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:6a1c0663aec75d6052b962b775f039de30ddfb936bdbc6c00cf2e70ca4dab210"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:ae6a4044ce86a8f5ded8d5252c113d48742421400284340067d1eff774e8a4a1",
+      "from": "fgn:sha256:7c5396626a599bc80aecc1e15b2de9542652f861f1e438444288b34a0de7d7b6",
+      "to": "fgn:sha256:cac4b6249b0190736149c079cafb7055536d3026e24a9886c146452188c6fe6d",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:681c62be03c6a855e39643a59d77665ee56586e5f054227e837b23d4b519c462"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:c2ea8c9af3877d4e9cd856afb5233c2246972f5b7a2b1246c75f04bf35fd25e6",
+      "from": "fgn:sha256:cac4b6249b0190736149c079cafb7055536d3026e24a9886c146452188c6fe6d",
+      "to": "fgn:sha256:f60d0c32540e59f3bc41a3d518ec90cd0fce727e37b70600754245dd5c129e22",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:681c62be03c6a855e39643a59d77665ee56586e5f054227e837b23d4b519c462"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:4112711800551de5a18d53e21927d2a5fb6186c9495f253816d90983e3034428",
+      "from": "fgn:sha256:4d38c44bf4ea7e0c237d2f96448037727f73e01cb0bce120f6c4d90291a530df",
+      "to": "fgn:sha256:f2845d3e89a83795cf3a0e5df0c5bc8f6c02ba53f1e46a4f5133c462e144816a",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:91b71f92167bd4c4050db8d739166a06f7fe75e2e9197db22b6c3c8a8298e6ca"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:35790eebbd15e90a86585f114fd06d57db2f1c307b1913e665a0892f21c6a7e4",
+      "from": "fgn:sha256:f2845d3e89a83795cf3a0e5df0c5bc8f6c02ba53f1e46a4f5133c462e144816a",
+      "to": "fgn:sha256:bb2b2e9de876297cc70151b5754fe71b05f19686ed2c8cfd1b2342278c48f5de",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:91b71f92167bd4c4050db8d739166a06f7fe75e2e9197db22b6c3c8a8298e6ca"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:86a555f98537bbb7f31f4cb8ad4aede1afd944d2e3d77a3a42600f2c3e89f730",
+      "from": "fgn:sha256:4afddb9787f0701f81269c35d331107fdfc42a5b1c21aa2136a02cee3fb3ac4c",
+      "to": "fgn:sha256:e1c3c53cc4a11209c9777361a39c94a953e0f63d93be78d9a007a57afd758b98",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dc6942bea2030587d4087c38d40130a076501f769c4411b617a9c71f444f351e"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:aa3b58c9efb03133a1f202f34a7fcaf0c2350ca1fd7d1c658228ea007ce4922a",
+      "from": "fgn:sha256:e1c3c53cc4a11209c9777361a39c94a953e0f63d93be78d9a007a57afd758b98",
+      "to": "fgn:sha256:5fe8199e4b6ef8f4e9a0a74de65bd48c55e5da3953d8663e2658a59270412a01",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:dc6942bea2030587d4087c38d40130a076501f769c4411b617a9c71f444f351e"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:d94306001070dd3deafe7c4e59c0b4e4d15954d61a65050b3b6e492cce70b753",
+      "from": "fgn:sha256:5dd4a9c6a2a9eda2db47d8a7ebe8aaa35ebc4d778785a076c25eff32440f231b",
+      "to": "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec",
+      "verb": "connects",
+      "qualifier": "observed PR head branch",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fcaa153a5ae83c51d2418d2ab3eb2ecb87d434ebf61b9516db0822ca21bbc52d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:aff4227f0eaa033eb688ffa913a978737543a90d3fb1aa8adf35c30c3eda0c48",
+      "from": "fgn:sha256:a39899d018f7baf73fe3f31e0cb48567021973f65333c3aca78682e1eb5527ec",
+      "to": "fgn:sha256:0dc346bc39d90bca54f765c72cd72af1da500a9f9f9cc96907f6cbdc50b34947",
+      "verb": "connects",
+      "qualifier": "pull request references this exact branch head",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fcaa153a5ae83c51d2418d2ab3eb2ecb87d434ebf61b9516db0822ca21bbc52d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:30df8a5438e9566f0f65b58a35cf3846d7b0eb30ff1a794b2c8fc5ecb3ea477a",
+      "from": "fgn:sha256:91e62626e92732693a7c5d7aecb1d27827e76432ad5b080e55a7037d0698efaf",
+      "to": "fgn:sha256:9e93249e13435d928e5c82b65d63f5bac202fd2926d6a982edd9192bfefa840c",
+      "verb": "connects",
+      "qualifier": "issue belongs to repository at observation",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ed28b9145dddb368401449f484a211bc8717204377b8810e107fa8022931235f"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:bad7be049cbc27bcef1aa29be9678b7db9d13bfa8396c649a14d67334c1d2025",
+      "from": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "to": "fgn:sha256:acb0d27ce54a217d1fbc989f4585d8ae26cc665c82387eed28f8d74c442f40b9",
+      "verb": "connects",
+      "qualifier": "issue belongs to repository at observation",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:94f37f674249525feacced93f26af4390d7b3227fe7858c4d5d4956dd322cbd2"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:bc1779d880e0e6e3cc47fc3fe0a89d3bcd44d48b3083536d56feb226e36d64d9",
+      "from": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "to": "fgn:sha256:776461821d578c7d5211533fc9a69d13e37701bb8bf5cba9af6ee45c15a756bd",
+      "verb": "connects",
+      "qualifier": "issue belongs to repository at observation",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:9d2a156935c53479bec93b927dfa73a28b8fddd73b165d360d031cf0fdf9e62f"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:ac4381ea69ebba5f4641808129183e63d6fecd6229092015f8a2ec81cca2f74b",
+      "from": "fgn:sha256:f07a326f2ae4ab91ba14175186a46e7eac8e8cb0c35a8a7fda8032833c27ed0c",
+      "to": "fgn:sha256:fa4fc5f4c7185c860ba2255678fc4a59571df2b1326bd667e02a009a6e83cabc",
+      "verb": "connects",
+      "qualifier": "issue belongs to repository at observation",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2a234288fdb6e03f8eb0b2d46ad672ab12b8bea0b16e54391eb07bb700cf3ff7"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:0c892ec0aebe6cf234dc2e0c8e4c1486ac180b0f2103f86a5f1283f464801079",
+      "from": "fgn:sha256:6244e2f39babd0b5eda29757b14936c8db8072f8171fdbb5eb0162ef5ea29e47",
+      "to": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "verb": "connects",
+      "qualifier": "declared upstream contract (not runtime proof)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:facb55f09e20226dfec78c401280ee260468e24ce532cba6641cdb916a000241"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:176f296db634786746f61a1101c53678ad4b704fef43ee4e8ace7b19884c738b",
+      "from": "fgn:sha256:f99e9ca8ba2b861ced3f3936630bea74c7960939b77c19c02010001656ff0e3c",
+      "to": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "verb": "connects",
+      "qualifier": "declared upstream contract (not runtime proof)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:817266d09d7b40eaae12f72300af820be6f91d31418c02aead40d909f0eab4b1"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:504de3a463ceede06bdb374507fda89a368ae8dbe00fe6d57787e864d9d214ec",
+      "from": "fgn:sha256:e7ffb5eadb037eda95b3ac54a2e48a4eafdae32dde3f5bf468b28f9408b6f481",
+      "to": "fgn:sha256:b1bf3707e87e3b8a6f755932ce3feccd7ab8bbc2e4f84befebd9e94cbd0ac9b0",
+      "verb": "connects",
+      "qualifier": "declared stage projection (not runtime proof)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:a7549681301bdcccfdd453574ee6194c728655c97b19bbd2ebd4fff320eb8306"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:1b36866c7abdd263cc88ed023fdd24e8fb2448e164118dddf5e8cdd5189c338f",
+      "from": "fgn:sha256:1b69f38a6a18e443a41db31e2f717132126e0c58e0d22dbca643efa4d65b4b47",
+      "to": "fgn:sha256:299401135d5fe7c12cc64abccfa2744a547b0760a9364e96f57cf7f2ec725e66",
+      "verb": "connects",
+      "qualifier": "declared sibling appliance (not runtime proof)",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:6c8eb67a037ba84aca7500a2b49905a6ac33c56d0388992fade56713658fd0be"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:321865bb18a01d38068a1f9ac075d7c45e422f82468dbd0940b1baa18bc068ea",
+      "from": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "to": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "verb": "connects",
+      "qualifier": "workbench registry is a visible territory",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:49705450edd398360f6479e3653540212ceb1b3bd402a5e7e4f1cbe6738aa6b1"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:51bfe1e3b32b33194772d075ff0ef93f8dd66ae405110838fca1d0204be2b07b",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:4892a4eaa4431a5f1c6593d4a8a3426592359890e9521d75bfb5c4b1cff26c11",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:39ee2e27c40689e90529c0f65b7ed8addd34df44a360a0bc4db7fc1bd2eb964a"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:390cc6f65e9f9c7ca333ca11cfe25934cfb4774147d1dc2c53459e9b4cbd38ef",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:02ff15c82d4f9de258e095dffb713a15487aadd1b9f5aae6db4e0ff4a1ee4864",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:aa5f00b97fa645cc4977d7b1f733991ff27b04a1ce92048ad1a61c21eda7032d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:7a1098cba30c0e22beb3b47a27582d50907a9f4084a5020ef108138e629d57d8",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:054379bcf29a65e07dacd8b29d580bb05277abf78886f259c61b439043a3f60b",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c5cc019419534ad4855dd9cb1975ad6792d6e89c8f644a6633357a229ac599fc"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:bbcf475a50f3a81b65f8c7b036d692cedac675421ce95e8c0622a5bd3349b76c",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:16dad78d6a36eee13938a58df88de87754f4d4c273245f14dfa20c22e701ae15",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:06a73daffa86cbebc963c77109eb85c401ea826498070955f6595f63ba4b02ba"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:e4478dcdc8285773b9ba24b6eca43dcf70ff85969b15e44dadcbc3a2f249d3da",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:aaaf85cd79c988bf18381a233400293ddebfdbf2385578c57e0d421f4e44058a",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:63d730465ce62f245a1c6bff20c6234bf70077f24efe17c379762f8cb4045802"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:8d4872280a57d2cbb751d151398ea5284c82704fa445f53f54bc00886b599ab3",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:d38d3c9415a96a3d726fdc46d063418844e42893e91c55bbb62e5af650e75d14",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:07f3c53cd617555a40880b56d162275bcfe16ded18fda18085c19c158c301891"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:fd3720376bf6bb40fb218adadf6d6ce61163710c588ff50aa3ad4089c346dd74",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:3de38f5e65e7060d5a784be1d3dfe92c2dcc55fb76a241bb213df2a65684a38b",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:5935d7a12d37355891cd1c9d23843350f7be2d6ed04b46f0c66c5fd92283723a"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:34100f29c7365a59a8089a4aac0549a03f0713e6d5f3ced042cf5c9c01dac5ed",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:badabe2b46b7d431854dbe83cd93e4499977594cb575793539a0328de1d8db4a",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c51fb4f57d9a68363d347f865cae3ccc8f8c49aa33e9e6e5095ec057e4a8342a"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:404f06a9e18a8d2fed57c2835b7a18864570f7b0ee159d5baec028b0f8ffa77a",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:bc6ba60223eba47b3ce6b3dfee0dc44501312e82e7a6813d3cf1fcad95c7d44c",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:fc21c9d7815be708e229291e7d463827e32e3b81dbf39ab967854716a8f1fe09"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:8a7a03f9a0cab531134936e76e826552c35f512b935d9e2d16a99156bd8965d5",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:0f7e49bd5aecef55e912d3f24c77fef981b124f5a15340408270df4f60c3f487",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c953dc66969ea8d4a2711fb82b9adab35fa4600e5dfb4351d91338098e8936a9"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:4662cd93f1721346a98675366f6936a618c282e7a0674084fb1c804bb8967c29",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:2dc0ded211da37751e880a8edf21559c83a654b1d6f66b772835c05c3c8bbd0b",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:be2dd8412d8d0e0e986847db6d66923da18991ad30e97c20f0ee4deb9364317b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:c643797bcfad4d6f623b87242aaa448a2a08f549f4412ef418c84fd329c79567",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:ac3c4dd2d42581b97500db54502bd0b3e08b36b40cdb7e07038493830524eda9",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:a525922a18cf2a0969e88b037208c621ed381f6f1537b0bd9f9a2601b2decfe9"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:9845619c1e631c1b19adb947e3eeba1ae71f7491b494a7bafd528a6d19ee4ae2",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:b8461f4477e191ad2966a47aea64cced4bd68ded5e8b61bcbacfd63da0557ef8",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3fc46923b71d5ba181234eaf38203218596f567848722e6832906c0ccc18c6b8"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:657e0d020b3cf648bd5487f923b70539c221fae5eecb2dbcf1f978ffe8da264a",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:e56f7aab9e475b76a05ca4baf704c776e4e540c9520ec4b0dcd32958af173942",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:1dd8e71859ec85f67449d2702bf5a68979e210b1314ea23569f2b3387fd8ae3c"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:05e07dc451017af16d4ef4818d247430a336626ed21d14e3c53a5b1488a64529",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:95c7eecb5b7917ae2acc5baf46c06111208874954849390cd342be61bd41feb0",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:52a164dab1eaa1d5b9017d62fa7a7f3f51eb3b22a6c2ae9b178de9f1d1274c93"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:0eee7ce52d13c68e7a375aa332d5a0ee6d03d470cd706b1f8b045192cf9917b6",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:dac7f1af678f556dd5acfe3e78fcf464bdd6daf8836129763e60c0cd43ce0449",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:436c8dbc067f0a00af700da8ad99aea21854b2add05f78daa0436bf3396a5221"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:e2b5d117acf10790fc5bd9a9f78251ee9d91c96a6f2f8f1d72a500675c59c160",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:377e480fd525bbf27ac96a514550986fe790bfd12178bf57e22ef15cb38b26a5",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ca9f4d5de2a018e0d4748aad3fd30570776f8c0ce13c2c22998e2ebcbeaae58b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:7ad9b47d77d4433ebfa89a53fc359df23f4961835b2506cc005faf8ae77e8920",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:ff250ec8cc4940f0a10cb6cfc3529775f69adc26af787d8a74b647a52d2d7247",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:8248868dbddc0891d616d26455dfe0d48927ccd8e9472c1300d82e08a2e73222"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:ed69560186fff8bb56f8bc6ee1b38e9056ced600b9faba3066a83821ca4fadf5",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:c7077f5f91c4e684ca62187d650cf67ef058f094ce5556be35c9f26496b384d9",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:b75758003c51b7f032e4d7a7d41785724be87597fafbd9719699eae623c3ad8d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:c890c5946ed2d76092833f106d9481cfb8c59e93ba159840285efc7c668933df",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:cf275dc5f3475983d92aac22b45a8a15786a5d67160306ce86b426ad38334fa1",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:f1c4287a5c412374791abce53db73e1c476d194c57b023abb069cf6fbd05fb3a"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:18a66e1908f8b844f1e3e0692ea95c23018b4efbdecb1f196d58d29396f2f0be",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:8894b2060c259c3ab3fea37832a5b8c864a9bc05ddd21bb50b4ba51cf5ab18f3",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:2aa4fcf8d8f69a52c8d0ee249d9e9b0c167e2c0a3cf2158494e3f457fdefecbc"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:b3e947eaaf5fa28585a3e2014f9233f50e82bfd8bb5534b9514909d04aef5139",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:5e641dbe72715dbe016d15d6772485843a6f2566cdd4d0b18e3e937b4c154b92",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:7ec9a54edb45573e7c29dc3f96f08bfaadc71b1767cc19106b362f067ea64fff"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:0456596873f626ebd6dcc556339ec0bad980bdda7c718f9f27181161458f086f",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:41bccd88ffba554ce34fd1b8c9d889fb724e4153df42df8de356413ced71527b",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:26f6fb2f449250b197dcceeb65bab6fdcd7d8665840ea3ec4af0b356871fd84c"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:deb493e71a855ee2b0cfc151bf8e89cf37e4834e6f16f82d3c5cc74b60c9ff92",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:5188d5b6bc5d796942868d80619cb23b668c12e277cf659b8869c5437d6de19e",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3203a153f2c7a8b7a7fb397d962705c45565862b377118d76527421e6991ec04"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:f1a334c9c522e943109bbc27a0e3a5063a4a308f146bc1627c7cd0aa7a2e62c6",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:014a8c0e0200e6abea3df4fcfee8960e6a4bb209fc9c1cd1273e222158b2f186",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:4f2be291704db0745a9e3c03fb572baee3a13d3c7b23593347cbb485603fa50e"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:182b2b988e1b0751a728269b609ced9423d6b102f6dae36f8ad419a36573503b",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:7fd6aead9a86172a6f9181f1f9a58f73dc02a446512ac2b73be2e8304a47761a",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:19d1aa63aa8ac75681f44edc9d37667622553c5ba1411a97f4f5496570ed7ab0"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:34aecb877baaf9e238058769e4a628ce825f8a50e64dce55b71e3ab03c6d88fe",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:c9a71d434acca6d342cb7dc8086c7b9736826b963681a2db0cff25a25cced26f",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:a7807acec9d3040880ac435eeb8af412842ae4a3224a6025ba5cf670b024ad1d"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:bf33854373d1173bd08055ca18c63df28a92bd8012f3de631193d86523dec2b0",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:4268c80d719e3b6b595201afb2072623faa928f6f4ffe7d0b912a81064be6221",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:c439373ce8944c37af55122c29389caec0a3988db966996540d11869a54fd279"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:0fe3e8484879055f480293713406ee995695e24b94a838b81fa25ff4d6126b4e",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:dcea914d4822d57bb25c8ac49e89833f44bd4a11e17efcb7397de870a61def5d",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:1eb2ab8bf4a394b553e9ebd590cda2e2bbfb9237e532b72ee86a9dd0e7ed48f6"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:a096fe87101bfb2034bbcd4b3370152ea0250a7ffd478617986f3d60645777ea",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:66d60bb9f19ba80795fd8d50e41260a796c8898371374040871c07bf4d58a8ac",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:0ed94b7657687407ecaaa371aa5ab9613369598e7d4a27e7c0506216e40eb0b5"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:edfb6e44963e282be1d62cf9680dca4e132be5af2f2fbd39bb6ea9737b736e92",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:15c0bba6690daf7a25be08803b3b4ea63f91715f8d243e37cce3f8fb5db7aa91",
+      "verb": "connects",
+      "qualifier": "registry candidate; not an installed capability",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:3b577c4df62257b77c21890c14da99ad7b73694e1c06f1b2e4d94bf596d56615"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:deb0628b55115a41003bb6cc6a201091b7fd9f681b74ddda221efcf41e1cdc9e",
+      "from": "fgn:sha256:165e521c835a4d8aed1f4d943785685a51d1aaa89ca635226ab950236a159270",
+      "to": "fgn:sha256:76f98d97a07c7db5506d6a60f7ce5d0330e775e1478eb1b455a4fbcf8e497fbb",
+      "verb": "connects",
+      "qualifier": "native validator and traversal available locally",
+      "status": "tested",
+      "source_ids": [
+        "fgs:sha256:e0987e4b38f31f7c9837dd5683f771f7df223423c8dbe6596ef6cc76d9f7a1c3"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:93117de368d854a3a073b328513f6ecb0d0958c06a191cf05e03aeec2aff5b06",
+      "from": "fgn:sha256:8327727a0e8926fd4a51cbbedd92cea54e37e5af9308202414b69d7e85c272c4",
+      "to": "fgn:sha256:76f98d97a07c7db5506d6a60f7ce5d0330e775e1478eb1b455a4fbcf8e497fbb",
+      "verb": "connects",
+      "qualifier": "recovered native source",
+      "status": "tested",
+      "source_ids": [
+        "fgs:sha256:e0987e4b38f31f7c9837dd5683f771f7df223423c8dbe6596ef6cc76d9f7a1c3"
+      ],
+      "authority": "none"
+    }
+  ],
+  "residual_fog": [
+    "A captured open issue is not a current permission. Missing relationships are not evidence of absence."
+  ],
+  "non_imports": [
+    "No credentials, private notebooks, raw files, automatic actions, or simulated achievements."
+  ],
+  "extensions": {
+    "projection": "gamelens-001",
+    "observed_at": "2027-01-01"
+  },
+  "packet_id": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de"
+}

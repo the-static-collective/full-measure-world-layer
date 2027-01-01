@@ -1,0 +1,56 @@
+[
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "scripts/fg.py",
+    "blob": "86f0bfd66fb50badfa8219fe5093bd0513887b6f",
+    "sha256": "c7c72ef4baaad60d173877c91d68d64735960ac54039377b7171c2cdccd4688d"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "scripts/fg_core.py",
+    "blob": "bd4e75b55b91bb199de65d26bbd888662a65495d",
+    "sha256": "414ccbf8558ff6d8109c7595570822fe7ab9a93a4a3f33ba8f50830977bb26dc"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "scripts/fg_ops.py",
+    "blob": "cb80e283bb114e97e1769d149a2c52b8f79ae3a3",
+    "sha256": "2310d428f64474d4a2c100c7d5bd3be7980d8147518a5827c178a2909b7d238e"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "tests/test_fg.py",
+    "blob": "4367e72a679fd43465442788a490295f1817f2ee",
+    "sha256": "9f45a44c0cee83ddc9e5e844b8bc15e5dd3712b3ddda3f7df262b1d2df4e091a"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "specimens/wav-space-v0.public.json",
+    "blob": "435a4d937f3b20eed3e5327eda583ab536c08829",
+    "sha256": "6d53949241be9a2943a52b6f907615f0d3a1800c498d23f6e34717cdaa651892"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "specimens/bandcamp-pressure-v0.public.json",
+    "blob": "5847d644cddb3aad20664778ac7fce5ffe29c892",
+    "sha256": "e353757cf410b5693c32741c0528c24f3fa31e788bfe09db144359f9d42af39b"
+  },
+  {
+    "repo": "free-graph",
+    "commit": "5164ecd36e2456e360daa28c659d5d75d241aa39",
+    "path": "docs/contract-v0.md",
+    "blob": "462af5fcfbc5d4955482d1ac65b39d629753b627",
+    "sha256": "2f7791381130098adda48a35e43e85bcdfd9246b5f993d1011de1a2a8fa10ba5"
+  },
+  {
+    "repo": "Home 014 inherited IDGAF native source",
+    "path": "donors/idgaf.js",
+    "sha256": "af29f856671c2d9e91eff4737a851a62837a62e46896dd1cb45ad8967e0d7a78"
+  }
+]
