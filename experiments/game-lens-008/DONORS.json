@@ -1,0 +1,9 @@
+{
+  "source": "Home 021 exact inherited Guild donor; donor world and tests unchanged",
+  "sha256": {
+    "guild.py": "2e6e98f9fce6c1db64db024a7a56c6142fbe413262df57b1260b8b06cf443a1d",
+    "idgaf.js": "af29f856671c2d9e91eff4737a851a62837a62e46896dd1cb45ad8967e0d7a78",
+    "test_guild.py": "a5fb2a6486bd5478c3fb10c53db53d74acd08c7ba911834d331b6104769b9548",
+    "world.json": "68c088c9c54b6477e0dea0d87823023388dd9a22e4a8b2bfc9c233fdb947cd56"
+  }
+}

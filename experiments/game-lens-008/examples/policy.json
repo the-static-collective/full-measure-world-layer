@@ -1,0 +1,1 @@
+{"schema":"hunt-party/v1","party":[{"id":"scout","skill":"scout","rules":["unlock","cheap","any"]},{"id":"smith","skill":"smith","rules":["unlock","cheap","any"]},{"id":"warden","skill":"warden","rules":["boss","unlock","cheap","any"]}],"max_effort":5}

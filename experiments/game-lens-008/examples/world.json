@@ -1,0 +1,100 @@
+{
+  "schema": "reclamation.guild-world/v1",
+  "title": "The Deep Archive",
+  "mission": "Synthetic local instrument qualification; no real human action or external effects.",
+  "districts": [
+    {
+      "id": "deep",
+      "title": "The Deep Archive",
+      "place": "Offline rehearsal",
+      "description": "Earn the actual means of reconstruction."
+    }
+  ],
+  "context": [
+    {
+      "kind": "PROPOSAL",
+      "claim": "Synthetic test fixtures only",
+      "source": "fixture"
+    }
+  ],
+  "quests": [
+    {
+      "id": "mark-source",
+      "district": "deep",
+      "title": "I \u00b7 The Lost Leaf",
+      "kind": "compute",
+      "skill": "scout",
+      "requires": [],
+      "goal": "Recover fixture identity",
+      "acceptance": "Exact bytes and expected count",
+      "effort": 1
+    },
+    {
+      "id": "mark-sha",
+      "district": "deep",
+      "title": "II \u00b7 The Lantern",
+      "kind": "compute",
+      "skill": "smith",
+      "requires": [
+        "mark-source"
+      ],
+      "goal": "Construct a content-addressed manifest",
+      "acceptance": "SHA-256 matches independently recomputed values",
+      "effort": 2
+    },
+    {
+      "id": "mark-guard",
+      "district": "deep",
+      "title": "III \u00b7 The False Door",
+      "kind": "compute",
+      "skill": "warden",
+      "requires": [
+        "mark-sha"
+      ],
+      "goal": "Reject malformed and corrupted material",
+      "acceptance": "Clean accepts; altered specimen refuses",
+      "effort": 2
+    },
+    {
+      "id": "mark-portable",
+      "district": "deep",
+      "title": "IV \u00b7 The Wandering Shrine",
+      "kind": "compute",
+      "skill": "smith",
+      "requires": [
+        "mark-sha",
+        "mark-guard"
+      ],
+      "goal": "Pack reusable verifier and manifest",
+      "acceptance": "Cold extract in fresh directory; preserve source",
+      "effort": 3
+    },
+    {
+      "id": "mark-boss",
+      "district": "deep",
+      "title": "V \u00b7 The Drowned Archive",
+      "kind": "compute",
+      "skill": "warden",
+      "requires": [
+        "mark-portable",
+        "mark-guard"
+      ],
+      "goal": "Recover after predecessor removal and refuse a corrupted descendant",
+      "acceptance": "Cold replay in fresh directory, independent verification, wrong bytes rejected",
+      "effort": 5
+    },
+    {
+      "id": "mark-field",
+      "district": "deep",
+      "title": "VI \u00b7 Beyond the Archive",
+      "kind": "human",
+      "skill": "steward",
+      "requires": [
+        "mark-boss"
+      ],
+      "goal": "Select an authorized real-life candidate for a separate trial",
+      "acceptance": "Actual owner observation and witness; never simulated",
+      "effort": 1
+    }
+  ]
+}
