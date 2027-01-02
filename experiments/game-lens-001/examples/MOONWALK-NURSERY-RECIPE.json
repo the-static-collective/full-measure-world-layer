@@ -1,0 +1,42 @@
+{
+  "schema": "game-lens.campaign/v1",
+  "name": "Moonwalk: the world already here · seed 220100",
+  "premise": "Deterministic rule variation. A replayable route is an exploration witness, not a completed real task.",
+  "theme": "astral",
+  "stages": [
+    {
+      "key": "s1",
+      "name": "Recover the instruments",
+      "mode": "chart",
+      "kind": "tool",
+      "status": "any",
+      "goal": 5,
+      "after": []
+    },
+    {
+      "key": "s2",
+      "name": "Survey the orchard",
+      "mode": "collect",
+      "kind": "branch",
+      "status": "any",
+      "goal": 2,
+      "after": []
+    },
+    {
+      "key": "s3",
+      "name": "Cross the known sky",
+      "mode": "tend",
+      "kind": "pull-request",
+      "status": "any",
+      "goal": 5,
+      "after": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "parents": [
+    "campaign:sha256:1c217a10e2330455a6b3c1ce2b5aa18428c9bcce6e9b70bd05ce99d559232de0"
+  ],
+  "id": "campaign:sha256:b6e03d20865a9bf0ba7d946220591c516707f43480774c8d3261cda0ee843de8"
+}

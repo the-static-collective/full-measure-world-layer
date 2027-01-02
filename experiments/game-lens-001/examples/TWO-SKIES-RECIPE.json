@@ -1,0 +1,59 @@
+{
+  "schema": "game-lens.expedition/v1",
+  "name": "The Two Skies",
+  "premise": "Find evidence in your first world, then cross into a separately admitted world. No source graph is joined.",
+  "slots": [
+    {
+      "key": "w1",
+      "name": "Departure",
+      "after": [],
+      "campaign": {
+        "schema": "game-lens.campaign/v1",
+        "name": "First signal",
+        "premise": "Inspect two distinct source objects.",
+        "theme": "astral",
+        "stages": [
+          {
+            "key": "s1",
+            "name": "Recover two signs",
+            "mode": "collect",
+            "kind": "any",
+            "status": "any",
+            "goal": 2,
+            "after": []
+          }
+        ],
+        "parents": [],
+        "id": "campaign:sha256:1df45130edaf1cb52e5e7cebaa4272bef7b52bd334b8f7600b4e214cb74ae26a"
+      }
+    },
+    {
+      "key": "w2",
+      "name": "Neighbor universe",
+      "after": [
+        "w1"
+      ],
+      "campaign": {
+        "schema": "game-lens.campaign/v1",
+        "name": "Neighbor sky",
+        "premise": "Travel only through observed connected links.",
+        "theme": "verdant",
+        "stages": [
+          {
+            "key": "s1",
+            "name": "Witness a passage",
+            "mode": "chart",
+            "kind": "any",
+            "status": "any",
+            "goal": 2,
+            "after": []
+          }
+        ],
+        "parents": [],
+        "id": "campaign:sha256:8550641bdc2ad664a94dbb1acaa5fb14fc983c60c29a93a6edc72e60059f59b8"
+      }
+    }
+  ],
+  "parents": [],
+  "id": "expedition:sha256:b66ef3a80d0367a5741d909425fb2802e212b72b746cc4853b66c245ec5f8771"
+}

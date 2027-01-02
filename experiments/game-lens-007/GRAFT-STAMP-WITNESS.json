@@ -1,0 +1,53 @@
+{
+  "schema": "graft030.visual-grammar-evaluation.v0",
+  "status": "HELD_VISUAL_OPERATOR",
+  "gap_sha256": "77ecb0655285c9a313b2c24948535a644d2016e5dee2d0e01db3d8be675e8619",
+  "grammar": "SMALL_PALETTE_RIGID_TRANSLATION_WITH_REMOVAL_V0",
+  "candidates_tried": 3,
+  "rejected": [
+    {
+      "mode": "copy",
+      "source_sha256": "df1e6ea6a9ad2c80b905e95f577756b5a1b7e8a74b6254c6fd201b66450e7039",
+      "failures": [
+        "train:0",
+        "train:1",
+        "train:2",
+        "selection:0",
+        "selection:1",
+        "selection:2"
+      ]
+    },
+    {
+      "mode": "recolor",
+      "source_sha256": "6d4e174623ec57c2d26173580fec1a26860279f838b9a06359af5f4dbbc07a7a",
+      "failures": [
+        "train:0",
+        "train:1",
+        "train:2",
+        "selection:0",
+        "selection:1",
+        "selection:2"
+      ]
+    }
+  ],
+  "chosen": {
+    "schema": "graft030.generated-visual-rule.v0",
+    "mode": "move",
+    "grammar": "SMALL_PALETTE_RIGID_TRANSLATION_WITH_REMOVAL_V0",
+    "source": "const MODE=\"move\";\n// Pure GRAFT-030 generated visual operator: finite pixel-grammar program.\nexport function execute(request){\n const fail=(status)=>({status,frame:null});\n if(!request||typeof request!=='object'||!Array.isArray(request.rows)||\n    request.rows.length<3||request.rows.length>16||\n    request.rows.some(r=>typeof r!=='string'||r.length!==request.rows[0].length||\n      r.length<3||r.length>16||/[^.R#]/.test(r))||\n    !Array.isArray(request.delta)||request.delta.length!==2||\n    request.delta.some(n=>!Number.isInteger(n))||\n    Math.abs(request.delta[0])+Math.abs(request.delta[1])!==1)\n   return fail('HOLD_BAD_FRAME_OR_ACTION');\n const rows=request.rows, width=rows[0].length,height=rows.length;\n const red=[];\n for(let y=0;y<height;y++)for(let x=0;x<width;x++)\n   if(rows[y][x]==='R')red.push([x,y]);\n if(red.length!==4)return fail('HOLD_NOT_ONE_2X2_OBJECT');\n const left=Math.min(...red.map(x=>x[0])), top=Math.min(...red.map(x=>x[1]));\n if(!red.every(([x,y])=>x>=left&&x<=left+1&&y>=top&&y<=top+1))\n   return fail('HOLD_NOT_ONE_2X2_OBJECT');\n const [dx,dy]=request.delta;\n const destination=red.map(([x,y])=>[x+dx,y+dy]);\n if(destination.some(([x,y])=>x<0||y<0||x>=width||y>=height))\n   return fail('HOLD_OUTSIDE_IMAGE');\n if(destination.some(([x,y])=>rows[y][x]==='#'))\n   return fail('HOLD_OBSTACLE');\n let cells=rows.map(r=>r.split(''));\n if(MODE==='move'){\n   for(const [x,y] of red)cells[y][x]='.';\n   for(const [x,y] of destination)cells[y][x]='R';\n }else if(MODE==='copy'){\n   for(const [x,y] of destination)cells[y][x]='R';\n }else if(MODE==='recolor'){\n   for(const [x,y] of red)cells[y][x]='.';\n   for(const [x,y] of destination)cells[y][x]='#';\n }else return fail('HOLD_UNKNOWN_GENERATED_MODE');\n return {status:'PROPOSED_FRAME',frame:cells.map(r=>r.join(''))};\n}\n",
+    "source_sha256": "493ecef0320408eed87ec4e9e56c3960f2b6a168caafaa050a22d003f0e5ebe6",
+    "implementation": "DECLARED_FINITE_IMAGE_EFFECT_TEMPLATE",
+    "installed": false,
+    "network_authority": "NONE"
+  },
+  "training_count": 3,
+  "selection_count": 3,
+  "negative_count": 3,
+  "no_real_images_contacted": true,
+  "live_requests": 0,
+  "external_actions": 0,
+  "automatic_install": false,
+  "owner_signoff": false,
+  "fair_classical_raster_search_can_match": true,
+  "content_sha256": "57415804a0b6f5c38e8864c3fbb8e325381059546222889577131545a04d419d"
+}

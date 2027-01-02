@@ -1,0 +1,62 @@
+[
+  {
+    "package": "phaser",
+    "version": "3.90.0",
+    "declared_license": "MIT",
+    "license_note": "See included license text.",
+    "integrity": "sha512-/cziz/5ZIn02uDkC9RzN8VF9x3Gs3XdFFf9nkiMEQT3p7hQlWuyjy4QWosU802qqno2YSLn2BfqwOKLv/sSVfQ==",
+    "resolved": "https://registry.npmjs.org/phaser/-/phaser-3.90.0.tgz",
+    "file": "phaser.js",
+    "sha256": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7",
+    "license": "phaser-LICENSE.txt",
+    "license_sha256": "080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134"
+  },
+  {
+    "package": "kaplay",
+    "version": "3001.0.19",
+    "declared_license": "MIT",
+    "license_note": "Additional machine-learning restrictions in actual license; source-available, not unqualified MIT.",
+    "integrity": "sha512-T8GdXGXvgv/vbYVA1lcHzuDNVhp3juOJJE8OZs0vR5MdGNElBvANEeTSnqAAhJpSXtNxpeNy29pqkok3RnXKtg==",
+    "resolved": "https://registry.npmjs.org/kaplay/-/kaplay-3001.0.19.tgz",
+    "file": "kaplay.js",
+    "sha256": "88a946eafc4161f83505449d830b87c7bc15822bb0dae8ce03b2437506ef4a4b",
+    "license": "kaplay-LICENSE.txt",
+    "license_sha256": "04548e9fae3b077ce4db0c58163a3f35da5ca561779cda7626bf84e389e81dd6"
+  },
+  {
+    "package": "boardgame.io",
+    "version": "0.50.2",
+    "declared_license": "MIT",
+    "license_note": "See included license text.",
+    "integrity": "sha512-oEcgtiDidTk2Mvweg3issGxOxMwOTTPlkHMoLexQ0LTQJXl60P3vA026SLYy313nrHM6s/vK7qE7TavMFxyC0g==",
+    "resolved": "https://registry.npmjs.org/boardgame.io/-/boardgame.io-0.50.2.tgz",
+    "file": "boardgame.js",
+    "sha256": "9902b3dfd7edd2a77d389cf90a555005d2e8cbd541026204d55033ca42bdd226",
+    "license": "boardgame.io-LICENSE.txt",
+    "license_sha256": "516bc5dc1560ba43d2097b5f9b4029a23d073ac7feaa94979ac011f4f959620c"
+  },
+  {
+    "package": "wavefunctioncollapse",
+    "version": "2.1.0",
+    "declared_license": "MIT",
+    "license_note": "See included license text.",
+    "integrity": "sha512-GclizlVcMKyS2POsjrKb8sHy//NXJj3EI7957Wa+f97DtiNOsj773CzftCo59Hylvb/RBefrqtv4k0pOFfS71g==",
+    "resolved": "https://registry.npmjs.org/wavefunctioncollapse/-/wavefunctioncollapse-2.1.0.tgz",
+    "file": "wfc.js",
+    "sha256": "c2854ae0214029ff1a1466cab4e58c1212752f7cb1584179d1e0d5714e84431e",
+    "license": "wavefunctioncollapse-LICENSE.txt",
+    "license_sha256": "a4600358bab70a22a8f5458402e2e7faf4e7b4835ac1ed07afa4d3d2698174a7"
+  },
+  {
+    "package": "@dimforge/rapier2d-compat",
+    "version": "0.19.3",
+    "declared_license": "Apache-2.0",
+    "license_note": "Apache-2.0 license from exact npm gitHead 0fd32c1cbbc7018af36f09b190c16ce72fbb9301; package omitted license bytes.",
+    "integrity": "sha512-5HZUgiSpu9Uba3He+4SCPVte3h2vgxcodkxWThRjd3X/zgq/Z4OyRUKpNEOsOR6AC+OfulPkkZ5asZGzRMpcwA==",
+    "resolved": "https://registry.npmjs.org/@dimforge/rapier2d-compat/-/rapier2d-compat-0.19.3.tgz",
+    "file": "rapier.js",
+    "sha256": "69a06f568581cfc7777a116ad589b2a6d4efd77f5647d6007796ddb114b4ec2d",
+    "license": "rapier-LICENSE.txt",
+    "license_sha256": "4c05555705e3efde601fb1252ae48f1d63992af8a8fb8947745b7fa834e8f519"
+  }
+]

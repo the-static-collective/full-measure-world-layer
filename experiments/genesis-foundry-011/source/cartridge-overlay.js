@@ -1,0 +1,7 @@
+(async function(){'use strict';
+const c=await Genesis.admit(window.GENESIS_CAPSULE),cap=c.capsule,$=id=>document.getElementById(id);
+function render(){if(!window.ForgeGame?.ready())return;try{let s=Genesis.restore(c,ForgeGame.getState()),action=$('targets').value;GenesisMap.map($('genesis-map'),cap,s,action);let l=Genesis.ledger(c,s);GenesisMap.table($('genesis-eco'),l.resources,[['resource','Virtual units'],['initial','Birth stock'],['remaining','Cache'],['carried','Carried'],['installed','Installed'],['ornament','Ornament']]);$('genesis-proof').textContent='Generated geography · '+cap.geography.sites.length+' sites · '+cap.geography.roads.length+' roads · Virtual conservation checked.'}catch(e){$('genesis-proof').textContent='Projection refused: '+e.message}}
+const observer=new MutationObserver(render);observer.observe($('count'),{childList:true,subtree:true,characterData:true});$('targets').addEventListener('change',render);
+let tries=0;const interval=setInterval(()=>{if(window.ForgeGame?.ready()||++tries>100){clearInterval(interval);render()}},100);
+$('genesis-export').onclick=()=>{let u=URL.createObjectURL(new Blob([JSON.stringify(cap,null,2)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='GENESIS-CAPSULE.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+})().catch(e=>{document.getElementById('genesis-proof').textContent='Genesis capsule refused: '+e.message});

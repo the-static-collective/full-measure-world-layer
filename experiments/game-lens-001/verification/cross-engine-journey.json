@@ -1,0 +1,80 @@
+{
+  "schema": "reclamation.multiverse/v1",
+  "recipe": "expedition:sha256:b66ef3a80d0367a5741d909425fb2802e212b72b746cc4853b66c245ec5f8771",
+  "bindings": {
+    "w1": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+    "w2": "fgp:sha256:70b191e449e117ad85f514a4e81e1814fd478cd6cb8817c92fae94723934ffd5"
+  },
+  "worlds": {
+    "w1": {
+      "schema": "reclamation.lens-campaign/v1",
+      "world": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+      "recipe": "campaign:sha256:1df45130edaf1cb52e5e7cebaa4272bef7b52bd334b8f7600b4e214cb74ae26a",
+      "at": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+      "marks": {
+        "s1": [
+          "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914",
+          "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979"
+        ]
+      },
+      "trail": [
+        {
+          "stage": "s1",
+          "id": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914"
+        },
+        {
+          "stage": "s1",
+          "id": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979"
+        }
+      ]
+    },
+    "w2": {
+      "schema": "reclamation.lens-campaign/v1",
+      "world": "fgp:sha256:70b191e449e117ad85f514a4e81e1814fd478cd6cb8817c92fae94723934ffd5",
+      "recipe": "campaign:sha256:8550641bdc2ad664a94dbb1acaa5fb14fc983c60c29a93a6edc72e60059f59b8",
+      "at": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f",
+      "marks": {
+        "s1": [
+          "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d",
+          "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f"
+        ]
+      },
+      "trail": [
+        {
+          "stage": "s1",
+          "id": "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d"
+        },
+        {
+          "stage": "s1",
+          "id": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f"
+        }
+      ]
+    }
+  },
+  "trail": [
+    {
+      "seat": "w1",
+      "world": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+      "stage": "s1",
+      "id": "fgn:sha256:94b48c3708a0b9be6d305d198bc80a7ad2ec3aeef06d1d23cc6d71ed94711914"
+    },
+    {
+      "seat": "w1",
+      "world": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+      "stage": "s1",
+      "id": "fgn:sha256:cbe3b103d3cfec98dbcebf3a6c1031a0c3a4e85a73f5a94dedd9813428f75979"
+    },
+    {
+      "seat": "w2",
+      "world": "fgp:sha256:70b191e449e117ad85f514a4e81e1814fd478cd6cb8817c92fae94723934ffd5",
+      "stage": "s1",
+      "id": "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d"
+    },
+    {
+      "seat": "w2",
+      "world": "fgp:sha256:70b191e449e117ad85f514a4e81e1814fd478cd6cb8817c92fae94723934ffd5",
+      "stage": "s1",
+      "id": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f"
+    }
+  ]
+}

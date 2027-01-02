@@ -1,0 +1,14 @@
+test_budget (test_party.Test.test_budget) ... ok
+test_cold (test_party.Test.test_cold) ... ok
+test_duplicate (test_party.Test.test_duplicate) ... ok
+test_human_refusal (test_party.Test.test_human_refusal) ... ok
+test_parity (test_party.Test.test_parity) ... ok
+test_partial (test_party.Test.test_partial) ... ok
+test_priority (test_party.Test.test_priority) ... ok
+test_unknown (test_party.Test.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.806s
+
+OK
+PASS concurrent claim exclusion, stale actor refusal, dependency lock, role separation, owner observation, witness confirmation, descendant admission, cold reopen and integrity refusal.

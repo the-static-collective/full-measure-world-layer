@@ -1,0 +1,614 @@
+{
+  "schema": "reclamation.guild-snapshot/v1",
+  "world": {
+    "schema": "reclamation.guild-world/v1",
+    "title": "The Deep Archive",
+    "mission": "Synthetic local instrument qualification; no real human action or external effects.",
+    "districts": [
+      {
+        "id": "deep",
+        "title": "The Deep Archive",
+        "place": "Offline rehearsal",
+        "description": "Earn the actual means of reconstruction."
+      }
+    ],
+    "context": [
+      {
+        "kind": "PROPOSAL",
+        "claim": "Synthetic test fixtures only",
+        "source": "fixture"
+      }
+    ],
+    "quests": [
+      {
+        "id": "mark-source",
+        "district": "deep",
+        "title": "I \u00b7 The Lost Leaf",
+        "kind": "compute",
+        "skill": "scout",
+        "requires": [],
+        "goal": "Recover fixture identity",
+        "acceptance": "Exact bytes and expected count",
+        "effort": 1
+      },
+      {
+        "id": "mark-sha",
+        "district": "deep",
+        "title": "II \u00b7 The Lantern",
+        "kind": "compute",
+        "skill": "smith",
+        "requires": [
+          "mark-source"
+        ],
+        "goal": "Construct a content-addressed manifest",
+        "acceptance": "SHA-256 matches independently recomputed values",
+        "effort": 2
+      },
+      {
+        "id": "mark-guard",
+        "district": "deep",
+        "title": "III \u00b7 The False Door",
+        "kind": "compute",
+        "skill": "warden",
+        "requires": [
+          "mark-sha"
+        ],
+        "goal": "Reject malformed and corrupted material",
+        "acceptance": "Clean accepts; altered specimen refuses",
+        "effort": 2
+      },
+      {
+        "id": "mark-portable",
+        "district": "deep",
+        "title": "IV \u00b7 The Wandering Shrine",
+        "kind": "compute",
+        "skill": "smith",
+        "requires": [
+          "mark-sha",
+          "mark-guard"
+        ],
+        "goal": "Pack reusable verifier and manifest",
+        "acceptance": "Cold extract in fresh directory; preserve source",
+        "effort": 3
+      },
+      {
+        "id": "mark-boss",
+        "district": "deep",
+        "title": "V \u00b7 The Drowned Archive",
+        "kind": "compute",
+        "skill": "warden",
+        "requires": [
+          "mark-portable",
+          "mark-guard"
+        ],
+        "goal": "Recover after predecessor removal and refuse a corrupted descendant",
+        "acceptance": "Cold replay in fresh directory, independent verification, wrong bytes rejected",
+        "effort": 5
+      },
+      {
+        "id": "mark-field",
+        "district": "deep",
+        "title": "VI \u00b7 Beyond the Archive",
+        "kind": "human",
+        "skill": "steward",
+        "requires": [
+          "mark-boss"
+        ],
+        "goal": "Select an authorized real-life candidate for a separate trial",
+        "acceptance": "Actual owner observation and witness; never simulated",
+        "effort": 1
+      }
+    ]
+  },
+  "agents": {
+    "scout": {
+      "name": "scout",
+      "role": "agent",
+      "skill": "scout"
+    },
+    "smith": {
+      "name": "smith",
+      "role": "agent",
+      "skill": "smith"
+    },
+    "warden": {
+      "name": "warden",
+      "role": "agent",
+      "skill": "warden"
+    },
+    "trial-witness": {
+      "name": "Independent fixture checker",
+      "role": "witness",
+      "skill": "test"
+    }
+  },
+  "quests": [
+    {
+      "id": "mark-field",
+      "district": "deep",
+      "title": "VI \u00b7 Beyond the Archive",
+      "kind": "human",
+      "skill": "steward",
+      "requires": [
+        "mark-boss"
+      ],
+      "goal": "Select an authorized real-life candidate for a separate trial",
+      "acceptance": "Actual owner observation and witness; never simulated",
+      "effort": 1,
+      "status": "OPEN",
+      "blocked_by": [],
+      "state": "HUMAN",
+      "unlocks": 0
+    },
+    {
+      "id": "mark-guard",
+      "district": "deep",
+      "title": "III \u00b7 The False Door",
+      "kind": "compute",
+      "skill": "warden",
+      "requires": [
+        "mark-sha"
+      ],
+      "goal": "Reject malformed and corrupted material",
+      "acceptance": "Clean accepts; altered specimen refuses",
+      "effort": 2,
+      "status": "ACCEPTED",
+      "actor": "warden",
+      "lease_until": 1798834687,
+      "receipt": {
+        "boundary": "Synthetic local test only.",
+        "evidence": [
+          {
+            "claim": "Corrupted fixture refused, clean accepted",
+            "kind": "EXECUTED_TEST",
+            "source": "local synthetic fixture mark-guard"
+          }
+        ],
+        "finding": "Corrupted fixture refused, clean accepted",
+        "missing": [
+          "No real world occurrence or independent human witness."
+        ],
+        "next": "Use an authorized new specimen separately."
+      },
+      "review": {
+        "actor": "trial-witness",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "blocked_by": [],
+      "state": "ACCEPTED",
+      "unlocks": 2
+    },
+    {
+      "id": "mark-sha",
+      "district": "deep",
+      "title": "II \u00b7 The Lantern",
+      "kind": "compute",
+      "skill": "smith",
+      "requires": [
+        "mark-source"
+      ],
+      "goal": "Construct a content-addressed manifest",
+      "acceptance": "SHA-256 matches independently recomputed values",
+      "effort": 2,
+      "status": "ACCEPTED",
+      "actor": "smith",
+      "lease_until": 1798834687,
+      "receipt": {
+        "boundary": "Synthetic local test only.",
+        "evidence": [
+          {
+            "claim": "Constructed executable SHA-256 verifier",
+            "kind": "EXECUTED_TEST",
+            "source": "local synthetic fixture mark-sha"
+          }
+        ],
+        "finding": "Constructed executable SHA-256 verifier",
+        "missing": [
+          "No real world occurrence or independent human witness."
+        ],
+        "next": "Use an authorized new specimen separately."
+      },
+      "review": {
+        "actor": "trial-witness",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "blocked_by": [],
+      "state": "ACCEPTED",
+      "unlocks": 2
+    },
+    {
+      "id": "mark-source",
+      "district": "deep",
+      "title": "I \u00b7 The Lost Leaf",
+      "kind": "compute",
+      "skill": "scout",
+      "requires": [],
+      "goal": "Recover fixture identity",
+      "acceptance": "Exact bytes and expected count",
+      "effort": 1,
+      "status": "ACCEPTED",
+      "actor": "scout",
+      "lease_until": 1798834687,
+      "receipt": {
+        "boundary": "Synthetic local test only.",
+        "evidence": [
+          {
+            "claim": "Exact fixture bytes verified",
+            "kind": "EXECUTED_TEST",
+            "source": "local synthetic fixture mark-source"
+          }
+        ],
+        "finding": "Exact fixture bytes verified",
+        "missing": [
+          "No real world occurrence or independent human witness."
+        ],
+        "next": "Use an authorized new specimen separately."
+      },
+      "review": {
+        "actor": "trial-witness",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "blocked_by": [],
+      "state": "ACCEPTED",
+      "unlocks": 1
+    },
+    {
+      "id": "mark-portable",
+      "district": "deep",
+      "title": "IV \u00b7 The Wandering Shrine",
+      "kind": "compute",
+      "skill": "smith",
+      "requires": [
+        "mark-sha",
+        "mark-guard"
+      ],
+      "goal": "Pack reusable verifier and manifest",
+      "acceptance": "Cold extract in fresh directory; preserve source",
+      "effort": 3,
+      "status": "ACCEPTED",
+      "actor": "smith",
+      "lease_until": 1798834687,
+      "receipt": {
+        "boundary": "Synthetic local test only.",
+        "evidence": [
+          {
+            "claim": "Portable verifier executed from independent directory",
+            "kind": "EXECUTED_TEST",
+            "source": "local synthetic fixture mark-portable"
+          }
+        ],
+        "finding": "Portable verifier executed from independent directory",
+        "missing": [
+          "No real world occurrence or independent human witness."
+        ],
+        "next": "Use an authorized new specimen separately."
+      },
+      "review": {
+        "actor": "trial-witness",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "blocked_by": [],
+      "state": "ACCEPTED",
+      "unlocks": 1
+    },
+    {
+      "id": "mark-boss",
+      "district": "deep",
+      "title": "V \u00b7 The Drowned Archive",
+      "kind": "compute",
+      "skill": "warden",
+      "requires": [
+        "mark-portable",
+        "mark-guard"
+      ],
+      "goal": "Recover after predecessor removal and refuse a corrupted descendant",
+      "acceptance": "Cold replay in fresh directory, independent verification, wrong bytes rejected",
+      "effort": 5,
+      "status": "ACCEPTED",
+      "actor": "warden",
+      "lease_until": 1798834687,
+      "receipt": {
+        "boundary": "Synthetic local test only.",
+        "evidence": [
+          {
+            "claim": "Original and first receiver removed; cold receiver verified bytes and rejected corruption",
+            "kind": "EXECUTED_TEST",
+            "source": "local synthetic fixture mark-boss"
+          }
+        ],
+        "finding": "Original and first receiver removed; cold receiver verified bytes and rejected corruption",
+        "missing": [
+          "No real world occurrence or independent human witness."
+        ],
+        "next": "Use an authorized new specimen separately."
+      },
+      "review": {
+        "actor": "trial-witness",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "blocked_by": [],
+      "state": "ACCEPTED",
+      "unlocks": 1
+    }
+  ],
+  "proposals": {},
+  "events": [
+    {
+      "actor": "scout",
+      "at": 1798834567,
+      "data": {
+        "name": "scout",
+        "role": "agent",
+        "skill": "scout"
+      },
+      "op": "join",
+      "previous": "1f8eba35c64bc1737ec8b62251425041a8c4119ac878edb9447e39695b59dac7"
+    },
+    {
+      "actor": "smith",
+      "at": 1798834567,
+      "data": {
+        "name": "smith",
+        "role": "agent",
+        "skill": "smith"
+      },
+      "op": "join",
+      "previous": "7f7c1ac2e02140c654be9eab1e3a0a9f4e8f7ee984256278ac057283e20ae674"
+    },
+    {
+      "actor": "warden",
+      "at": 1798834567,
+      "data": {
+        "name": "warden",
+        "role": "agent",
+        "skill": "warden"
+      },
+      "op": "join",
+      "previous": "4fc4bed4a0496b48fb5a2d90e25076d47a40cf76f788d3a63efe14d56f7da870"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "name": "Independent fixture checker",
+        "role": "witness",
+        "skill": "test"
+      },
+      "op": "join",
+      "previous": "2d16b1f9d71c89a84a9f2ad672aefec7520ea6e1928776a33ad6837456a88a2a"
+    },
+    {
+      "actor": "scout",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-source",
+        "seconds": 120
+      },
+      "op": "claim",
+      "previous": "9fb4f33e31e9461df90ec9b5d55905dabef75045d24e63c16fcb8bcdd9091e8f"
+    },
+    {
+      "actor": "scout",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-source",
+        "receipt": {
+          "boundary": "Synthetic local test only.",
+          "evidence": [
+            {
+              "claim": "Exact fixture bytes verified",
+              "kind": "EXECUTED_TEST",
+              "source": "local synthetic fixture mark-source"
+            }
+          ],
+          "finding": "Exact fixture bytes verified",
+          "missing": [
+            "No real world occurrence or independent human witness."
+          ],
+          "next": "Use an authorized new specimen separately."
+        }
+      },
+      "op": "submit",
+      "previous": "996a67ab59b9affd9a1c9f22c2dcc411ace1694bcf2be62f968f38da32d63953"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-source",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "op": "review",
+      "previous": "d5727ed6c39c17bb1b97c30e5b2730ed9433abba29d764d568d725047e4cdd2a"
+    },
+    {
+      "actor": "smith",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-sha",
+        "seconds": 120
+      },
+      "op": "claim",
+      "previous": "8f977fcf1b33550dc3dc0f8c4b91f1c51c561c82ef199815f1d1d9b4394b136a"
+    },
+    {
+      "actor": "smith",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-sha",
+        "receipt": {
+          "boundary": "Synthetic local test only.",
+          "evidence": [
+            {
+              "claim": "Constructed executable SHA-256 verifier",
+              "kind": "EXECUTED_TEST",
+              "source": "local synthetic fixture mark-sha"
+            }
+          ],
+          "finding": "Constructed executable SHA-256 verifier",
+          "missing": [
+            "No real world occurrence or independent human witness."
+          ],
+          "next": "Use an authorized new specimen separately."
+        }
+      },
+      "op": "submit",
+      "previous": "fce740bb6b1a4c4e60d198650b6d022b2a60861ed914e88690a30c83f01f20ca"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-sha",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "op": "review",
+      "previous": "6269fa3a6eb2ec573b411a5487c14812753c27ef0a7d3a5821ed7c8ab16a01a7"
+    },
+    {
+      "actor": "warden",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-guard",
+        "seconds": 120
+      },
+      "op": "claim",
+      "previous": "fee96ad6bdfefcb727f2ff88ffcd28b6f7632d05d128cde55d2e4881c8cbada4"
+    },
+    {
+      "actor": "warden",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-guard",
+        "receipt": {
+          "boundary": "Synthetic local test only.",
+          "evidence": [
+            {
+              "claim": "Corrupted fixture refused, clean accepted",
+              "kind": "EXECUTED_TEST",
+              "source": "local synthetic fixture mark-guard"
+            }
+          ],
+          "finding": "Corrupted fixture refused, clean accepted",
+          "missing": [
+            "No real world occurrence or independent human witness."
+          ],
+          "next": "Use an authorized new specimen separately."
+        }
+      },
+      "op": "submit",
+      "previous": "25f40e9e0a4148e8488c7a4300eb8ea750e5adf8dc5208c5a072dabe09b200ff"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-guard",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "op": "review",
+      "previous": "724ad0c5347317cc0880c38f656e139d5c5502f5f712378bc36c26f4a736975c"
+    },
+    {
+      "actor": "smith",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-portable",
+        "seconds": 120
+      },
+      "op": "claim",
+      "previous": "a203eaa204529605752eb9c6b0393b16f65bca82876546b3d0bf32410d8d0ab2"
+    },
+    {
+      "actor": "smith",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-portable",
+        "receipt": {
+          "boundary": "Synthetic local test only.",
+          "evidence": [
+            {
+              "claim": "Portable verifier executed from independent directory",
+              "kind": "EXECUTED_TEST",
+              "source": "local synthetic fixture mark-portable"
+            }
+          ],
+          "finding": "Portable verifier executed from independent directory",
+          "missing": [
+            "No real world occurrence or independent human witness."
+          ],
+          "next": "Use an authorized new specimen separately."
+        }
+      },
+      "op": "submit",
+      "previous": "b809e89d67fbb123c13b73a3a1a82208d95271f8ca7e6c007c790ba2e68bd80d"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-portable",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "op": "review",
+      "previous": "bdca087bfd23de719fc8772ab8ae21436d57a31b1237eea4151325a676b8cc77"
+    },
+    {
+      "actor": "warden",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-boss",
+        "seconds": 120
+      },
+      "op": "claim",
+      "previous": "fdfcebe1c3c3f59441c377e8c5481080b309a4005df1b858182cba0b8e768861"
+    },
+    {
+      "actor": "warden",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-boss",
+        "receipt": {
+          "boundary": "Synthetic local test only.",
+          "evidence": [
+            {
+              "claim": "Original and first receiver removed; cold receiver verified bytes and rejected corruption",
+              "kind": "EXECUTED_TEST",
+              "source": "local synthetic fixture mark-boss"
+            }
+          ],
+          "finding": "Original and first receiver removed; cold receiver verified bytes and rejected corruption",
+          "missing": [
+            "No real world occurrence or independent human witness."
+          ],
+          "next": "Use an authorized new specimen separately."
+        }
+      },
+      "op": "submit",
+      "previous": "8654862d918b551f755d86fde6ef5915abe249f8bafed78d1e5e77d5d64fbf0e"
+    },
+    {
+      "actor": "trial-witness",
+      "at": 1798834567,
+      "data": {
+        "id": "mark-boss",
+        "reason": "Rehearsal-only local executed assertions passed",
+        "verdict": "accept"
+      },
+      "op": "review",
+      "previous": "7b1d4ac9c28a2f55173113b0d319d8bd181b124a4bad73acb16765b89aad23d0"
+    }
+  ],
+  "head": "97bb149123485b67daf35e50f1bed92ffc82b8939f952a1f274f476663f6e165",
+  "event_count": 19,
+  "as_of": 1798834567
+}

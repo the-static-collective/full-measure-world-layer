@@ -1,0 +1,191 @@
+{
+  "schema": "free-graph.packet/v0",
+  "purpose": "Beacon Harbor · fictional tutorial world",
+  "modes": [
+    "re-enter",
+    "seed"
+  ],
+  "scope": {
+    "task": "Playable source projection, not source authority",
+    "worlds": [
+      "Game Lens 001"
+    ]
+  },
+  "task_world_cut": {
+    "status": "not-required",
+    "selected_ids": [],
+    "owner_head_source_ids": [],
+    "omitted": [],
+    "rationale": "Read-only interpretation; no execution or owner adoption."
+  },
+  "sources": [
+    {
+      "id": "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b",
+      "source_class": "direct-observation",
+      "authority": "source-local",
+      "locator": {
+        "system": "source observation",
+        "coordinate": "example:beacon-world-source.json",
+        "revision": "sha256:bd8acfd988a4c289e6f61122b8ef12d3783876e4dc88690b029531683db74bea",
+        "resolution": "bounded observation"
+      },
+      "observed_at": "2027-01-01",
+      "acquisition": "read-only metadata inspection",
+      "digest": "sha256:bd8acfd988a4c289e6f61122b8ef12d3783876e4dc88690b029531683db74bea",
+      "access": "public",
+      "export": "portable",
+      "resolvable_pointer": "example:beacon-world-source.json",
+      "excerpt": "{\"description\": \"Original example game-design document. These are fictional places in a tutorial, not claims about the real world.\", \"passages\": [[0, 1], [0, 2], [1, 3], [2, 4], [3, 4]], \"sites\": [\"Beacon Harbor\", \"Clockwork Pier\", \"Glass Observatory\", \"Seed Vault\", \"Tidal Workshop\"]}"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f",
+      "kind": "world",
+      "label": "Beacon Harbor",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "aliases": [
+        "example:beacon/0"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    },
+    {
+      "id": "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d",
+      "kind": "world",
+      "label": "Clockwork Pier",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "aliases": [
+        "example:beacon/1"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    },
+    {
+      "id": "fgn:sha256:7ede10aa4caabae97ba4667dc77d443e047d26d4dccc99d5a8a08cc885b2d6ac",
+      "kind": "world",
+      "label": "Glass Observatory",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "aliases": [
+        "example:beacon/2"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    },
+    {
+      "id": "fgn:sha256:a519442a14237036d6e8de8748267a2b6425db4d9df7bbaddaf37d3f72a82ffb",
+      "kind": "world",
+      "label": "Seed Vault",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "aliases": [
+        "example:beacon/3"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    },
+    {
+      "id": "fgn:sha256:aa2d3dced43c933006dd2563478b2e37e16171491fbc91f555bcf823eaea0850",
+      "kind": "world",
+      "label": "Tidal Workshop",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "aliases": [
+        "example:beacon/4"
+      ],
+      "extensions": {
+        "game_type": "world"
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "fgl:sha256:62859dc9faaa8ce9189f069e0b739f56677759b34bf8d9d3541c6c906779e78c",
+      "from": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f",
+      "to": "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d",
+      "verb": "connects",
+      "qualifier": "passage specified in original fictional example",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:d1285daf3f6048d897a4423664bf6ec67ad274a7552f6f7a81d8117552a242ae",
+      "from": "fgn:sha256:9b871b04bb8ed17470502a2a378a8bf28aaa704760593c3e114d1df3430e429f",
+      "to": "fgn:sha256:7ede10aa4caabae97ba4667dc77d443e047d26d4dccc99d5a8a08cc885b2d6ac",
+      "verb": "connects",
+      "qualifier": "passage specified in original fictional example",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:e3196cb647b3d48da8db53f63e8253c6ea7b3dc34d6185946276bffe3143bcac",
+      "from": "fgn:sha256:eca54e77654e7d79e36fea0b24d27997b527471982cc21a664bef5069afaa99d",
+      "to": "fgn:sha256:a519442a14237036d6e8de8748267a2b6425db4d9df7bbaddaf37d3f72a82ffb",
+      "verb": "connects",
+      "qualifier": "passage specified in original fictional example",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:79df09c067e6bb01dd15f6e15abd6d04ab22919c70120a6f56f22ae4dba718f3",
+      "from": "fgn:sha256:7ede10aa4caabae97ba4667dc77d443e047d26d4dccc99d5a8a08cc885b2d6ac",
+      "to": "fgn:sha256:aa2d3dced43c933006dd2563478b2e37e16171491fbc91f555bcf823eaea0850",
+      "verb": "connects",
+      "qualifier": "passage specified in original fictional example",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "authority": "none"
+    },
+    {
+      "id": "fgl:sha256:02d9b48eaa334963fe9191aa5f6390b4167e8c2b196ef3332ca4d6c1219c2222",
+      "from": "fgn:sha256:a519442a14237036d6e8de8748267a2b6425db4d9df7bbaddaf37d3f72a82ffb",
+      "to": "fgn:sha256:aa2d3dced43c933006dd2563478b2e37e16171491fbc91f555bcf823eaea0850",
+      "verb": "connects",
+      "qualifier": "passage specified in original fictional example",
+      "status": "observed",
+      "source_ids": [
+        "fgs:sha256:ab2dd02b08b47f995c10fa92aded8a8fe25d4b10cafd781cbf59854a7cf2807b"
+      ],
+      "authority": "none"
+    }
+  ],
+  "residual_fog": [
+    "A captured open issue is not a current permission. Missing relationships are not evidence of absence."
+  ],
+  "non_imports": [
+    "No credentials, private notebooks, raw files, automatic actions, or simulated achievements."
+  ],
+  "extensions": {
+    "projection": "gamelens-001",
+    "observed_at": "2027-01-01"
+  },
+  "packet_id": "fgp:sha256:70b191e449e117ad85f514a4e81e1814fd478cd6cb8817c92fae94723934ffd5"
+}

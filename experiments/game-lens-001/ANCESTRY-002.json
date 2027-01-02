@@ -1,0 +1,25 @@
+{
+  "parent_sha256": "dc0e2eede9ee2504b437510cda8167fdd41c493d669f531801251fe42d02d255",
+  "parent_git": "79d257d48814e245de4c79c17d4cf560136a6075",
+  "unchanged": {
+    "README.md": "f9b32b4f61920c38ffb81f264ef867163c48a02eb915a98ec5b56423ecd213c6",
+    "RECEIPT.json": "bf225d9b3a104c7a1a556476cb9744e4d873291661ca2eb2cca45a21b3bfcae3",
+    "data/collective-world.json": "1430cfab9ea4ff1611c289001523a0763c08807670828973188c7f299be2bb8c",
+    "data/harbor-workspace.json": "c8b5eb22c4916cd602985379936c58797a59e6bacc11c3152f50a3e0d3a27101",
+    "data/observed.json": "c0e746bcb3b6f705cc78b63786fa68fc36cde08848e66155c68c77098cca6372",
+    "data/workbench-world.json": "5b2147981e8e9b954d2ac558c0a9aa6aa8cde1b936bec08a4751360598bbcda8",
+    "donors/MANIFEST.json": "1cb67f271781465251706093e0342541eb569c5aae80f18bb3e117a3f5ccff3c",
+    "donors/free-graph/docs/contract-v0.md": "2f7791381130098adda48a35e43e85bcdfd9246b5f993d1011de1a2a8fa10ba5",
+    "donors/free-graph/scripts/fg.py": "c7c72ef4baaad60d173877c91d68d64735960ac54039377b7171c2cdccd4688d",
+    "donors/free-graph/scripts/fg_core.py": "414ccbf8558ff6d8109c7595570822fe7ab9a93a4a3f33ba8f50830977bb26dc",
+    "donors/free-graph/scripts/fg_ops.py": "2310d428f64474d4a2c100c7d5bd3be7980d8147518a5827c178a2909b7d238e",
+    "donors/free-graph/specimens/bandcamp-pressure-v0.public.json": "e353757cf410b5693c32741c0528c24f3fa31e788bfe09db144359f9d42af39b",
+    "donors/free-graph/specimens/wav-space-v0.public.json": "6d53949241be9a2943a52b6f907615f0d3a1800c498d23f6e34717cdaa651892",
+    "donors/free-graph/tests/test_fg.py": "9f45a44c0cee83ddc9e5e844b8bc15e5dd3712b3ddda3f7df262b1d2df4e091a",
+    "donors/idgaf.js": "af29f856671c2d9e91eff4737a851a62837a62e46896dd1cb45ad8967e0d7a78",
+    "gamebench.py": "bcfc35056b8614f442438d0a4a9fe831c3065c82befc06873b76c0a29106fc36",
+    "src/lens.js": "ac1339d2c4b89a89107a025b337a3b27922857309528c7b46436403c1472d950",
+    "src/lens.test.cjs": "65f261dff133302da8b6427d04babd02bc2382fa5df618ac9b94f64d858ee4dd",
+    "test_gamebench.py": "b3f438d9ec37752d10631659984b8e94b10642787b9af170adfd7fd0095d8ee5"
+  }
+}

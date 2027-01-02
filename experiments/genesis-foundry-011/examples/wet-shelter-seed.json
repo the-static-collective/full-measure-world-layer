@@ -1,0 +1,11 @@
+{
+  "schema": "world-forge.seed/v1",
+  "name": "The Reed Shelter",
+  "seed": 873119,
+  "siteCount": 8,
+  "climate": "wet",
+  "mission": "shelter",
+  "abundance": "abundant",
+  "roads": "woven",
+  "tone": "folklore"
+}

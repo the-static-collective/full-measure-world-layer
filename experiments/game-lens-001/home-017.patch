@@ -1,0 +1,36 @@
+--- a/src/build.py
++++ b/src/build.py
+@@ -1,3 +1,3 @@
+ from pathlib import Path
+-import base64,json,runpy
++import base64,json,runpy,re
+ root=Path(__file__).resolve().parent.parent
+@@ -5,3 +5,3 @@
+ cover='data:image/webp;base64,'+base64.b64encode((a/'cover.webp').read_bytes()).decode()
+-def esc(s):return s.replace('</script','<\\/script')
++def esc(s):return re.sub(r'</script',lambda m:'<\\/'+m.group(0)[2:],s,flags=re.I)
+ s=(root/'src/home-shell.html').read_text().replace('/*COVER*/',cover)
+@@ -29,3 +29,3 @@
+ worlds=[{'label':label,'packet':json.loads((g/file).read_text())} for label,file in [('The Collective','collective-world.json'),('Gamebench itself','workbench-world.json'),('Harbor source files','harbor-workspace.json')]]
+-s=s.replace('/*LENS*/',esc((g/'lens.js').read_text()+'\n'+(g/'genome.js').read_text()+'\n'+(g/'nursery.js').read_text())).replace('/*LENS-PANEL*/',esc((g/'panel.js').read_text())).replace('/*LENS-CSS*/',(g/'lens.css').read_text()).replace('/*LENS-WORLDS*/',esc(json.dumps(worlds,ensure_ascii=False,separators=(',',':'))))
++s=s.replace('/*LENS*/',esc((g/'lens.js').read_text()+'\n'+(g/'genome.js').read_text()+'\n'+(g/'nursery.js').read_text()+'\n'+(g/'campaign.js').read_text()+'\n'+(g/'campaign-ui.js').read_text())).replace('/*LENS-PANEL*/',esc((g/'panel.js').read_text())).replace('/*LENS-CSS*/',(g/'lens.css').read_text()).replace('/*LENS-WORLDS*/',esc(json.dumps(worlds,ensure_ascii=False,separators=(',',':'))))
+ bank={f.stem:'data:audio/wav;base64,'+base64.b64encode(f.read_bytes()).decode() for f in (root/'android/assets/voice').glob('*.wav')}
+--- a/src/home-ui.js
++++ b/src/home-ui.js
+@@ -206,3 +206,3 @@
+ 
+-function gameLensDoor(){return card(cap('GAME LENS · THE WORLD THAT WAS ALREADY HERE'),title('The Collective Kingdom'),p('Walk the real source graph, tend open questions or chart expeditions. Nothing completes itself.'),btn('Equip the Game Lens',()=>go('lens'),'gold full'))}
++function gameLensDoor(){return card(cap('GAME LENS · THE WORLD THAT WAS ALREADY HERE'),title('The Collective Kingdom'),p('Walk the real source graph, compose campaigns and discover playable routes. Nothing completes itself.'),btn('Equip the Game Lens',()=>go('lens'),'gold full'))}
+ function gameLensView(){return [card(row(btn('Return to Dawn',()=>go('dawn'),'chip'),btn('The Living World',()=>go('season'),'chip'))),el('div',{id:'game-lens-panel'})]}
+--- a/src/dom-test.cjs
++++ b/src/dom-test.cjs
+@@ -1,2 +1,2 @@
+-const {JSDOM,VirtualConsole}=require('../testdeps/node_modules/jsdom');
++const {JSDOM,VirtualConsole}=require(process.env.JSDOM_PATH||'../testdeps/node_modules/jsdom');
+ const fs=require('fs'),assert=require('assert/strict'),test=require('node:test');const html=fs.readFileSync('RECLAMATION-HOME.html','utf8');
+--- a/android/AndroidManifest.xml
++++ b/android/AndroidManifest.xml
+@@ -1,2 +1,2 @@
+-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="16" android:versionName="0.16.0">
++<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.staticcollective.reclamation.expedition" android:versionCode="17" android:versionName="0.17.0">
+  <uses-permission android:name="android.permission.INTERNET"/>

@@ -1,0 +1,12 @@
+{
+  "generation": 2,
+  "engine_checks": 10,
+  "native_checks": 6,
+  "compiler_checks": 2,
+  "dom_groups": 3,
+  "home_checks": 122,
+  "actual_browser": "not tested; JSDOM only",
+  "inference_calls": 0,
+  "source_packet": "fgp:sha256:d4b8ebb13d1c55b9427021f4e437a86e8dbc387910c0595cc3302726cf4241de",
+  "html_sha256": "d114a70228bf77094e702951f1bf4ac97e20f09f5bf84fad39a737969752b4f4"
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "game": "Chess",
+    "mechanic": "Constrained moves and consequence",
+    "inherit": "State transitions must be legal; a draw/refusal is a valid outcome.",
+    "status": "executed as typed legality",
+    "source": "https://handbook.fide.com/chapter/E012023"
+  },
+  {
+    "game": "Tetris (1984)",
+    "mechanic": "Compression under constraint",
+    "inherit": "Clear redundant search and retain compact reusable structures; do not delete original evidence.",
+    "status": "compression of recipes, not evidence",
+    "source": "https://tetris.com/about"
+  },
+  {
+    "game": "Super Mario 64 (1996)",
+    "mechanic": "Expressive primitive motion",
+    "inherit": "Make simple movements composable and satisfying independently of objectives.",
+    "status": "existing Game Lens route, new presentation",
+    "source": "https://iwataasks.nintendo.com/interviews/wii/super_mario_galaxy/3/1/"
+  },
+  {
+    "game": "Final Fantasy VII (1997)",
+    "mechanic": "Equipable capabilities",
+    "inherit": "Tools slot into compatible interfaces, not permanent character classes.",
+    "status": "typed ability slots",
+    "source": "https://www.square-enix-games.com/it_IT/news/whats-good-final-fantasy-vii"
+  },
+  {
+    "game": "Ocarina of Time (1998)",
+    "mechanic": "Contextual focus",
+    "inherit": "Focus on a single actual entity; context exposes applicable actions instead of a giant menu.",
+    "status": "focus primitive",
+    "source": "https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/2/"
+  },
+  {
+    "game": "GTA III (2001)",
+    "mechanic": "Open world, optional objectives",
+    "inherit": "Discover and rearrange goals in a persistent world without requiring a scripted mission order.",
+    "status": "existing selectable source graph",
+    "source": "https://www.rockstargames.com/newswire/article/25ak3481oa1384/grand-theft-auto-the-trilogy-the-definitive-edition-now-available"
+  },
+  {
+    "game": "Final Fantasy X (2001)",
+    "mechanic": "Progression topology",
+    "inherit": "Expand an actual network of reachable capabilities instead of a single level counter.",
+    "status": "typed capability path",
+    "source": "https://www.square-enix-games.com/en_US/news/final-fantasy-xx-2-hd-remaster-coming-europe"
+  },
+  {
+    "game": "Morrowind (2002)",
+    "mechanic": "Spellmaking and player construction",
+    "inherit": "Compose learned effects and parameterize them; preserve a transferable recipe and allow independence.",
+    "status": "recursive recipe composition",
+    "source": "https://help.bethesda.net/app/answers/detail/a_id/17555/~/what-are-some-of-the-key-features-of-morrowind%3F"
+  },
+  {
+    "game": "Knights of the Old Republic (2003)",
+    "mechanic": "Consequential choice and party capabilities",
+    "inherit": "Keep choice history and distinct people/roles, never a universal morality score for humans.",
+    "status": "design candidate",
+    "source": "https://www.starwars.com/news/classic-star-wars-games"
+  },
+  {
+    "game": "Uncharted (2007 onward)",
+    "mechanic": "Embodied traversal and cinematic character",
+    "inherit": "Witness a route as a sequence of constrained transitions; vary pacing, not only visual style.",
+    "status": "route primitive; animation candidate",
+    "source": "https://www.naughtydog.com/blog/uncharted_4_a_thiefs_end_the_5_year_anniversary_retrospective"
+  },
+  {
+    "game": "Heavy Rain (2010)",
+    "mechanic": "Multiple perspectives, failure continues story",
+    "inherit": "Record unresolved and failed paths, offer another perspective; do not force a replay or erase failure.",
+    "status": "explicit refusal; branching storytelling candidate",
+    "source": "https://blog.playstation.com/archive/2009/08/07/heavy-rain-interview-with-guillaume-de-fondaumiere-co-ceo-of-quantic-dream"
+  },
+  {
+    "game": "Burnout Paradise (2008)",
+    "mechanic": "An open road network is the race course",
+    "inherit": "Use one continuous surface; choose routes and encounters without switching to a menu. Failure becomes another route, not a forced reset.",
+    "status": "route exploration; dynamic gameplay candidate",
+    "source": "https://news.ea.com/press-releases/press-releases-details/2018/Burnout-Paradise-Remastered-Is-Coming-to-PlayStation-4-and-Xbox-One-on-March-16/default.aspx"
+  },
+  {
+    "game": "Minecraft (2011)",
+    "mechanic": "Typed construction recipes",
+    "inherit": "Ingredients and tools should compose; reusable capabilities are not consumable stock.",
+    "status": "typed recipe compiler",
+    "source": "https://www.minecraft.net/en-us/article/how-craft"
+  },
+  {
+    "game": "The Last of Us (2013)",
+    "mechanic": "Scarcity and care",
+    "inherit": "Use actual/declared constraints, preserve essential goals, refuse when resources are insufficient.",
+    "status": "native Pocket Shrine preserves care; new economic composition candidate",
+    "source": "https://www.naughtydog.com/blog/the_last_of_us_part_ii_grounded_update"
+  },
+  {
+    "game": "Breath of the Wild (2017)",
+    "mechanic": "System interactions and open solutions",
+    "inherit": "Compose actual affordances into solutions; the world rules, not the designer's script, constrain them.",
+    "status": "native typed search",
+    "source": "https://www.nintendo.com/en-gb/News/2016/June/The-Legend-of-Zelda-Breath-of-the-Wild-announced-at-E3--1114981.html"
+  },
+  {
+    "game": "Universal Paperclips (2017)",
+    "mechanic": "Reinvestment and phase changes",
+    "inherit": "Reinvest verified successes into reusable construction. Never maximize unbounded real resource acquisition.",
+    "status": "inheritable macros, bounded search",
+    "source": "https://www.franklantz.net/work"
+  },
+  {
+    "game": "Red Dead Redemption 2 (2018)",
+    "mechanic": "Persistent environmental and relational consequences",
+    "inherit": "Witness reactions and ecological conditions rather than reducing people to NPC scores.",
+    "status": "design candidate",
+    "source": "https://www.rockstargames.com/newswire/article/ak14o88389271k/Honor-in-Red-Dead-Redemption-2"
+  },
+  {
+    "game": "Outer Wilds (2019)",
+    "mechanic": "Knowledge-led advancement",
+    "inherit": "A discovered fact is a capability; record its source and revisit environment with changed understanding.",
+    "status": "source witness",
+    "source": "https://www.mobiusdigitalgames.com/outer-wilds.html"
+  },
+  {
+    "game": "Hades (2020)",
+    "mechanic": "Learning through failure and inheritance",
+    "inherit": "Keep failed experiments and useful observations; allow optional challenges, no loss of personal agency.",
+    "status": "design candidate",
+    "source": "https://www.supergiantgames.com/blog/hades-faq/"
+  },
+  {
+    "game": "Factorio (2020)",
+    "mechanic": "Automation graduated from manual work",
+    "inherit": "Install independently verified reusable workflows after actual operation; avoid automatic live execution.",
+    "status": "macro execution; automation candidate",
+    "source": "https://factorio.com/game/content"
+  },
+  {
+    "game": "Balatro (2024)",
+    "mechanic": "Modifiers interact with rule systems",
+    "inherit": "A modifier can change a typed transition; cap compound growth and audit dependencies.",
+    "status": "typed combination; general modifiers candidate",
+    "source": "https://www.playbalatro.com/faq"
+  },
+  {
+    "game": "Magic: The Gathering",
+    "mechanic": "Order, triggers and response",
+    "inherit": "Explicit execution order, prerequisites and revalidation before effects.",
+    "status": "ordered typed composition",
+    "source": "https://magic.wizards.com/en/rules"
+  },
+  {
+    "game": "Pokémon",
+    "mechanic": "Matchups and knowledge catalog",
+    "inherit": "Compatibility matters, abilities can complement others, and a catalog reveals what is actually known.",
+    "status": "type compatibility",
+    "source": "https://www.pokemon.com/us/play-pokemon/about/video-game-glossary"
+  },
+  {
+    "game": "Dungeons & Dragons",
+    "mechanic": "Declared rules and uncertain outcomes",
+    "inherit": "Resolve uncertainty explicitly; a die roll cannot certify real-world facts.",
+    "status": "refusal and independent verification",
+    "source": "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+  },
+  {
+    "game": "Sound Shapes (2012)",
+    "mechanic": "Level geometry as musical instrument",
+    "inherit": "Map authored movement and source connections to the owner’s music or sound rules; separately compose, play and remix.",
+    "status": "HUMKIN crossing candidate; no sound generated",
+    "source": "https://blog.playstation.com/2011/06/02/ngp-introducing-sound-shapes/"
+  },
+  {
+    "game": "Chime Super Deluxe (2011)",
+    "mechanic": "Spatial arrangement as musical sequence",
+    "inherit": "Arrange compatible fragments into new playable patterns; preserve the original notes and keep composition distinct from game progress.",
+    "status": "musical world candidate; no sound generated",
+    "source": "https://blog.playstation.com/2011/01/28/chime-super-deluxe-music-puzzle-game-coming-soon-to-psn/"
+  },
+  {
+    "game": "Everyday Shooter (2007)",
+    "mechanic": "Each level is a musical movement",
+    "inherit": "Let each quest have its own audiovisual rules and let actions interact with an original soundscape.",
+    "status": "HUMKIN concept",
+    "source": "https://blog.playstation.com/?p=110912"
+  },
+  {
+    "game": "PixelJunk Eden (2008)",
+    "mechanic": "Organic traversal and growing gardens",
+    "inherit": "Let each useful action alter what can be reached next, rather than score the same loop.",
+    "status": "world-growth candidate",
+    "source": "https://blog.playstation.com/?p=2269"
+  },
+  {
+    "game": "Lumines Supernova (2008)",
+    "mechanic": "Puzzle rhythm and synchronized feedback",
+    "inherit": "Separate time-dependent rules from music; reveal structure through rhythm.",
+    "status": "audio/visual composition candidate",
+    "source": "https://blog.playstation.com/2008/12/23/playstation-store-update-66/"
+  },
+  {
+    "game": "Linger in Shadows (2008)",
+    "mechanic": "Interactive art and nonlinear time",
+    "inherit": "Let archival history become explorable across time without rewriting the source.",
+    "status": "historical lens candidate",
+    "source": "https://blog.playstation.com/2008/10/09/linger-in-shadows-hits-psn-today/"
+  },
+  {
+    "game": "Shatter (2009)",
+    "mechanic": "Physical interaction and coherent soundtrack",
+    "inherit": "A bounded simulation can use separate original musical treatments without changing its rules.",
+    "status": "engine rendering candidate",
+    "source": "https://blog.playstation.com/2009/07/23/playstation-store-update-95/"
+  },
+  {
+    "game": "Noby Noby Boy (2009)",
+    "mechanic": "Independent contributions grow a collective object",
+    "inherit": "Voluntary independently witnessed progress can contribute to a collective project without erasing individuality.",
+    "status": "Harbor cooperative candidate",
+    "source": "https://blog.playstation.com/2009/02/13/noby-noby-boy-is/"
+  }
+]

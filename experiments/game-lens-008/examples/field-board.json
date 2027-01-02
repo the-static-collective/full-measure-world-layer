@@ -1,0 +1,159 @@
+[
+  {
+    "id": "song-map",
+    "district": "field",
+    "title": "The Lost Songbook",
+    "kind": "research",
+    "skill": "scout",
+    "requires": [],
+    "goal": "Identify authorized HUMKIN catalog and archive sources for one selected song with exact recording identity.",
+    "acceptance": "Exact metadata coordinates, no protected audio fetching or publication.",
+    "effort": 1,
+    "status": "OPEN",
+    "blocked_by": [],
+    "state": "AVAILABLE",
+    "unlocks": 1
+  },
+  {
+    "id": "source-map",
+    "district": "field",
+    "title": "The Cartographer\u2019s Compass",
+    "kind": "research",
+    "skill": "scout",
+    "requires": [],
+    "goal": "Recheck the exact Full Measure #62 and Jubilee Treasury #99 heads and identify the portable seed contracts.",
+    "acceptance": "Exact current source pins and limits. No merge.",
+    "effort": 1,
+    "status": "OPEN",
+    "blocked_by": [],
+    "state": "AVAILABLE",
+    "unlocks": 1
+  },
+  {
+    "id": "first-meal",
+    "district": "field",
+    "title": "First Fruit",
+    "kind": "human",
+    "skill": "steward",
+    "requires": [],
+    "goal": "If willing and able, identify an actual safe food offer and a consenting recipient or steward.",
+    "acceptance": "Actual offer, acceptance, delivery and confirmation; no simulated person fed.",
+    "effort": 1,
+    "status": "OPEN",
+    "blocked_by": [],
+    "state": "HUMAN",
+    "unlocks": 0
+  },
+  {
+    "id": "garden-water",
+    "district": "field",
+    "title": "The Well That Is Not Yet There",
+    "kind": "research",
+    "skill": "scout",
+    "requires": [],
+    "goal": "Find the existing Mirage irrigation and soil evidence; distinguish verified supply from unknowns.",
+    "acceptance": "Source-backed limitations and smallest feasible next check, no imaginary water.",
+    "effort": 2,
+    "status": "OPEN",
+    "blocked_by": [],
+    "state": "AVAILABLE",
+    "unlocks": 0
+  },
+  {
+    "id": "shrine-restore",
+    "district": "field",
+    "title": "The Traveling Shrine",
+    "kind": "compute",
+    "skill": "smith",
+    "requires": [
+      "source-map"
+    ],
+    "goal": "Recover the existing shrine seed in a fresh local environment.",
+    "acceptance": "Cold execution and source-integrity receipt, no remote fetch.",
+    "effort": 3,
+    "status": "OPEN",
+    "blocked_by": [
+      "source-map"
+    ],
+    "state": "BLOCKED",
+    "unlocks": 2
+  },
+  {
+    "id": "shrine-rival",
+    "district": "field",
+    "title": "The False Relic",
+    "kind": "compute",
+    "skill": "warden",
+    "requires": [
+      "shrine-restore"
+    ],
+    "goal": "Challenge the recovered seed using independent corrupted and changed input specimens.",
+    "acceptance": "Explicit refusal and preserved original, independent test evidence.",
+    "effort": 3,
+    "status": "OPEN",
+    "blocked_by": [
+      "shrine-restore"
+    ],
+    "state": "BLOCKED",
+    "unlocks": 1
+  },
+  {
+    "id": "shrine-endgame",
+    "district": "field",
+    "title": "The World Without Its Makers",
+    "kind": "compute",
+    "skill": "smith",
+    "requires": [
+      "shrine-restore",
+      "shrine-rival"
+    ],
+    "goal": "Create and transfer a legitimate descendant to a different available runtime, then cold-restore it without the original workspace.",
+    "acceptance": "Receipts on both actual runtimes; missing hardware stays HOLD; no deployment.",
+    "effort": 5,
+    "status": "OPEN",
+    "blocked_by": [
+      "shrine-restore",
+      "shrine-rival"
+    ],
+    "state": "BLOCKED",
+    "unlocks": 1
+  },
+  {
+    "id": "handset-witness",
+    "district": "field",
+    "title": "The Pocket Witness",
+    "kind": "human",
+    "skill": "steward",
+    "requires": [
+      "shrine-endgame"
+    ],
+    "goal": "Optionally verify one actual phone-side descendant export and import.",
+    "acceptance": "Lu's observed behavior and separate confirmation. No pretend handset test.",
+    "effort": 1,
+    "status": "OPEN",
+    "blocked_by": [
+      "shrine-endgame"
+    ],
+    "state": "BLOCKED",
+    "unlocks": 0
+  },
+  {
+    "id": "song-card",
+    "district": "field",
+    "title": "The Wayfaring Song",
+    "kind": "compute",
+    "skill": "smith",
+    "requires": [
+      "song-map"
+    ],
+    "goal": "Check the existing SIA printbank and iTwonCarp redemption path using synthetic content or authorized local material.",
+    "acceptance": "One local receipt for exact identity, duplicate refusal and collection continuity; live release separately authorized.",
+    "effort": 3,
+    "status": "OPEN",
+    "blocked_by": [
+      "song-map"
+    ],
+    "state": "BLOCKED",
+    "unlocks": 0
+  }
+]

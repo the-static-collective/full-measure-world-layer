@@ -1,0 +1,23 @@
+# GAME LENS 006 — THE MECHANIC FOUNDRY
+**Recover the game mechanic, not the game.** 32 historically and contemporarily selected design references, with primary sources and our own proposed transfers. No proprietary game assets, music, character art, levels or code copied. The selection is not a statistical ranking of impact. The creators' observations are design evidence, not proof of our implementation's fun. The design framework is MDA ([Hunicke, LeBlanc and Zubek, 2004](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/)): rules, resulting interactions, experienced aesthetics must be separately evaluated.
+
+The first working specimen is a Morrowind-style mechanic spellbook: typed capabilities are reusable, ordered, combine with compatible signatures, and preserve their exact ancestry. Begin with three trials (Focus, Chart, Witness); then discover the composite Wayfinder and inherit it as a recipe. Use that learned ability to construct Field Scribe, a new dossier. Select a real open review on the frozen Collective graph using a query; the original 001/004 Free Graph packet is untouched. No review or real task is completed, no vote/authority altered. A no-open-work tutorial world returns HOLD instead of inventing quests. A successful local proposal is an evidence-bearing computational artifact only.
+
+## Actual measurable result
+Three independent primitive gates are required for the world→proposal output; removing any one refuses. The learned macro reduces *this particular deterministic BFS's type-edge inspections* 15 to 6, from three selected slots to one. The underlying three native operations still execute and produce the same result. Four primitive operations for the nested Field Scribe; a strong hand-written classical recipe returns identical output, no CPU/runtime superiority asserted. The additional rank operator is optional and not automatically picked by shortest type-path search. No global complexity theorem or exponentially many actual useful games demonstrated. Growth is bounded at 12 flattened operations, 4 nesting levels, 8 slots per recipe, 30 saved recipes; same-type cycles are skipped in demand-driven search. Imported JSON cannot run arbitrary code. Receipt authority none.
+
+Native GRAFT independently chose the same order in a **synthetic** transient evidence-work-product fixture with three effort slots; two slots refused final proposal while preexisting care remained protected. Native MOTIF generated three paired inquiry expressions about graph aperture checks; equal declared costs tied the direct full-horizon comparator, missing route denied. Native CARPKEY verified original donors then recovered and actually compiled CARPSTEM to calculate bounded route headroom max(0,6-distance); independent held-out examples checked. The original source bytes and ancestor are carried in the source kit. This arithmetic organ is an executable native demonstration, not a browser native compiler. Native qualification is separate from the browser, not magically performed by a click. Existing METABOLISM inspires measuring avoided search and retaining receipts; not a new live metering integration.
+
+## Launch
+MECHANIC-FOUNDRY-006.html is the compact standalone offline application. GAME-LENS-006.html embeds the original 005 (including the Pocket Shrine) plus this new Foundry. On Android Home 020 choose Dawn → Mechanic Foundry. Real phone acceptance outstanding. Export/import the ability JSON across local profiles. The user-facing scope is browser-like DOM tested, not actual modern game engine graphical polish; no sound emitted and no new multiplayer deployment/approval. Source references are frozen dated repo observations, not current truth.
+
+## Rebuild
+Python 3 and Node 20+; Node WebCrypto; native CARPKEY requires C compiler and Python. From extracted source folder:
+```
+python build.py
+node --test core.test.cjs
+node verify.cjs
+node native-cross.mjs
+python native-qualification.py
+```
+For browser-like DOM tests use jsdom 26.1.0 from your normal installed dependency path (set JSDOM_PATH). No network required for the above core and native tests after possession. The 005 ancestor HTML is copied intact; the combined 006 output inserts a new isolated interface. Private exact CARPKEY archive contains its native source ancestry; original source digests checked by locksmith.verify_sources. Public Git-review only lands clean code and public pins, not the private source ZIP. Sources can be restored from the same private source kit if not present. No dependency installation, no live data changes.

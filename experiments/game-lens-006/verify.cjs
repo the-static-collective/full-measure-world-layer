@@ -1,0 +1,12 @@
+const fs=require('node:fs'),G=require('./donors/lens/lens'),F=require('./src/foundry'),a=require('node:assert/strict');
+(async()=>{let p=require('./data/collective-world.json');await G.validate(p);
+ const c=F.context(p,p.nodes[0].id,'CHAPTER-AS-CARRIER'),full=await F.discover('world','proposals');a.deepEqual(full.steps,['focus','chart','witness']);
+ let recipe=await F.forge('Wayfinder',full.steps),r=await F.run(recipe,c),v=F.independentlyCheck(r,p);a.equal(v.checked,1);
+ let child=await F.harvest('Inherited Wayfinder',recipe,c),q=await F.discover('world','proposals',[child.recipe]);
+ let book=await F.forge('Field Scribe',[child.recipe,'dossier']);let holdout=F.context(p,p.nodes[0].id,'BODY-FACTORING');let b=await F.run(book,holdout);a.equal(F.independentlyCheck(b,p).checked,1);
+ let direct=await F.run(await F.forge('Classical pipeline',['focus','chart','witness','dossier']),holdout);a.deepEqual(b.value,direct.value);
+ const artifact={recipe:book,receipt:b,training:{receipt:r,recipe},comparison:{initialProbes:full.probes,inheritedProbes:q.probes,primitiveSteps:4,noSpeedClaim:true}};
+ fs.writeFileSync('FOUNDRY-WITNESS.json',JSON.stringify(artifact,null,2)+'\n');
+ fs.writeFileSync('WAYFINDER-ABILITY.json',JSON.stringify(child.recipe,null,2)+'\n');fs.writeFileSync('FIELD-SCRIBE-ABILITY.json',JSON.stringify(book,null,2)+'\n');
+ console.log(JSON.stringify({training:v,heldout:F.independentlyCheck(b,p),comparison:artifact.comparison}));
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,11 @@
+{
+  "schema": "world-forge.seed/v1",
+  "name": "The Ember Relay",
+  "seed": 127614,
+  "siteCount": 6,
+  "climate": "dry",
+  "mission": "signal",
+  "abundance": "scarce",
+  "roads": "sparse",
+  "tone": "practical"
+}
