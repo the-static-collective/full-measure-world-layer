@@ -1,0 +1,18 @@
+{
+  "schema":"world-forge.project/v1","kind":"forge","game":{
+    "schema":"world-forge.game/v1","title":"The Lantern Garden",
+    "premise":"A storm scattered the instruments of a small fictional garden. Recover parts, mend the pump, restore the lantern and send a signal to the next settlement.",
+    "resources":[{"id":"wood","label":"Wood","initial":0},{"id":"metal","label":"Metal","initial":0},{"id":"charge","label":"Charge","initial":0}],
+    "nodes":[
+      {"id":"survey","label":"Survey the ruins","description":"Mark the safe paths through the garden.","kind":"study","after":[],"cost":{},"gain":{}},
+      {"id":"wood","label":"Gather fallen branches","description":"Collect three pieces of virtual wood.","kind":"collect","after":["survey"],"cost":{},"gain":{"wood":3}},
+      {"id":"metal","label":"Recover spare metal","description":"Recover two virtual metal parts.","kind":"collect","after":["survey"],"cost":{},"gain":{"metal":2}},
+      {"id":"decoy","label":"Build a decorative arch","description":"An optional detour that costs two wood. Leave enough for the pump.","kind":"choose","after":["wood"],"cost":{"wood":2},"gain":{}},
+      {"id":"pump","label":"Mend the water pump","description":"Use wood and metal to restore the fictional pump.","kind":"repair","after":["wood","metal"],"cost":{"wood":2,"metal":1},"gain":{}},
+      {"id":"charge","label":"Charge the lantern","description":"Collect power after restoring the pump.","kind":"collect","after":["pump"],"cost":{},"gain":{"charge":2}},
+      {"id":"lantern","label":"Light the lantern","description":"Fit the remaining metal and spend one charge.","kind":"repair","after":["charge"],"cost":{"metal":1,"charge":1},"gain":{}},
+      {"id":"signal","label":"Send the first signal","description":"Use the remaining charge to signal the next garden.","kind":"signal","after":["lantern"],"cost":{"charge":1},"gain":{}}
+    ],
+    "goal":["signal"]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "deps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "0.25.5",
+    "excalibur": "1.0.1",
+    "inkjs": "2.4.1",
+    "kontra": "9.0.0",
+    "littlejsengine": "1.31.13",
+    "matter-js": "0.20.0",
+    "melonjs": "20.27.0",
+    "pixi.js": "7.4.3",
+    "planck": "1.4.2",
+    "rot-js": "2.2.1",
+    "three": "0.170.0"
+  }
+}

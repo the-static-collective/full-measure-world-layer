@@ -1,0 +1,173 @@
+{
+  "schema": "world-forge.registry/v1",
+  "targets": [
+    {
+      "id": "phaser",
+      "name": "Phaser + Rapier",
+      "role": "2D scene + physics",
+      "kind": "html",
+      "version": "3.90.0 / 0.19.3",
+      "license": "MIT",
+      "notice": "See included license text.",
+      "files": [
+        "vendor/phaser.js",
+        "vendor/rapier.js"
+      ]
+    },
+    {
+      "id": "kaplay",
+      "name": "KAPLAY",
+      "role": "2D scene",
+      "kind": "html",
+      "version": "3001.0.19",
+      "license": "MIT",
+      "notice": "Additional machine-learning restrictions in actual license; source-available, not unqualified MIT.",
+      "files": [
+        "vendor/kaplay.js"
+      ]
+    },
+    {
+      "id": "boardgame",
+      "name": "boardgame.io",
+      "role": "turn reducer",
+      "kind": "html",
+      "version": "0.50.2",
+      "license": "MIT",
+      "notice": "See included license text.",
+      "files": [
+        "vendor/boardgame.js"
+      ]
+    },
+    {
+      "id": "pixi",
+      "name": "PixiJS",
+      "role": "2D renderer",
+      "kind": "html",
+      "version": "7.4.3",
+      "license": "MIT",
+      "files": [
+        "vendor/pixi.js"
+      ]
+    },
+    {
+      "id": "three",
+      "name": "Three.js",
+      "role": "3D scene + raycast",
+      "kind": "html",
+      "version": "0.170.0",
+      "license": "MIT",
+      "files": [
+        "vendor/three.js"
+      ]
+    },
+    {
+      "id": "matter",
+      "name": "Matter.js",
+      "role": "2D physics + canvas",
+      "kind": "html",
+      "version": "0.20.0",
+      "license": "MIT",
+      "files": [
+        "vendor/matter.js"
+      ]
+    },
+    {
+      "id": "rot",
+      "name": "ROT.js",
+      "role": "roguelike terminal",
+      "kind": "html",
+      "version": "2.2.1",
+      "license": "BSD-3-Clause",
+      "files": [
+        "vendor/rot.js"
+      ]
+    },
+    {
+      "id": "kontra",
+      "name": "Kontra",
+      "role": "2D game loop",
+      "kind": "html",
+      "version": "9.0.0",
+      "license": "MIT",
+      "files": [
+        "vendor/kontra.js"
+      ]
+    },
+    {
+      "id": "planck",
+      "name": "Planck.js",
+      "role": "2D physics + canvas",
+      "kind": "html",
+      "version": "1.4.2",
+      "license": "MIT",
+      "files": [
+        "vendor/planck.js"
+      ]
+    },
+    {
+      "id": "littlejs",
+      "name": "LittleJS",
+      "role": "2D engine",
+      "kind": "html",
+      "version": "1.31.13",
+      "license": "MIT",
+      "files": [
+        "vendor/littlejs.js"
+      ]
+    },
+    {
+      "id": "ink",
+      "name": "Ink / inkjs",
+      "role": "compiled narrative choices",
+      "kind": "html",
+      "version": "2.4.1",
+      "license": "MIT",
+      "files": [
+        "vendor/ink.js"
+      ]
+    },
+    {
+      "id": "excalibur",
+      "name": "Excalibur",
+      "role": "2D actor scene",
+      "kind": "html",
+      "version": "1.0.1",
+      "license": "BSD-2-Clause",
+      "files": [
+        "vendor/excalibur.js"
+      ]
+    },
+    {
+      "id": "melon",
+      "name": "melonJS",
+      "role": "2D native scene",
+      "kind": "html",
+      "version": "20.27.0",
+      "license": "MIT",
+      "files": [
+        "vendor/melon.js"
+      ]
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "role": "Native scene / reducer",
+      "kind": "native",
+      "version": "4.x (tested 4.8)",
+      "license": "MIT",
+      "files": []
+    }
+  ],
+  "systems": [
+    {
+      "id": "wfc",
+      "version": "2.1.0",
+      "role": "seeded visual terrain on all browser cartridges"
+    },
+    {
+      "id": "rapier",
+      "version": "0.19.3",
+      "role": "Phaser fixed-step contact probe"
+    }
+  ]
+}
