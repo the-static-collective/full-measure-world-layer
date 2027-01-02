@@ -1,0 +1,9 @@
+# WITNESS FOUNDRY 009 — additive review delta
+
+Extends the Game Lens 004 core and exact Lens/Hunt 008 parent with pinned witness capsule admission, two distinct native world projections, six isolated inspection marks, and native Guild review proposals.
+
+This is the **adapter source only**. The parallel donor archives, fixture records, compiled HTML, full Home source, pin document and generated data remain in the user's private recoverable Library kits. Do not publish the donor source or fixtures without separate approval. This directory is not a standalone build: copy these additions into a private recovered 004/008 working tree, supply the exact pinned source and compiled data from WITNESS-FOUNDRY-009-SOURCE.zip, then follow its README-009.md. Home 023 adds an isolated mount to the existing Game Lens doorway and sends exports through its native export path.
+
+Acceptance on the frozen synthetic fixture: exact native donor receipt replay, separate Free Graph worlds; 12 new Node checks, 33 Lens checks total, 11 Python core/FreeGraph checks, 122 inherited Home checks; 8 Hunt Python checks plus its native Guild/DOM suites. Phone-sized offline browser: identical six-mark journey in the three actual runtimes, real pointer input, deterministic WFC, native Rapier contact, modified-payload refusal, native Guild imports and Home doorway. All six HTML outputs rebuilt byte-identically from source ZIP extractions.
+
+Native Guild rehearsal accepted four synthetic reviews and refused two human-gate bypass attempts; no actual inventory, custody, settlement, field observation, or people fed follows from this synthetic experiment. Browser digest admission verifies only the pinned known capsule; native signature replay remains an independent operation. No new Android binary, no live deployment, no main branch merge.
