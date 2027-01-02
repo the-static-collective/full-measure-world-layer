@@ -1,0 +1,5 @@
+# GENESIS FOUNDRY 011 — source-only review delta
+
+Additive to World Forge 010. Pure-data seed recipe, independently seeded terrain/road/caches/narrative, native Forge game lowering, material conservation, XState goal-directed role planning, Yjs validated local proposal merge and deterministic same-base adjudication, separate seasonal transport simulation, and a browser compiler workbench with generated geography and material overlay.
+
+The new source, fictional sample seed definitions, tests, dependency pin and documentation may be inspected here. This is not a standalone build: place the exact private 010 kit under parent/WORLD-FORGE-010 and reconstruct or recover the pinned vendor files from the full 011 source kit. The full private kit is authoritative for exact offline reconstruction. No donor archives, private fixture contents, generated game artifacts, or compiled runtime bundles are published here. No new APK or deployment; actual field evidence and real stakeholder authority never derive from simulated proposals.

@@ -1,0 +1,59 @@
+{
+  "schema": "genesis.vendor-lock/v1",
+  "packages": [
+    {
+      "package": "simplex-noise",
+      "version": "4.0.3",
+      "license": "MIT",
+      "integrity": "sha512-qSE2I4AngLQG7BXqoZj51jokT4WUXe8mOBrvfOXpci8+6Yu44+/dD5zqDpOx3Ux792eamTd2lLcI8jqFntk/lg==",
+      "resolved": "https://registry.npmjs.org/simplex-noise/-/simplex-noise-4.0.3.tgz"
+    },
+    {
+      "package": "delaunator",
+      "version": "5.0.1",
+      "license": "ISC",
+      "integrity": "sha512-8nvh+XBe96aCESrGOqMp/84b13H9cdKbG5P2ejQCh4d4sK9RL4371qou9drQjMhvnPmhWl5hnmqbEE0fXr9Xnw==",
+      "resolved": "https://registry.npmjs.org/delaunator/-/delaunator-5.0.1.tgz"
+    },
+    {
+      "package": "graphology",
+      "version": "0.25.4",
+      "license": "MIT",
+      "integrity": "sha512-33g0Ol9nkWdD6ulw687viS8YJQBxqG5LWII6FI6nul0pq6iM2t5EKquOTFDbyTblRB3O9I+7KX4xI8u5ffekAQ==",
+      "resolved": "https://registry.npmjs.org/graphology/-/graphology-0.25.4.tgz"
+    },
+    {
+      "package": "graphology-shortest-path",
+      "version": "2.1.0",
+      "license": "MIT",
+      "integrity": "sha512-KbT9CTkP/u72vGEJzyRr24xFC7usI9Es3LMmCPHGwQ1KTsoZjxwA9lMKxfU0syvT/w+7fZUdB/Hu2wWYcJBm6Q==",
+      "resolved": "https://registry.npmjs.org/graphology-shortest-path/-/graphology-shortest-path-2.1.0.tgz"
+    },
+    {
+      "package": "xstate",
+      "version": "5.19.2",
+      "license": "MIT",
+      "integrity": "sha512-B8fL2aP0ogn5aviAXFzI5oZseAMqN00fg/TeDa3ZtatyDcViYLIfuQl4y8qmHCiKZgGEzmnTyNtNQL9oeJE2gw==",
+      "resolved": "https://registry.npmjs.org/xstate/-/xstate-5.19.2.tgz"
+    },
+    {
+      "package": "yjs",
+      "version": "13.6.27",
+      "license": "MIT",
+      "integrity": "sha512-OIDwaflOaq4wC6YlPBy2L6ceKeKuF7DeTxx+jPzv1FHn9tCZ0ZwSRnUBxD05E3yed46fv/FWJbvR+Ud7x0L7zw==",
+      "resolved": "https://registry.npmjs.org/yjs/-/yjs-13.6.27.tgz"
+    },
+    {
+      "package": "esbuild",
+      "version": "0.25.5",
+      "license": "MIT",
+      "integrity": "sha512-P8OtKZRv/5J5hhz0cUAdu/cLuPIKXpQl1R9pZtvmHWQvrAUVd0UNIPT4IB4W3rNOqVO0rlqHmCIbSwxh/c9yUQ==",
+      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.25.5.tgz"
+    }
+  ],
+  "files": {
+    "NOTICES.txt": "cd52ac1164443eccbc254bcc0187e166b7e5a3557d698c96941f406a0b4a2869",
+    "instruments.cjs": "d0ddb2769cdbc733d925ae9beaa96be02b6913674592469bc6f439f9d5ad4f76",
+    "instruments.js": "f375e1eef715da8fcdc008576b4869b54855e00d4ace1985a819a3ea56ced5cc"
+  }
+}

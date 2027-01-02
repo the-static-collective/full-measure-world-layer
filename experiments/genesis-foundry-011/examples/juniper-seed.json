@@ -1,0 +1,11 @@
+{
+  "schema": "world-forge.seed/v1",
+  "name": "The Juniper Crossing",
+  "seed": 20270102,
+  "siteCount": 7,
+  "climate": "temperate",
+  "mission": "water",
+  "abundance": "balanced",
+  "roads": "woven",
+  "tone": "wonder"
+}
